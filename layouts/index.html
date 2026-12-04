@@ -1,3 +1,28 @@
 {{ define "main" }}
 {{ .Content }}
+{{ if eq .Lang "es" }}
+<div id="lang-suggest" class="card shadow-lg position-fixed top-50 start-50 translate-middle p-3 text-center" style="z-index:1050;width:min(320px,90vw)" hidden>
+  <p class="mb-2 small" id="lang-suggest-text"></p>
+  <div class="d-flex gap-2 justify-content-center">
+    <a class="btn btn-primary btn-sm" id="lang-suggest-go"></a>
+    <button type="button" class="btn btn-outline-secondary btn-sm" id="lang-suggest-close" aria-label="Cerrar">✕</button>
+  </div>
+</div>
+<script>
+// ponytail: suggest only, never auto-redirect (Googlebot must always see this page)
+(function () {
+  if (location.pathname !== "/") return;
+  var l = (navigator.language || "").slice(0, 2), t = {
+    ca: ["Aquest web també està disponible en català.", "Veure en català", "/ca/"],
+    en: ["This website is also available in English.", "View in English", "/en/"]
+  }[l];
+  if (!t) return;
+  var b = document.getElementById("lang-suggest");
+  document.getElementById("lang-suggest-text").textContent = t[0];
+  var go = document.getElementById("lang-suggest-go"); go.textContent = t[1]; go.href = t[2]; go.hreflang = l;
+  document.getElementById("lang-suggest-close").onclick = function () { b.hidden = true; };
+  b.hidden = false;
+})();
+</script>
+{{ end }}
 {{ end }}

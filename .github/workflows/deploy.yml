@@ -93,6 +93,8 @@ jobs:
       - name: Build Hugo site
         run: |
           hugo --gc --minify --destination public
+          # Serve the Spanish home at "/" (canonical -> /es/), no redirect
+          cp public/es/index.html public/index.html
 
       # 5) Post-process minification with Node.js (CSS & JS)
       - name: Post-process Minification (CSS & JS)

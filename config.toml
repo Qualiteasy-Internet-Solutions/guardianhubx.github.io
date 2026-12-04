@@ -2,6 +2,8 @@ baseURL = "https://guardianhubx.com/"
 title = "GuardianHubX"
 defaultContentLanguage = "es"
 defaultContentLanguageInSubdir = true
+# Root "/" is a copy of the Spanish home (deploy.yml), not a redirect
+disableDefaultLanguageRedirect = true
 
 [markup]
   [markup.goldmark]

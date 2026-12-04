@@ -30,7 +30,9 @@
 {{ range .Translations }}
 <link rel="alternate" href="{{ .Permalink }}" hreflang="{{ index $langMap .Lang }}" />
 {{ end }}
-<link rel="alternate" href="{{ site.BaseURL }}" hreflang="x-default" />
+{{- $xdef := .Permalink -}}
+{{- range .AllTranslations }}{{ if eq .Lang "es" }}{{ $xdef = .Permalink }}{{ end }}{{ end -}}
+<link rel="alternate" href="{{ $xdef }}" hreflang="x-default" />
 
 
 <!-- Favicon y manifest -->
