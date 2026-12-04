@@ -55,6 +55,14 @@
 {{ $avifExists := fileExists (printf "static%s" $avifPath) }}
 {{ $webpExists := fileExists (printf "static%s" $webpPath) }}
 
+{{/* No explicit size: read it from the file so the browser can reserve space (CLS) */}}
+{{ if not $width }}
+  {{ $probe := cond $webpExists (printf "static%s" $webpPath) (printf "static%s" $src) }}
+  {{ if and (fileExists $probe) (not (strings.HasSuffix $probe ".svg")) }}
+    {{ with imageConfig $probe }}{{ $width = .Width }}{{ $height = .Height }}{{ end }}
+  {{ end }}
+{{ end }}
+
 {{/* Determine loading attributes */}}
 {{ $loading := "lazy" }}
 {{ $fetchpriority := "auto" }}

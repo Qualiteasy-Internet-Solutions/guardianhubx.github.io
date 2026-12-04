@@ -17,7 +17,7 @@ promo:
 intro:
   - title: "We warn you before it becomes a problem"
     description: "If something happens to your email or web, you need to know. We designed this **cybersecurity service for freelancers and SMBs** who want protection without complications. Simple and effective digital surveillance."
-    img: "/img/guardianradar-cover.webp"
+    img: "/img/guardianradar-cover-1100.webp"
     alt: "GuardianRadar Digital Surveillance"
 hide_extra_ctas: true
 

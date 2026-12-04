@@ -225,7 +225,7 @@
             rootMargin: '0px 0px -50px 0px'
         };
 
-        const observer = new IntersectionObserver(function(entries) {
+        const productsObserver = new IntersectionObserver(function(entries) {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
                     entry.target.classList.add('landing-visible');
@@ -235,7 +235,7 @@
 
         // Observe all animation elements
         document.querySelectorAll('.landing-fade-in, .landing-slide-in-left, .landing-slide-in-right').forEach(el => {
-            observer.observe(el);
+            productsObserver.observe(el);
         });
 
         // Add loading animation

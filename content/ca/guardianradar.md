@@ -16,7 +16,7 @@ promo:
 intro:
   - title: "T'avisem abans que sigui un problema"
     description: "Si li passa alguna cosa al teu email o web, ho has de saber. Hem dissenyat aquest servei de **ciberseguretat per a autònoms i Pimes** que no volen complicacions, però sí protegir-se. Vigilància digital simple i efectiva."    
-    img: "/img/guardianradar-cover.webp"
+    img: "/img/guardianradar-cover-1100.webp"
     alt: "Vigilància digital GuardianRadar"
 hide_extra_ctas: true
 

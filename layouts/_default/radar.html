@@ -39,7 +39,7 @@
             "src" .Params.logo
             "alt" (printf "%s Logo" .Title)
             "width" "500"
-            "height" "500"
+            "height" "210"
             "class" "img-fluid mb-3"
             "priority" true
           )}}
@@ -231,12 +231,12 @@
           if (navbar && window.scrollY > 50) navbar.classList.add('landing-scrolled');
           else if (navbar) navbar.classList.remove('landing-scrolled');
       });
-      const observer = new IntersectionObserver(function(entries) {
+      const radarObserver = new IntersectionObserver(function(entries) {
           entries.forEach(entry => {
               if (entry.isIntersecting) entry.target.classList.add('landing-visible');
           });
       }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
-      document.querySelectorAll('.landing-fade-in, .landing-slide-in-left, .landing-slide-in-right').forEach(el => observer.observe(el));
+      document.querySelectorAll('.landing-fade-in, .landing-slide-in-left, .landing-slide-in-right').forEach(el => radarObserver.observe(el));
       window.addEventListener('load', function() { document.body.style.opacity = '1'; });
   </script>
 
@@ -245,7 +245,7 @@
     <div class="modal-content">
       <span class="close-modal" onclick="cerrarPopup()">&times;</span>
       <div class="modal-header">      
-        <img src="{{ .Params.logo }}" alt="{{ .Title }}" style="height: 40px; margin-bottom: 10px;" loading="lazy" decoding="async">
+        <img src="{{ .Params.logo }}" alt="{{ .Title }}" width="95" height="40" style="height: 40px; width: auto; margin-bottom: 10px;" loading="lazy" decoding="async">
         <h3>{{ .Params.popup.title }}</h3>
         <p>{{ .Params.popup.subtitle }}</p>
       </div>

@@ -18,7 +18,7 @@ promo:
 intro:
   - title: "Te avisamos antes de que sea un problema"
     description: "Si algo le pasa a tu email o web, tienes que saberlo. Hemos diseñado este servicio de **ciberseguridad para autónomos y Pymes** que no quieren complicaciones, pero sí protegerse. Vigilancia digital simple y efectiva."
-    img: "/img/guardianradar-cover.webp"
+    img: "/img/guardianradar-cover-1100.webp"
     alt: "Vigilancia digital GuardianRadar"
 hide_extra_ctas: true
 
