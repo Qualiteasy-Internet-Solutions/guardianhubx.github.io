@@ -314,7 +314,7 @@
     "applicationCategory" "SecurityApplication"
     "operatingSystem" "Web, Cloud"
     "description" .Params.description
-    "offers" (dict "@type" "Offer" "price" "9.99" "priceCurrency" "EUR" "availability" "https://schema.org/InStock")
+    "offers" (dict "@type" "AggregateOffer" "lowPrice" "9.99" "highPrice" "149" "offerCount" 7 "priceCurrency" "EUR" "availability" "https://schema.org/InStock")
   }}
   {{ with site.Data.reviews }}
     {{ $reviews := slice }}{{ $sum := 0 }}

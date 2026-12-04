@@ -148,6 +148,7 @@
 <div id="radar-form-container">
     <div style="background: #edf2f7;"><div id="progress-fill"></div></div>
     <form id="radar-form" novalidate></form>
+    <div id="radar-corp"></div>
 </div>
 
 <script>
@@ -198,6 +199,11 @@ document.addEventListener('DOMContentLoaded', function() {
                             <i class="fas fa-building"></i>
                             <span>{{ i18n "radar_pack_pime" | safeJS }}</span>
                             <small class="pack-desc">{{ i18n "radar_pack_pime_ex" | safeJS }}</small>
+                        </div>
+                        <div class="pack-card" data-pack="corp">
+                            <i class="fas fa-city"></i>
+                            <span>{{ i18n "radar_pack_corp" | safeJS }}</span>
+                            <small class="pack-desc">{{ i18n "radar_pack_corp_ex" | safeJS }}</small>
                         </div>
                     </div>
                 </div>`;
@@ -356,6 +362,35 @@ document.addEventListener('DOMContentLoaded', function() {
                 </div>`;
                 break;
 
+            case 7: // ponytail: Corporate/EDU = callback request via the site's contact Apps Script (no self-serve signup)
+                html = `<div class="form-slide active">
+                    <h3 style="margin-bottom:10px;"><i class="fas fa-city" style="color:var(--primary); margin-right:10px;"></i> {{ i18n "radar_corp_title" | safeJS }}</h3>
+                    <p style="color:var(--text-light);">{{ i18n "radar_corp_intro" | safeJS }}</p>
+                    <ol style="padding-left:20px; line-height:1.6; margin:15px 0 25px;">
+                        <li>{{ i18n "radar_corp_s1" | safeJS }}</li>
+                        <li>{{ i18n "radar_corp_s2" | safeJS }}</li>
+                        <li>{{ i18n "radar_corp_s3" | safeJS }}</li>
+                    </ol>
+                    <form class="gform" id="corpForm" action="https://script.google.com/macros/s/AKfycbyxi2cv5k3vu4jnBtlU32KLhiRtWRawjNQZyBWjcEfXk_Vjf7g4BHDDvi7tLJz3aAjL/exec" method="POST">
+                        <div class="field-group"><div class="field-label">{{ i18n "form_name" | safeJS }}</div><input type="text" name="name" class="form-input" required></div>
+                        <div class="field-group"><div class="field-label">{{ i18n "radar_corp_company" | safeJS }}</div><input type="text" name="company" class="form-input" required></div>
+                        <div class="field-group"><div class="field-label">{{ i18n "radar_corp_phone" | safeJS }}</div><input type="tel" name="phone" class="form-input" required></div>
+                        <div class="field-group"><div class="field-label">{{ i18n "form_email" | safeJS }}</div><input type="email" name="email" class="form-input" required></div>
+                        <div class="field-group"><div class="field-label">{{ i18n "radar_corp_mailboxes" | safeJS }}</div><input type="number" name="mailboxes" class="form-input" required min="11"></div>
+                        <input type="hidden" name="message" value="{{ i18n "radar_corp_wa_text" | safeJS }}">
+                        <input type="hidden" name="g-recaptcha-response">
+                        <input type="text" name="honeypot" class="d-none" tabindex="-1" autocomplete="off" aria-hidden="true">
+                        <input type="hidden" name="_next" value="/{{ .Page.Lang }}/thanks/">
+                        <input type="hidden" name="_subject" value="GuardianRadar Corporate/EDU: callback">
+                        <label style="display:flex; gap:8px; font-size:.85rem; margin:10px 0 15px;"><input type="checkbox" name="privacy-policy" required> <span>{{ i18n "form_privacy_consent" | safeJS }} <a href="{{ i18n "form_privacy_consent_link" | safeJS }}" target="_blank">{{ i18n "form_privacy_consent_2" | safeJS }}</a>.</span></label>
+                        <button type="submit" class="btn-main">{{ i18n "radar_corp_submit" | safeJS }} <i class="fas fa-phone"></i></button>
+                    </form>
+                    <p style="text-align:center; margin:20px 0 8px; color:var(--text-light); font-size:.9rem;">{{ i18n "radar_corp_or" | safeJS }}</p>
+                    <p style="text-align:center;"><a href="https://wa.me/34934153115?{{ querify "text" (i18n "radar_corp_wa_text") | safeJS }}" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> {{ i18n "radar_corp_wa" | safeJS }}</a> · <a href="tel:+34934153115">{{ i18n "radar_corp_call" | safeJS }}</a></p>
+                    <button type="button" id="corp-back" style="background:none; border:none; color:var(--text-light); cursor:pointer; margin-top:10px;">← {{ i18n "radar_corp_back" | safeJS }}</button>
+                </div>`;
+                break;
+
             case 6:
                 html = `<div class="form-slide active" style="text-align:center; padding: 50px 10px;">
                     <i class="fas fa-check-circle" style="font-size:60px; color:#48bb78; margin-bottom:20px;"></i>
@@ -364,8 +399,10 @@ document.addEventListener('DOMContentLoaded', function() {
                 </div>`;
                 break;
         }
-        form.innerHTML = html;
-        progressFill.style.width = (step / 6 * 100) + '%';
+        // corp step renders outside #radar-form: nested <form> elements are dropped by the parser
+        form.innerHTML = step === 7 ? '' : html;
+        document.getElementById('radar-corp').innerHTML = step === 7 ? html : '';
+        progressFill.style.width = (step === 7 ? 0 : step / 6 * 100) + '%';
         
         // AJUST D'SCROLL
         const yOffset = -300; 
@@ -377,8 +414,23 @@ document.addEventListener('DOMContentLoaded', function() {
 
     function bind() {
         document.querySelectorAll('.pack-card:not(.pay-option)').forEach(c => {
-            c.onclick = () => { data.pack = c.dataset.pack; step = 1; render(); };
+            c.onclick = () => { data.pack = c.dataset.pack; step = data.pack === 'corp' ? 7 : 1; render(); };
         });
+        const corpBack = document.getElementById('corp-back');
+        if (corpBack) corpBack.onclick = () => { data.pack = ''; step = 0; render(); };
+        // Corporate/EDU callback form: reuse the contact form handler + lazy reCAPTCHA (same as contact-form shortcode)
+        if (document.getElementById('corpForm')) {
+            if (!document.querySelector('script[src*="recaptcha/api.js"]')) {
+                const r = document.createElement('script'); r.async = true;
+                r.src = 'https://www.google.com/recaptcha/api.js?render=6LfRmeoqAAAAAH-Dizpt81ZOBrU5YT-utPXeBUNn';
+                document.body.appendChild(r);
+            }
+            if (typeof window.loaded === 'function') window.loaded();
+            else if (!document.querySelector('script[src*="form-submission-handler.js"]')) {
+                const h = document.createElement('script'); h.src = '/js/form-submission-handler.js';
+                document.body.appendChild(h);
+            }
+        }
 
         const showFinalBtn = () => {
             const finalBtn = document.getElementById('final-btn');

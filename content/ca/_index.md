@@ -1,49 +1,96 @@
 ---
 title: "GuardianHubX - Ciberseguretat per a Empreses i Autònoms"
-description: "Plataforma de ciberseguretat accessible: vigilància digital, gestió de contrasenyes i protecció de dades. Sense instal·lacions complexes."
+description: "Vigilància digital GuardianRadar des de 9,99 €/mes i totes les solucions de ciberseguretat en un únic panell. Per a autònoms i pimes, sense instal·lar res."
 faq_items:
   - question: "GuardianHubX és una consultora de seguretat?"
-    answer: "No, som una plataforma de productes. A diferència d'una consultora que ven hores i processos llargs, nosaltres oferim eines tecnològiques a punt per usar (plug & play) que solucionen problemes específics de seguretat a l'instant."
+    answer: "No. Som un servei gestionat: tecnologia que vigila i protegeix el teu negoci, amb un equip humà que revisa les alertes i t'explica què has de fer. Sense projectes llargs ni hores de consultoria."
   - question: "És apte per a autònoms o només per a empreses?"
-    answer: "És per a tots dos. Les nostres solucions són escalables: l'autònom pot contractar una llicència única de GuardianRadar o Passwork per un preu reduït, i l'empresa pot desplegar-ho per a 50 empleats amb gestió centralitzada."
-  - question: "Necessito coneixements tècnics per instal·lar-ho?"
-    answer: "No. La filosofia de GuardianHubX és 'Zero Fricció'. La majoria dels nostres productes són Cloud (al núvol) o d'instal·lació en un clic. Incloem guies pas a pas i suport humà si t'encalles."
-  - question: "Puc integrar les vostres solucions amb les meves eines actuals?"
-    answer: "Sí. Els nostres productes conviuen perfectament amb Microsoft 365, Google Workspace i entorns de servidors locals. No t'obliguem a canviar la teva manera de treballar, només la fem més segura."
-  - question: "Compleixen els vostres productes amb el RGPD?"
-    answer: "Sí. Totes les nostres eines estan dissenyades per ajudar-te a complir amb la normativa europea de protecció de dades i evitar sancions per bretxes de seguretat."
+    answer: "Per a tots dos. GuardianRadar té plans des de 9,99 €/mes per a autònoms i plans per a empreses de fins a 200 correus i centres educatius. La resta de solucions s'afegeixen segons la mida de cada equip."
+  - question: "Per on començo?"
+    answer: "Per GuardianRadar. Només amb el teu domini i els teus correus, en menys de 48 h saps si les teves credencials s'han filtrat, si algú suplanta el teu domini i què falla en la teva configuració. A partir d'aquí decideixes què més vols protegir."
+  - question: "Què és el panell de GuardianHubX?"
+    answer: "És el portal del client (app.guardianhubx.com), on veus totes les solucions contractades en un únic panell: l'estat de cadascuna, les alertes i l'accés únic a cada consola."
+  - question: "Els vostres productes compleixen el RGPD?"
+    answer: "Sí. Les dades de GuardianRadar s'allotgen a la Unió Europea, mai no guardem contrasenyes filtrades i som una empresa amb certificat de conformitat ENS categoria MITJANA. Les nostres solucions t'ajuden a complir el RGPD i a evitar sancions per bretxes de seguretat."
 
 ---
 <main class="container my-5">
 <section class="bg-white py-1">
   <div class="container">
-    <div class="row align-items-center">      
+    <div class="row align-items-center">
       <div class="col-lg-7 landing-slide-in-left">
         <h1 class="landing-section-title text-start mb-3" style="font-size: 2.5rem;">
-          Ciberseguretat per a Empreses i Autònoms: Protecció sense Barreres
-        </h1>        
+          Ciberseguretat per a Empreses i Autònoms: comença vigilant el teu negoci
+        </h1>
         <p class="mb-3 landing-text-muted fs-5">
-          Protegeix el teu negoci amb tecnologia avançada simplificada. Solucions a punt per usar, sense instal·lacions complexes i sense necessitat d'un equip de TI.
+          Amb <strong>GuardianRadar</strong> vigilem el teu domini, els teus correus i la teva reputació digital 24/7 des de fora, sense instal·lar res. Si apareix una amenaça real, una persona la verifica i t'avisa per WhatsApp amb els passos per resoldre-la.
         </p>
-        <div class="mt-4 p-4 bg-light rounded-3 border-start border-4 border-primary shadow-sm">
-          <h3 class="h5 text-primary fw-bold mb-2">
-            Per què GuardianHubX?
-          </h3>
-          <p class="mb-0 text-dark">
-            Democratitzem la seguretat. <strong>Tant si ets un professional independent com una Pime en creixement</strong>, no necessites grans pressupostos ni consultories eternes. T'oferim eines per vigilar la teva marca (<a href="/ca/guardianradar/" class="text-primary fw-bold text-decoration-none">GuardianRadar</a>), protegir les teves claus i formar el teu equip des del primer dia.
-          </p>
-        </div>
-        <div class="mt-4">
-          <a href="/ca/test-ciberseguretat/" class="btn btn-primary btn-lg rounded-pill px-4 shadow-sm">
-            Avaluar la meva seguretat gratis <i class="fas fa-arrow-right ms-2"></i>
+        <ul class="list-unstyled d-flex flex-wrap mb-0 small fw-semibold"><li class="me-3"><i class="fas fa-check text-success me-1"></i>Actiu en menys de 48 h</li><li class="me-3"><i class="fas fa-check text-success me-1"></i>Sense accedir a la teva bústia</li><li class="me-3"><i class="fas fa-check text-success me-1"></i>Sense permanència</li></ul>
+        <div class="mt-4 d-flex flex-wrap gap-3 align-items-center">
+          <a href="/ca/guardianradar/" class="btn btn-primary btn-lg rounded-pill px-4 shadow-sm">
+            Activa GuardianRadar des de 9,99 €/mes <i class="fas fa-arrow-right ms-2"></i>
           </a>
-          <span class="d-block d-md-inline mt-2 mt-md-0 ms-md-3 text-muted small">
-            <i class="fas fa-check text-success me-1"></i> Resultat en 2 minuts
-          </span>
+          <a href="/ca/test-ciberseguretat/" class="btn btn-outline-primary btn-lg rounded-pill px-4">
+            Avalua la teva seguretat gratis
+          </a>
         </div>
-      </div>      
+        <p class="mt-3 mb-0 text-muted small"><i class="fas fa-certificate text-primary me-1"></i> Empresa amb certificat ENS categoria MITJANA · Membre d'ASCICAT</p>
+      </div>
       <div class="col-lg-5 text-center landing-slide-in-right mt-5 mt-lg-0">
-        <img src="/img/seguridad-autonomos-empresas.webp" alt="Ciberseguretat fàcil per a empreses i autònoms" class="img-fluid" loading="lazy" width="500" height="400">
+        <picture><source srcset="/img/guardianradar-cover-1100.avif" type="image/avif"><img src="/img/guardianradar-cover-1100.webp" alt="GuardianRadar: vigilància digital per a autònoms i pimes" class="img-fluid" width="1100" height="600" fetchpriority="high"></picture>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="home-pillars">
+  <div class="container position-relative">
+    <h2 class="home-pillars-title">El teu escut digital complet</h2>
+    <p class="home-pillars-sub">Cobrim la prevenció, la detecció i la resposta davant incidents.</p>
+    <div class="row g-4">
+      <div class="col-12 col-md-4">
+        <div class="pillar pillar-1">
+          <span class="pillar-icon"><i class="fas fa-user-shield" aria-hidden="true"></i></span>
+          <h3 class="h5 fw-bold">Persones, no només alertes</h3>
+          <p class="mb-0">Un analista revisa cada amenaça abans d'avisar-te. I si dubtes d'un correu, ens l'envies per WhatsApp.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="pillar pillar-2">
+          <span class="pillar-icon"><i class="fas fa-chart-line" aria-hidden="true"></i></span>
+          <h3 class="h5 fw-bold">Comença petit, creix quan vulguis</h3>
+          <p class="mb-0">Comença vigilant el teu correu i el teu domini des de 9,99 €/mes, i afegeix contrasenyes, còpies o formació quan ho necessitis.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="pillar pillar-3">
+          <span class="pillar-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></span>
+          <h3 class="h5 fw-bold">Un sol interlocutor</h3>
+          <p class="mb-0">Un proveïdor, un panell i un equip que coneix el teu cas. Sense consultories eternes ni configuracions complexes.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5">
+        <h2 class="display-6 fw-bold mb-3">Un únic panell per a tota la teva seguretat</h2>
+        <p class="landing-text-muted">GuardianRadar és la porta d'entrada. Quan necessites més protecció, l'afegeixes sense canviar de proveïdor: totes les solucions es gestionen des de <strong>GuardianHubX</strong>, amb un únic panell de control i avisos.</p>
+        <ol class="list-unstyled mt-4">
+          <li class="d-flex mb-3"><span class="badge rounded-pill bg-primary me-3 align-self-start">1</span><div><strong>Detecta.</strong> GuardianRadar troba filtracions de credencials, suplantacions del teu domini i errors de configuració.</div></li>
+          <li class="d-flex mb-3"><span class="badge rounded-pill bg-primary me-3 align-self-start">2</span><div><strong>Protegeix.</strong> Afegeixes el que et falta: contrasenyes (<a href="/ca/nordsecurity/">NordPass</a>), <a href="/ca/copies-de-seguretat-empresa/">còpies de seguretat</a>, vulnerabilitats (<a href="/ca/edgewatch/">EdgeWatch</a>), formació antiphishing (<a href="/ca/outkept/">OutKept</a>) o localització de dispositius (<a href="/ca/preyproject/">Prey</a>).</div></li>
+          <li class="d-flex mb-3"><span class="badge rounded-pill bg-primary me-3 align-self-start">3</span><div><strong>Controla.</strong> Ho veus tot en un únic panell: l'estat de cada solució, les alertes i l'accés a cada consola.</div></li>
+        </ol>
+        <a href="https://app.guardianhubx.com/" class="btn btn-outline-primary rounded-pill" target="_blank" rel="noopener"><i class="fas fa-right-to-bracket me-2"></i>Accés clients</a>
+      </div>
+      <div class="col-lg-7">
+        <figure class="mb-0">
+          <picture><source srcset="/img/app-salud-seguridad.avif" type="image/avif"><img src="/img/app-salud-seguridad.webp" alt="Panell de GuardianHubX amb l'estat de seguretat de totes les solucions" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture>
+          <figcaption class="small text-muted text-center mt-2">Panell de GuardianHubX (dades de demostració)</figcaption>
+        </figure>
       </div>
     </div>
   </div>
@@ -67,40 +114,6 @@ faq_items:
       <a href="/blog/ca/" class="btn btn-outline-primary btn-lg rounded-pill">
         Veure tots els articles <i class="fas fa-arrow-right ms-2"></i>
       </a>
-    </div>
-  </div>
-</section>
-
-<section class="landing-cta-section py-5">
-  <div class="container text-center">
-    <h2 class="landing-cta-title landing-fade-in mb-2" style="font-size: 2rem;">
-      El teu escut digital complet
-    </h2>
-    <p class="landing-cta-subtitle landing-fade-in mb-5" style="opacity: 0.9;">
-      Cobrim la prevenció, la detecció i la resposta davant incidents.
-    </p>
-    <div class="row justify-content-center g-4">
-      <div class="col-12 col-md-4 landing-fade-in">
-        <div class="p-4 bg-white text-dark rounded-4 shadow h-100 text-center hover-lift transition-all">
-          <div class="mb-3 text-primary"><i class="fas fa-user-shield fa-3x"></i></div>
-          <h4 class="h5 fw-bold">Autonomia Total</h4>
-          <p class="small text-muted mb-0">Gestiona la teva seguretat sense dependre de tercers. Panells intuïtius pensats per a gerents, no per a hackers.</p>
-        </div>
-      </div>
-      <div class="col-12 col-md-4 landing-fade-in" style="transition-delay: 0.1s">
-        <div class="p-4 bg-white text-dark rounded-4 shadow h-100 text-center hover-lift transition-all">
-          <div class="mb-3 text-success"><i class="fas fa-chart-line fa-3x"></i></div>
-          <h4 class="h5 fw-bold">Escalabilitat</h4>
-          <p class="small text-muted mb-0">Comença protegint el teu email avui i escala a protecció de servidors o formació d'empleats demà.</p>
-        </div>
-      </div>
-      <div class="col-12 col-md-4 landing-fade-in" style="transition-delay: 0.2s">
-        <div class="p-4 bg-white text-dark rounded-4 shadow h-100 text-center hover-lift transition-all">
-          <div class="mb-3 text-info"><i class="fas fa-clock fa-3x"></i></div>
-          <h4 class="h5 fw-bold">Estalvi de Temps</h4>
-          <p class="small text-muted mb-0">Oblida't de configuracions eternes. Automatitzem la vigilància perquè tu et dediquis a vendre.</p>
-        </div>
-      </div>
     </div>
   </div>
 </section>

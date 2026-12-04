@@ -1,0 +1,51 @@
+# Home "desktop" tabs (layouts/shortcodes/solutions-cards.html). Title/desc come from i18n, tagline from each page.
+# img: app screenshot in static/img (webp + avif)
+- page: guardianradar
+  title: GuardianRadar
+  desc_key: pack_radar_desc
+  icon: fa-satellite-dish
+  img: app-guardianradar
+  from: "9,99"
+  es: { for: "Autónomos, pymes y centros educativos", inc: ["Vigilancia del dominio y los correos", "Filtraciones y dark web", "Alertas verificadas por WhatsApp", "Informe mensual en PDF"] }
+  ca: { for: "Autònoms, pimes i centres educatius", inc: ["Vigilància del domini i els correus", "Filtracions i dark web", "Alertes verificades per WhatsApp", "Informe mensual en PDF"] }
+  en: { for: "Freelancers, SMBs and schools", inc: ["Domain and mailbox monitoring", "Data leaks and dark web", "Verified WhatsApp alerts", "Monthly PDF report"] }
+- page: soloshield
+  title_key: pack_solo_title
+  desc_key: pack_solo_desc
+  icon: fa-user-shield
+  img: app-nordpass
+  es: { for: "Autónomos y profesionales independientes", inc: ["Antivirus", "VPN", "Gestor de contraseñas", "Backup automático"] }
+  ca: { for: "Autònoms i professionals independents", inc: ["Antivirus", "VPN", "Gestor de contrasenyes", "Còpia de seguretat automàtica"] }
+  en: { for: "Freelancers and independent professionals", inc: ["Antivirus", "VPN", "Password manager", "Automatic backup"] }
+- page: lightcore
+  title_key: pack_light_title
+  desc_key: pack_light_desc
+  icon: fa-feather-alt
+  img: app-outkept
+  es: { for: "Equipos pequeños que empiezan", inc: ["Antivirus avanzado", "Gestor de contraseñas", "Formación antiphishing"] }
+  ca: { for: "Equips petits que comencen", inc: ["Antivirus avançat", "Gestor de contrasenyes", "Formació antiphishing"] }
+  en: { for: "Small teams getting started", inc: ["Advanced antivirus", "Password manager", "Anti-phishing training"] }
+- page: smartlayer
+  title_key: pack_smart_title
+  desc_key: pack_smart_desc
+  icon: fa-puzzle-piece
+  img: app-backup
+  es: { for: "Empresas en crecimiento", inc: ["Gestión centralizada de dispositivos", "Copias de seguridad", "Acceso remoto seguro", "Formación"] }
+  ca: { for: "Empreses en creixement", inc: ["Gestió centralitzada de dispositius", "Còpies de seguretat", "Accés remot segur", "Formació"] }
+  en: { for: "Growing companies", inc: ["Centralised device management", "Backups", "Secure remote access", "Training"] }
+- page: ironwall
+  title_key: pack_iron_title
+  desc_key: pack_iron_desc
+  icon: fa-shield-alt
+  img: app-edgewatch
+  es: { for: "Empresas que necesitan protección integral", inc: ["Protección de dispositivos", "Control de accesos", "Cultura de seguridad", "Modular y escalable"] }
+  ca: { for: "Empreses que necessiten protecció integral", inc: ["Protecció de dispositius", "Control d'accessos", "Cultura de seguretat", "Modular i escalable"] }
+  en: { for: "Companies that need full protection", inc: ["Device protection", "Access control", "Security culture", "Modular and scalable"] }
+- page: educraft
+  title_key: pack_edu_title
+  desc_key: pack_edu_desc
+  icon: fa-graduation-cap
+  img: app-prey
+  es: { for: "Escuelas e institutos", inc: ["Protección del profesorado", "Mantenimiento automático de equipos", "Formación del equipo"] }
+  ca: { for: "Escoles i instituts", inc: ["Protecció del professorat", "Manteniment automàtic dels equips", "Formació de l'equip"] }
+  en: { for: "Schools", inc: ["Teacher protection", "Automatic device maintenance", "Staff training"] }

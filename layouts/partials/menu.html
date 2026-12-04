@@ -109,8 +109,16 @@
     {{ i18n "about_us" }}
     </a>
 </li>
+{{ if ne .Lang "en" }}
+<li class="nav-item nav-blog">
+    <a class="nav-link" href="{{ cond (eq .Lang "ca") "/blog/ca/" "/blog/" | relURL }}">Blog</a>
+</li>
+{{ end }}
 <li class="nav-item">
     <a class="nav-link" href="/{{ .Lang }}/newsletter/">Newsletter</a>
+</li>
+<li class="nav-item nav-login">
+    <a class="nav-link" href="https://app.guardianhubx.com/" target="_blank" rel="noopener"><i class="fas fa-circle-user me-1" aria-hidden="true"></i>{{ cond (eq .Lang "es") "Acceso clientes" (cond (eq .Lang "ca") "Accés clients" "Client login") }}</a>
 </li>
 <li class="nav-item">
     <a class="nav-link" href="/{{ .Lang }}#contact">{{ i18n "contact" }}</a>

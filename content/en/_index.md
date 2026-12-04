@@ -1,49 +1,96 @@
 ---
 title: "GuardianHubX - Cybersecurity for Businesses and Freelancers"
-description: "Accessible cybersecurity platform: digital surveillance, password management, and data protection. No complex installations."
+description: "GuardianRadar digital monitoring from €9.99/month and all your cybersecurity solutions in a single dashboard. For freelancers and SMBs, no installation."
 faq_items:
   - question: "Is GuardianHubX a security consultancy?"
-    answer: "No, we are a product platform. Unlike a consultancy that sells billable hours and long processes, we offer plug & play technological tools that solve specific security problems instantly."
-  - question: "Is it suitable for freelancers or just companies?"
-    answer: "It is for both. Our solutions are scalable: a freelancer can purchase a single license for GuardianRadar or Passwork at a reduced price, while a company can deploy it for 50 employees with centralized management."
-  - question: "Do I need technical knowledge to install it?"
-    answer: "No. The GuardianHubX philosophy is 'Zero Friction'. Most of our products are Cloud-based or One-Click install. We include step-by-step guides and human support if you get stuck."
-  - question: "Can I integrate your solutions with my current tools?"
-    answer: "Yes. Our products coexist perfectly with Microsoft 365, Google Workspace, and local server environments. We don't force you to change how you work, we just make it safer."
+    answer: "No. We are a managed service: technology that monitors and protects your business, with a human team that reviews alerts and tells you what to do. No long projects or consulting hours."
+  - question: "Is it suitable for freelancers or only for companies?"
+    answer: "Both. GuardianRadar has plans from €9.99/month for freelancers, and plans for companies with up to 200 mailboxes and for schools. The other solutions are added according to the size of each team."
+  - question: "Where do I start?"
+    answer: "With GuardianRadar. With just your domain and your mailboxes, in less than 48 hours you know whether your credentials have leaked, whether someone is impersonating your domain and what is wrong with your configuration. From there you decide what else to protect."
+  - question: "What is the GuardianHubX dashboard?"
+    answer: "It is the client portal (app.guardianhubx.com), where you see all your contracted solutions in a single dashboard: the status of each one, the alerts and single sign-on to every console."
   - question: "Do your products comply with GDPR?"
-    answer: "Yes. All our tools are designed to help you comply with European data protection regulations and avoid penalties for security breaches."
+    answer: "Yes. GuardianRadar data is hosted in the European Union, we never store leaked passwords and we are certified under Spain's National Security Framework (ENS, MEDIUM category). Our solutions help you comply with GDPR and avoid penalties for data breaches."
 
 ---
 <main class="container my-5">
 <section class="bg-white py-1">
   <div class="container">
-    <div class="row align-items-center">      
+    <div class="row align-items-center">
       <div class="col-lg-7 landing-slide-in-left">
         <h1 class="landing-section-title text-start mb-3" style="font-size: 2.5rem;">
-          Cybersecurity for Businesses and Freelancers: Protection without Barriers
-        </h1>        
+          Cybersecurity for Businesses and Freelancers: start by monitoring your business
+        </h1>
         <p class="mb-3 landing-text-muted fs-5">
-          Protect your business with simplified advanced technology. Ready-to-use solutions, no complex installations, and no IT team required.
+          With <strong>GuardianRadar</strong> we monitor your domain, your mailboxes and your online reputation 24/7 from the outside, with nothing to install. If a real threat appears, a person verifies it and alerts you on WhatsApp with the steps to fix it.
         </p>
-        <div class="mt-4 p-4 bg-light rounded-3 border-start border-4 border-primary shadow-sm">
-          <h3 class="h5 text-primary fw-bold mb-2">
-            Why GuardianHubX?
-          </h3>
-          <p class="mb-0 text-dark">
-            We democratize security. <strong>Whether you are an independent professional or a growing SME</strong>, you don't need huge budgets or endless consultancy. We offer tools to monitor your brand (<a href="/en/guardianradar/" class="text-primary fw-bold text-decoration-none">GuardianRadar</a>), protect your passwords, and train your team from day one.
-          </p>
-        </div>
-        <div class="mt-4">
-          <a href="/en/cybersecurity-test/" class="btn btn-primary btn-lg rounded-pill px-4 shadow-sm">
-            Evaluate my security for free <i class="fas fa-arrow-right ms-2"></i>
+        <ul class="list-unstyled d-flex flex-wrap mb-0 small fw-semibold"><li class="me-3"><i class="fas fa-check text-success me-1"></i>Active in under 48 h</li><li class="me-3"><i class="fas fa-check text-success me-1"></i>No access to your mailbox</li><li class="me-3"><i class="fas fa-check text-success me-1"></i>No commitment</li></ul>
+        <div class="mt-4 d-flex flex-wrap gap-3 align-items-center">
+          <a href="/en/guardianradar/" class="btn btn-primary btn-lg rounded-pill px-4 shadow-sm">
+            Activate GuardianRadar from €9.99/month <i class="fas fa-arrow-right ms-2"></i>
           </a>
-          <span class="d-block d-md-inline mt-2 mt-md-0 ms-md-3 text-muted small">
-            <i class="fas fa-check text-success me-1"></i> Result in 2 minutes
-          </span>
+          <a href="/en/cybersecurity-test/" class="btn btn-outline-primary btn-lg rounded-pill px-4">
+            Check my security for free
+          </a>
         </div>
-      </div>      
+        <p class="mt-3 mb-0 text-muted small"><i class="fas fa-certificate text-primary me-1"></i> ENS-certified company (MEDIUM category) · ASCICAT member</p>
+      </div>
       <div class="col-lg-5 text-center landing-slide-in-right mt-5 mt-lg-0">
-        <img src="/img/seguridad-autonomos-empresas.webp" alt="Easy cybersecurity for companies and freelancers" class="img-fluid" loading="lazy" width="500" height="400">
+        <picture><source srcset="/img/guardianradar-cover-1100.avif" type="image/avif"><img src="/img/guardianradar-cover-1100.webp" alt="GuardianRadar: digital monitoring for freelancers and SMBs" class="img-fluid" width="1100" height="600" fetchpriority="high"></picture>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="home-pillars">
+  <div class="container position-relative">
+    <h2 class="home-pillars-title">Your complete digital shield</h2>
+    <p class="home-pillars-sub">We cover prevention, detection, and incident response.</p>
+    <div class="row g-4">
+      <div class="col-12 col-md-4">
+        <div class="pillar pillar-1">
+          <span class="pillar-icon"><i class="fas fa-user-shield" aria-hidden="true"></i></span>
+          <h3 class="h5 fw-bold">People, not just alerts</h3>
+          <p class="mb-0">An analyst reviews every threat before alerting you. And if you are unsure about an email, send it to us on WhatsApp.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="pillar pillar-2">
+          <span class="pillar-icon"><i class="fas fa-chart-line" aria-hidden="true"></i></span>
+          <h3 class="h5 fw-bold">Start small, grow when you want</h3>
+          <p class="mb-0">Start by monitoring your email and domain from €9.99/month, and add passwords, backups or training when you need them.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="pillar pillar-3">
+          <span class="pillar-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></span>
+          <h3 class="h5 fw-bold">One point of contact</h3>
+          <p class="mb-0">One provider, one dashboard and a team that knows your case. No endless consulting or complex setups.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5">
+        <h2 class="display-6 fw-bold mb-3">One dashboard for all your security</h2>
+        <p class="landing-text-muted">GuardianRadar is the way in. When you need more protection, you add it without changing provider: every solution is managed from <strong>GuardianHubX</strong>, with a single control and alerts dashboard.</p>
+        <ol class="list-unstyled mt-4">
+          <li class="d-flex mb-3"><span class="badge rounded-pill bg-primary me-3 align-self-start">1</span><div><strong>Detect.</strong> GuardianRadar finds leaked credentials, domain impersonation and configuration flaws.</div></li>
+          <li class="d-flex mb-3"><span class="badge rounded-pill bg-primary me-3 align-self-start">2</span><div><strong>Protect.</strong> Add what you are missing: passwords (<a href="/en/nordsecurity/">NordPass</a>), <a href="/en/business-cloud-backup/">backups</a>, vulnerabilities (<a href="/en/edgewatch/">EdgeWatch</a>), anti-phishing training (<a href="/en/outkept/">OutKept</a>) or device tracking (<a href="/en/preyproject/">Prey</a>).</div></li>
+          <li class="d-flex mb-3"><span class="badge rounded-pill bg-primary me-3 align-self-start">3</span><div><strong>Control.</strong> See everything in one dashboard: the status of each solution, the alerts and access to every console.</div></li>
+        </ol>
+        <a href="https://app.guardianhubx.com/" class="btn btn-outline-primary rounded-pill" target="_blank" rel="noopener"><i class="fas fa-right-to-bracket me-2"></i>Client login</a>
+      </div>
+      <div class="col-lg-7">
+        <figure class="mb-0">
+          <picture><source srcset="/img/app-salud-seguridad.avif" type="image/avif"><img src="/img/app-salud-seguridad.webp" alt="GuardianHubX dashboard showing the security status of every solution" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture>
+          <figcaption class="small text-muted text-center mt-2">GuardianHubX dashboard (demo data)</figcaption>
+        </figure>
       </div>
     </div>
   </div>
@@ -67,40 +114,6 @@ faq_items:
       <a href="/blog/" class="btn btn-outline-primary btn-lg rounded-pill">
         View all articles <i class="fas fa-arrow-right ms-2"></i>
       </a>
-    </div>
-  </div>
-</section>
-
-<section class="landing-cta-section py-5">
-  <div class="container text-center">
-    <h2 class="landing-cta-title landing-fade-in mb-2" style="font-size: 2rem;">
-      Your complete digital shield
-    </h2>
-    <p class="landing-cta-subtitle landing-fade-in mb-5" style="opacity: 0.9;">
-      We cover prevention, detection, and incident response.
-    </p>
-    <div class="row justify-content-center g-4">
-      <div class="col-12 col-md-4 landing-fade-in">
-        <div class="p-4 bg-white text-dark rounded-4 shadow h-100 text-center hover-lift transition-all">
-          <div class="mb-3 text-primary"><i class="fas fa-user-shield fa-3x"></i></div>
-          <h4 class="h5 fw-bold">Total Autonomy</h4>
-          <p class="small text-muted mb-0">Manage your security without relying on third parties. Intuitive dashboards designed for managers, not hackers.</p>
-        </div>
-      </div>
-      <div class="col-12 col-md-4 landing-fade-in" style="transition-delay: 0.1s">
-        <div class="p-4 bg-white text-dark rounded-4 shadow h-100 text-center hover-lift transition-all">
-          <div class="mb-3 text-success"><i class="fas fa-chart-line fa-3x"></i></div>
-          <h4 class="h5 fw-bold">Scalability</h4>
-          <p class="small text-muted mb-0">Start protecting your email today and scale to server protection or employee training tomorrow.</p>
-        </div>
-      </div>
-      <div class="col-12 col-md-4 landing-fade-in" style="transition-delay: 0.2s">
-        <div class="p-4 bg-white text-dark rounded-4 shadow h-100 text-center hover-lift transition-all">
-          <div class="mb-3 text-info"><i class="fas fa-clock fa-3x"></i></div>
-          <h4 class="h5 fw-bold">Time Saving</h4>
-          <p class="small text-muted mb-0">Forget about endless configurations. We automate surveillance so you can focus on selling.</p>
-        </div>
-      </div>
     </div>
   </div>
 </section>

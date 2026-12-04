@@ -44,8 +44,10 @@ popup:
   wa_intro: "HOLA! QUIERO ACTIVAR GUARDIAN RADAR"
   wa_ending: "Espero instrucciones para el pago."  
   plans:
-    - "Plan SOLO (Autónomo) - 9,99€"
-    - "Plan SQUAD (Empresa) - 29,99€"
+    - "Plan Autónomo - 9,99€"
+    - "Plan Pyme - 29,99€"
+    - "Plan Corporate - desde 69€"
+    - "Plan EDU - desde 39€"
   
 testimonials:
   - name: "Marc Tomás"
@@ -194,34 +196,37 @@ Tu negocio en Internet vigilado como lo haría un hacker... pero para avisarte a
 
 </div>
 
+<div class="my-5">
+<h3 class="radar-process-title">Así lo ves en tu panel</h3>
+<div class="row g-4 mb-2">
+  <div class="col-md-6"><picture><source srcset="/img/app-guardianradar.avif" type="image/avif"><img src="/img/app-guardianradar.webp" alt="Panel de GuardianRadar con riesgos, correos filtrados y seguridad del dominio" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture></div>
+  <div class="col-md-6"><picture><source srcset="/img/app-guardianradar-filtraciones.avif" type="image/avif"><img src="/img/app-guardianradar-filtraciones.webp" alt="Detalle de filtraciones de credenciales por correo en GuardianRadar" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture></div>
+</div>
+<p class="small text-muted text-center">Panel del cliente de GuardianRadar (datos de demostración)</p>
+
+</div>
+
 <div class="pricing-box">
   <div class="pricing-header">
-    <h3>Oferta de Lanzamiento</h3>
+    <h3>Planes y precios</h3>
     <p>Activa hoy tu Vigilancia Digital.</p>
   </div>
   
   <table class="styled-table">
     <thead>
-      <tr>
-        <th>Plan</th>
-        <th>Autónomo <small>(1 persona)</small></th>
-        <th>Pyme / Empresa <small>(Hasta 10)</small></th>
-      </tr>
+      <tr><th>Plan</th><th>Para</th><th>Dominios</th><th>Correos</th><th>Precio</th></tr>
     </thead>
     <tbody>
-      <tr>
-        <td>Precio Habitual</td>
-        <td class="crossed">29,99 €/mes</td>
-        <td class="crossed">49,99 €/mes</td>
-      </tr>
-      <tr class="offer-row">
-        <td><strong>OFERTA</strong></td>
-        <td><strong>9,99 € / mes</strong></td>
-        <td><strong>29,99 € / mes</strong></td>
-      </tr>
+      <tr><td>Autónomo</td><td>Autónomos</td><td>1</td><td>1</td><td><strong>9,99 €/mes</strong></td></tr>
+      <tr><td>Pyme</td><td>Pequeñas empresas</td><td>Hasta 3</td><td>Hasta 10</td><td><strong>29,99 €/mes</strong></td></tr>
+      <tr><td>Corporate PYME</td><td>Empresas</td><td>Hasta 4</td><td>11–50</td><td><strong>69 €/mes</strong></td></tr>
+      <tr><td>Corporate LARGE</td><td>Empresas</td><td>Hasta 5</td><td>51–200</td><td><strong>149 €/mes</strong></td></tr>
+      <tr><td>EDU S</td><td>Centros educativos</td><td>Hasta 3</td><td>Hasta 50</td><td><strong>39 €/mes</strong></td></tr>
+      <tr><td>EDU M</td><td>Centros educativos</td><td>Hasta 4</td><td>Hasta 100</td><td><strong>59 €/mes</strong></td></tr>
+      <tr><td>EDU L</td><td>Centros educativos</td><td>Hasta 5</td><td>Hasta 200</td><td><strong>75 €/mes</strong></td></tr>
     </tbody>
   </table>
-  <p class="pricing-note">*Precio bloqueado para los primeros 50 clientes*</p>
+  <p class="pricing-note">*Precios sin IVA. Precio bloqueado para los primeros 50 clientes. ¿Corporate o EDU? <a href="https://wa.me/34934153115?text=Hola%20GuardianHubX,%20quiero%20presupuesto%20de%20GuardianRadar%20Corporate%20o%20EDU." target="_blank" rel="noopener">Pide presupuesto por WhatsApp</a>.*</p>
 
   <div style="background-color: #e9ecef; padding: 15px; border-radius: 8px; margin: 20px 0; text-align: left; font-size: 0.95rem; border-left: 4px solid #0d2c56;">
     <strong>🧪 Extra Técnico (Opcional):</strong> ¿Quieres saber si tu web está mal configurada? Solicita un <strong>Informe Técnico de tu dominio</strong> (DNS, SSL, configuraciones expuestas) por un pago único de <strong>100 €</strong>.

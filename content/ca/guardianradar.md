@@ -42,8 +42,10 @@ popup:
   wa_intro: "HOLA! VULL ACTIVAR GUARDIAN RADAR"
   wa_ending: "Espero instruccions per al pagament."  
   plans:
-    - "Pla SOLO (Autònom) - 9,99€"
-    - "Pla SQUAD (Empresa) - 29,99€"
+    - "Pla Autònom - 9,99€"
+    - "Pla Pime - 29,99€"
+    - "Pla Corporate - des de 69€"
+    - "Pla EDU - des de 39€"
   
 testimonials:
   - name: "Marc Tomás"
@@ -192,34 +194,37 @@ El teu negoci a Internet vigilat com ho faria un hacker... però per avisar-te a
 
 </div>
 
+<div class="my-5">
+<h3 class="radar-process-title">Així ho veus al teu panell</h3>
+<div class="row g-4 mb-2">
+  <div class="col-md-6"><picture><source srcset="/img/app-guardianradar.avif" type="image/avif"><img src="/img/app-guardianradar.webp" alt="Panell de GuardianRadar amb riscos, correus filtrats i seguretat del domini" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture></div>
+  <div class="col-md-6"><picture><source srcset="/img/app-guardianradar-filtraciones.avif" type="image/avif"><img src="/img/app-guardianradar-filtraciones.webp" alt="Detall de filtracions de credencials per correu a GuardianRadar" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture></div>
+</div>
+<p class="small text-muted text-center">Panell del client de GuardianRadar (dades de demostració)</p>
+
+</div>
+
 <div class="pricing-box">
   <div class="pricing-header">
-    <h3>Oferta de Llançament</h3>
+    <h3>Plans i preus</h3>
     <p>Activa avui la teva Vigilància Digital.</p>
   </div>
   
   <table class="styled-table">
     <thead>
-      <tr>
-        <th>Pla</th>
-        <th>Autònom <small>(1 persona)</small></th>
-        <th>Pime / Empresa <small>(Fins a 10)</small></th>
-      </tr>
+      <tr><th>Pla</th><th>Per a</th><th>Dominis</th><th>Correus</th><th>Preu</th></tr>
     </thead>
     <tbody>
-      <tr>
-        <td>Preu Habitual</td>
-        <td class="crossed">29,99 €/mes</td>
-        <td class="crossed">49,99 €/mes</td>
-      </tr>
-      <tr class="offer-row">
-        <td><strong>OFERTA</strong></td>
-        <td><strong>9,99 € / mes</strong></td>
-        <td><strong>29,99 € / mes</strong></td>
-      </tr>
+      <tr><td>Autònom</td><td>Autònoms</td><td>1</td><td>1</td><td><strong>9,99 €/mes</strong></td></tr>
+      <tr><td>Pime</td><td>Petites empreses</td><td>Fins a 3</td><td>Fins a 10</td><td><strong>29,99 €/mes</strong></td></tr>
+      <tr><td>Corporate PYME</td><td>Empreses</td><td>Fins a 4</td><td>11–50</td><td><strong>69 €/mes</strong></td></tr>
+      <tr><td>Corporate LARGE</td><td>Empreses</td><td>Fins a 5</td><td>51–200</td><td><strong>149 €/mes</strong></td></tr>
+      <tr><td>EDU S</td><td>Centres educatius</td><td>Fins a 3</td><td>Fins a 50</td><td><strong>39 €/mes</strong></td></tr>
+      <tr><td>EDU M</td><td>Centres educatius</td><td>Fins a 4</td><td>Fins a 100</td><td><strong>59 €/mes</strong></td></tr>
+      <tr><td>EDU L</td><td>Centres educatius</td><td>Fins a 5</td><td>Fins a 200</td><td><strong>75 €/mes</strong></td></tr>
     </tbody>
   </table>
-  <p class="pricing-note">*Preu bloquejat per als primers 50 clients*</p>
+  <p class="pricing-note">*Preus sense IVA. Preu bloquejat per als primers 50 clients. Corporate o EDU? <a href="https://wa.me/34934153115?text=Hola%20GuardianHubX,%20vull%20pressupost%20de%20GuardianRadar%20Corporate%20o%20EDU." target="_blank" rel="noopener">Demana pressupost per WhatsApp</a>.*</p>
 
   <div style="background-color: #e9ecef; padding: 15px; border-radius: 8px; margin: 20px 0; text-align: left; font-size: 0.95rem; border-left: 4px solid #0d2c56;">
     <strong>🧪 Extra Tècnic (Opcional):</strong> Vols saber si el teu web està mal configurat? Sol·licita un <strong>Informe Tècnic del teu domini</strong> (DNS, SSL, configuracions exposades) per un pagament únic de <strong>100 €</strong>.

@@ -43,8 +43,10 @@ popup:
   wa_intro: "HI! I WANT TO ACTIVATE GUARDIAN RADAR"
   wa_ending: "Waiting for payment instructions."  
   plans:
-    - "SOLO Plan (Freelancer) - 9,99€"
-    - "SQUAD Plan (Company) - 29,99€"
+    - "Freelancer Plan - 9,99€"
+    - "SMB Plan - 29,99€"
+    - "Corporate Plan - from 69€"
+    - "EDU Plan - from 39€"
   
 testimonials:
   - name: "Marc Tomás"
@@ -194,34 +196,37 @@ Your business on the Internet monitored like a hacker would... but to warn you i
 
 </div>
 
+<div class="my-5">
+<h3 class="radar-process-title">What you see in your dashboard</h3>
+<div class="row g-4 mb-2">
+  <div class="col-md-6"><picture><source srcset="/img/app-guardianradar.avif" type="image/avif"><img src="/img/app-guardianradar.webp" alt="GuardianRadar dashboard with risks, leaked mailboxes and domain security" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture></div>
+  <div class="col-md-6"><picture><source srcset="/img/app-guardianradar-filtraciones.avif" type="image/avif"><img src="/img/app-guardianradar-filtraciones.webp" alt="Credential leak details per mailbox in GuardianRadar" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture></div>
+</div>
+<p class="small text-muted text-center">GuardianRadar client dashboard (demo data)</p>
+
+</div>
+
 <div class="pricing-box">
   <div class="pricing-header">
-    <h3>Launch Offer</h3>
+    <h3>Plans and pricing</h3>
     <p>Activate your Digital Surveillance today.</p>
   </div>
   
   <table class="styled-table">
     <thead>
-      <tr>
-        <th>Plan</th>
-        <th>Freelancer <small>(1 person)</small></th>
-        <th>SMB / Company <small>(Up to 10)</small></th>
-      </tr>
+      <tr><th>Plan</th><th>For</th><th>Domains</th><th>Mailboxes</th><th>Price</th></tr>
     </thead>
     <tbody>
-      <tr>
-        <td>Regular Price</td>
-        <td class="crossed">29,99 €/mo</td>
-        <td class="crossed">49,99 €/mo</td>
-      </tr>
-      <tr class="offer-row">
-        <td><strong>OFFER</strong></td>
-        <td><strong>9,99 € / mo</strong></td>
-        <td><strong>29,99 € / mo</strong></td>
-      </tr>
+      <tr><td>Freelancer</td><td>Freelancers</td><td>1</td><td>1</td><td><strong>9,99 €/mo</strong></td></tr>
+      <tr><td>SMB</td><td>Small businesses</td><td>Up to 3</td><td>Up to 10</td><td><strong>29,99 €/mo</strong></td></tr>
+      <tr><td>Corporate PYME</td><td>Companies</td><td>Up to 4</td><td>11–50</td><td><strong>69 €/mo</strong></td></tr>
+      <tr><td>Corporate LARGE</td><td>Companies</td><td>Up to 5</td><td>51–200</td><td><strong>149 €/mo</strong></td></tr>
+      <tr><td>EDU S</td><td>Schools</td><td>Up to 3</td><td>Up to 50</td><td><strong>39 €/mo</strong></td></tr>
+      <tr><td>EDU M</td><td>Schools</td><td>Up to 4</td><td>Up to 100</td><td><strong>59 €/mo</strong></td></tr>
+      <tr><td>EDU L</td><td>Schools</td><td>Up to 5</td><td>Up to 200</td><td><strong>75 €/mo</strong></td></tr>
     </tbody>
   </table>
-  <p class="pricing-note">*Price locked for the first 50 clients*</p>
+  <p class="pricing-note">*Prices exclude VAT. Price locked for the first 50 clients. Corporate or EDU? <a href="https://wa.me/34934153115?text=Hi%20GuardianHubX,%20I%20would%20like%20a%20quote%20for%20GuardianRadar%20Corporate%20or%20EDU." target="_blank" rel="noopener">Ask for a quote on WhatsApp</a>.*</p>
 
   <div style="background-color: #e9ecef; padding: 15px; border-radius: 8px; margin: 20px 0; text-align: left; font-size: 0.95rem; border-left: 4px solid #0d2c56;">
     <strong>🧪 Technical Extra (Optional):</strong> Want to know if your website is misconfigured? Request a <strong>Technical Domain Report</strong> (DNS, SSL, exposed configurations) for a one-time payment of <strong>100 €</strong>.
