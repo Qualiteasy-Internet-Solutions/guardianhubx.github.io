@@ -18,7 +18,7 @@ faq_items:
 <section class="bg-white py-1">
   <div class="container">
     <div class="row align-items-center">
-      <div class="col-lg-7 landing-slide-in-left">
+      <div class="col-lg-7">
         <h1 class="landing-section-title text-start mb-3" style="font-size: 2.5rem;">
           Ciberseguretat per a Empreses i Autònoms: comença vigilant el teu negoci
         </h1>
@@ -36,7 +36,7 @@ faq_items:
         </div>
         <p class="mt-3 mb-0 text-muted small"><i class="fas fa-certificate text-primary me-1"></i> Empresa amb certificat ENS categoria MITJANA · Membre d'ASCICAT</p>
       </div>
-      <div class="col-lg-5 text-center landing-slide-in-right mt-5 mt-lg-0">
+      <div class="col-lg-5 text-center mt-5 mt-lg-0">
         <picture><source srcset="/img/guardianradar-cover-1100.avif" type="image/avif"><img src="/img/guardianradar-cover-1100.webp" alt="GuardianRadar: vigilància digital per a autònoms i pimes" class="img-fluid" width="1100" height="600" fetchpriority="high"></picture>
       </div>
     </div>

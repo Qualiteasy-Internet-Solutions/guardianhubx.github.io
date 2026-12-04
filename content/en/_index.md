@@ -18,7 +18,7 @@ faq_items:
 <section class="bg-white py-1">
   <div class="container">
     <div class="row align-items-center">
-      <div class="col-lg-7 landing-slide-in-left">
+      <div class="col-lg-7">
         <h1 class="landing-section-title text-start mb-3" style="font-size: 2.5rem;">
           Cybersecurity for Businesses and Freelancers: start by monitoring your business
         </h1>
@@ -36,7 +36,7 @@ faq_items:
         </div>
         <p class="mt-3 mb-0 text-muted small"><i class="fas fa-certificate text-primary me-1"></i> ENS-certified company (MEDIUM category) · ASCICAT member</p>
       </div>
-      <div class="col-lg-5 text-center landing-slide-in-right mt-5 mt-lg-0">
+      <div class="col-lg-5 text-center mt-5 mt-lg-0">
         <picture><source srcset="/img/guardianradar-cover-1100.avif" type="image/avif"><img src="/img/guardianradar-cover-1100.webp" alt="GuardianRadar: digital monitoring for freelancers and SMBs" class="img-fluid" width="1100" height="600" fetchpriority="high"></picture>
       </div>
     </div>
