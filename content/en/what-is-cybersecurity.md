@@ -56,16 +56,16 @@ faq_items:
 <section class="landing-hero-section">
   <div class="container">
     <div class="row align-items-center">
-      <div class="col-lg-6 landing-fade-in">
+      <div class="col-lg-6">
         <h1 class="landing-hero-title">What is Cybersecurity? Your Shield in the Hyperconnected Era</h1>
         <p class="landing-hero-subtitle">It's not just about installing an antivirus. It's the strategy, technology, and culture that protect what matters most: your information, your operations, and your peace of mind.</p>
         <a href="/en/guardianradar/" class="landing-btn landing-btn-primary">
           Discover How GuardianHubX Protects You <i class="fas fa-arrow-right landing-arrow-soft-green"></i>
         </a>
       </div>
-      <div class="col-lg-6 text-center landing-slide-in-right">
+      <div class="col-lg-6 text-center">
         <div class="landing-hero-img-wrapper">
-          <img src="/img/cybersecurity-illustration.webp" alt="Cybersecurity and digital protection illustration" class="landing-hero-img-custom" width="500" height="400" loading="lazy">
+          <img src="/img/cybersecurity-illustration.webp" alt="Cybersecurity and digital protection illustration" class="landing-hero-img-custom" width="500" height="400" fetchpriority="high">
         </div>
       </div>
     </div>

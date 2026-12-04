@@ -53,7 +53,7 @@ faq_items:
 <section class="landing-hero-section">
 <div class="container">
 <div class="row align-items-center">
-<div class="col-lg-6 landing-fade-in">
+<div class="col-lg-6">
 <h1 class="landing-hero-title">Tipos de ataques cibernéticos: La guía que necesitas para protegerte</h1>
 <p class="landing-hero-subtitle">Los ciberataques ya no afectan solo a grandes corporaciones. Autónomos, pymes, centros educativos y empresas de cualquier tamaño son objetivos constantes. Conocer las amenazas es el primer paso para defenderte.</p>
 <div class="d-flex gap-3 flex-wrap">
@@ -62,9 +62,9 @@ Evalúa tu ciberseguridad <i class="fas fa-arrow-right landing-arrow-soft-green"
 </a>
 </div>
 </div>
-<div class="col-lg-6 text-center landing-slide-in-right">
+<div class="col-lg-6 text-center">
 <div class="landing-hero-img-wrapper">
-<img src="/img/tipos-ataques-ciberneticos-hero.webp" alt="Ilustración de infraestructura en la nube y tipos de ataques cibernéticos" class="landing-hero-img-custom" width="500" height="400" loading="lazy">
+<img src="/img/tipos-ataques-ciberneticos-hero.webp" alt="Ilustración de infraestructura en la nube y tipos de ataques cibernéticos" class="landing-hero-img-custom" width="500" height="400" fetchpriority="high">
 </div>
 </div>
 </div>

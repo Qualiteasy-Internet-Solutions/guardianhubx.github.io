@@ -93,16 +93,16 @@ faq_items:
 <section class="landing-hero-section">
 <div class="container">
   <div class="row align-items-center">
-    <div class="col-lg-6 landing-fade-in">
+    <div class="col-lg-6">
       <h1 class="landing-hero-title">Phishing: Qué es y cómo evitar. La amenaza número uno</h1>
       <p class="landing-hero-subtitle">Inicia el 91% de los ataques exitosos. Aprende a identificar correos falsos, entrenar a tu equipo y crear defensas que funcionan.</p>
       <a href="/es/formacion-phishing-software/" class="landing-btn landing-btn-primary">
         Entrena Tu Equipo Hoy <i class="fas fa-arrow-right landing-arrow-soft-green"></i>
       </a>
     </div>
-    <div class="col-lg-6 text-center landing-slide-in-right">
+    <div class="col-lg-6 text-center">
       <div class="landing-hero-img-wrapper">
-        <img src="/img/phishing-fishing-attack.svg" alt="Ilustración de ataque de phishing con caña de pescar y WiFi" class="landing-hero-img-custom" width="500" height="400" loading="lazy">
+        <img src="/img/phishing-fishing-attack.svg" alt="Ilustración de ataque de phishing con caña de pescar y WiFi" class="landing-hero-img-custom" width="500" height="400" fetchpriority="high">
       </div>
     </div>
   </div>

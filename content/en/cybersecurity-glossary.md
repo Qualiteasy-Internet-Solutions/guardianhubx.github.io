@@ -58,16 +58,16 @@ faq_items:
 <section class="landing-hero-section">
 <div class="container">
 <div class="row align-items-center">
-<div class="col-lg-6 landing-fade-in">
+<div class="col-lg-6">
 <h1 class="landing-hero-title">Cybersecurity Glossary: The Language of Digital Protection</h1>
 <p class="landing-hero-subtitle">100+ key terms every enterprise must master. From phishing to Zero Trust, find clear definitions, practical examples, and the context you need to protect yourself.</p>
 <a href="/en/guardianradar/" class="landing-btn landing-btn-primary">
 Discover how to apply these concepts <i class="fas fa-arrow-right landing-arrow-soft-green"></i>
 </a>
 </div>
-<div class="col-lg-6 text-center landing-slide-in-right">
+<div class="col-lg-6 text-center">
 <div class="landing-hero-img-wrapper">
-<img src="/uploads/diccionario-digital-seguridad-informatica.webp" alt="Digital glossary of cybersecurity concepts" class="landing-hero-img-custom" width="500" height="400" loading="lazy">
+<img src="/uploads/diccionario-digital-seguridad-informatica.webp" alt="Digital glossary of cybersecurity concepts" class="landing-hero-img-custom" width="500" height="400" fetchpriority="high">
 </div>
 </div>
 </div>

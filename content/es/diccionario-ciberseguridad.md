@@ -58,16 +58,16 @@ faq_items:
 <section class="landing-hero-section">
 <div class="container">
 <div class="row align-items-center">
-<div class="col-lg-6 landing-fade-in">
+<div class="col-lg-6">
 <h1 class="landing-hero-title">Diccionario de Ciberseguridad: El Lenguaje de la Protección Digital</h1>
 <p class="landing-hero-subtitle">100+ términos clave que toda empresa debe dominar. Desde phishing hasta Zero Trust, aquí encontrarás definiciones claras, ejemplos prácticos y el contexto que necesitas para protegerte.</p>
 <a href="/es/guardianradar/" class="landing-btn landing-btn-primary">
         Descubre cómo aplicar estos conceptos <i class="fas fa-arrow-right landing-arrow-soft-green"></i>
 </a>
 </div>
-<div class="col-lg-6 text-center landing-slide-in-right">
+<div class="col-lg-6 text-center">
 <div class="landing-hero-img-wrapper">
-<img src="/uploads/diccionario-digital-seguridad-informatica.webp" alt="Diccionario digital de conceptos ciberseguridad" class="landing-hero-img-custom" width="500" height="400" loading="lazy">
+<img src="/uploads/diccionario-digital-seguridad-informatica.webp" alt="Diccionario digital de conceptos ciberseguridad" class="landing-hero-img-custom" width="500" height="400" fetchpriority="high">
 </div>
 </div>
 </div>

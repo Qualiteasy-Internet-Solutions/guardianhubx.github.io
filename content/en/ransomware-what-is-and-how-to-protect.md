@@ -111,13 +111,13 @@ faq_items:
 <section class="landing-hero-section">
 <div class="container">
   <div class="row align-items-center">
-    <div class="col-lg-6 landing-fade-in">
+    <div class="col-lg-6">
       <h1 class="landing-hero-title">Ransomware: What is it and how to protect your business</h1>
       <p class="landing-hero-subtitle">A single attack can encrypt your servers, halt operations for weeks and generate devastating recovery costs. Learn how to prevent it.</p>
     </div>
-    <div class="col-lg-6 text-center landing-slide-in-right">
+    <div class="col-lg-6 text-center">
       <div class="landing-hero-img-wrapper">
-        <img src="/img/ransomware-attack-hero.webp" alt="Ransomware attack encrypting company data" class="landing-hero-img-custom img-fluid" width="500" height="400" loading="lazy">
+        <img src="/img/ransomware-attack-hero.webp" alt="Ransomware attack encrypting company data" class="landing-hero-img-custom img-fluid" width="500" height="400" fetchpriority="high">
       </div>
     </div>
   </div>

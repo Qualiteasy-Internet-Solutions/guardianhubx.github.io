@@ -33,7 +33,7 @@ faq_items:
 <section class="landing-hero-section">
   <div class="container">
     <div class="row align-items-center">
-      <div class="col-lg-6 landing-fade-in">
+      <div class="col-lg-6">
         <p class="landing-hero-subtitle">
           Más del <span class="highlight-circle">72%</span> de las empresas españolas ha sido víctima de un ciberataque en los últimos 12 meses.
         </p>
@@ -42,7 +42,7 @@ faq_items:
           EMPEZAR AHORA <i class="fas fa-arrow-right landing-arrow-soft-green"></i>
         </button>
       </div>
-      <div class="col-lg-6 text-center landing-slide-in-right">
+      <div class="col-lg-6 text-center">
         <div class="landing-hero-img-wrapper">
           <img src="/img/test-1.svg" alt="Monitor" class="img-fluid">
         </div>

@@ -93,16 +93,16 @@ faq_items:
 <section class="landing-hero-section">
 <div class="container">
   <div class="row align-items-center">
-    <div class="col-lg-6 landing-fade-in">
+    <div class="col-lg-6">
       <h1 class="landing-hero-title">Phishing: What is it and how to avoid. The number one threat</h1>
       <p class="landing-hero-subtitle">Initiates 91% of successful attacks. Learn to identify fake emails, train your team, and create defenses that work.</p>
       <a href="/en/cybersecurity-phishing-training/" class="landing-btn landing-btn-primary">
         Train Your Team Today <i class="fas fa-arrow-right landing-arrow-soft-green"></i>
       </a>
     </div>
-    <div class="col-lg-6 text-center landing-slide-in-right">
+    <div class="col-lg-6 text-center">
       <div class="landing-hero-img-wrapper">
-        <img src="/img/phishing-fishing-attack.svg" alt="Illustration of phishing attack with fishing rod and WiFi" class="landing-hero-img-custom" width="500" height="400" loading="lazy">
+        <img src="/img/phishing-fishing-attack.svg" alt="Illustration of phishing attack with fishing rod and WiFi" class="landing-hero-img-custom" width="500" height="400" fetchpriority="high">
       </div>
     </div>
   </div>

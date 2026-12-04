@@ -32,7 +32,7 @@ faq_items:
 <section class="landing-hero-section">
   <div class="container">
     <div class="row align-items-center">
-      <div class="col-lg-6 landing-fade-in">
+      <div class="col-lg-6">
         <p class="landing-hero-subtitle">
           More than <span class="highlight-circle">72%</span> of Spanish companies have been victims of cyberattacks in the last 12 months.
         </p>
@@ -41,7 +41,7 @@ faq_items:
           GET STARTED <i class="fas fa-arrow-right landing-arrow-soft-green"></i>
         </button>
       </div>
-      <div class="col-lg-6 text-center landing-slide-in-right">
+      <div class="col-lg-6 text-center">
         <div class="landing-hero-img-wrapper">
           <img src="/img/test-1.svg" alt="Cybersecurity Test Monitor" class="img-fluid">
         </div>

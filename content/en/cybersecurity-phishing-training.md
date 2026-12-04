@@ -27,7 +27,7 @@ faq_items:
 <section class="landing-hero-section">
   <div class="container">
     <div class="row align-items-center">
-      <div class="col-lg-6 landing-fade-in">
+      <div class="col-lg-6">
         <h1 class="landing-hero-title">WOULD YOU RECOGNIZE A PHISHING ATTEMPT?</h1>
         <p class="landing-hero-subtitle">Test your knowledge and strengthen your team’s security with realistic, automated simulations designed by ethical cybersecurity experts.</p>
         <p class="landing-hero-disclaimer">* Phishing is a technique used by cybercriminals to steal sensitive information like passwords or banking data.</p>
@@ -35,14 +35,14 @@ faq_items:
           START NOW <i class="fas fa-arrow-right landing-arrow-soft-green"></i>
         </a>
       </div>
-      <div class="col-lg-6 text-center landing-slide-in-right">
+      <div class="col-lg-6 text-center">
         <div class="landing-hero-img-wrapper">
           <img src="/img/formacion-phishing.svg" 
                alt="Phishing training software for businesses" 
                class="img-fluid landing-hero-img-custom"
                width="500"
                height="400"
-               loading="lazy">
+               fetchpriority="high">
         </div>
       </div>
     </div>

@@ -53,16 +53,16 @@ faq_items:
 <section class="landing-hero-section">
 <div class="container">
 <div class="row align-items-center">
-<div class="col-lg-6 landing-fade-in">
+<div class="col-lg-6">
 <h1 class="landing-hero-title">Tipus d'atacs cibernètics: La guia que necessites per protegir-te</h1>
 <p class="landing-hero-subtitle">Els ciberatacs ja no afecten només les grans corporacions. Autònoms, pimes, centres educatius i empreses de qualsevol mida són objectius constants. Conèixer les amenaces és el primer pas per defensar-te.</p>
 <a href="/ca/test-ciberseguretat/" class="landing-btn landing-btn-primary">
 Avalua la teva ciberseguretat <i class="fas fa-arrow-right landing-arrow-soft-green"></i>
 </a>
 </div>
-<div class="col-lg-6 text-center landing-slide-in-right">
+<div class="col-lg-6 text-center">
 <div class="landing-hero-img-wrapper">
-<img src="/img/tipos-ataques-ciberneticos-hero.webp" alt="Il·lustració d'infraestructura en núvol i tipus d'atacs cibernètics" class="landing-hero-img-custom" width="500" height="400" loading="lazy">
+<img src="/img/tipos-ataques-ciberneticos-hero.webp" alt="Il·lustració d'infraestructura en núvol i tipus d'atacs cibernètics" class="landing-hero-img-custom" width="500" height="400" fetchpriority="high">
 </div>
 </div>
 </div>

@@ -28,7 +28,7 @@ faq_items:
 <section class="landing-hero-section">
   <div class="container">
     <div class="row align-items-center">
-      <div class="col-lg-6 landing-fade-in">
+      <div class="col-lg-6">
         <h1 class="landing-hero-title">RECONÈIXES UN INTENT DE PHISHING?</h1>
         <p class="landing-hero-subtitle">Posa a prova els coneixements del teu equip amb simulacions realistes, automàtiques i dissenyades per experts en ciberseguretat ètica.</p>
         <p class="landing-hero-disclaimer">* El phishing és una tècnica usada per obtenir informació sensible fent-se passar per fonts de confiança.</p>
@@ -36,14 +36,14 @@ faq_items:
           COMENÇAR JA <i class="fas fa-arrow-right landing-arrow-soft-green"></i>
         </a>
       </div>
-      <div class="col-lg-6 text-center landing-slide-in-right">
+      <div class="col-lg-6 text-center">
         <div class="landing-hero-img-wrapper">
           <img src="/img/formacion-phishing.svg" 
                alt="Formació en phishing per empreses - Software de seguretat digital" 
                class="landing-hero-img-custom"
                width="500"
                height="400"
-               loading="lazy">
+               fetchpriority="high">
         </div>
       </div>
     </div>

@@ -35,7 +35,7 @@ faq_items:
 <section class="landing-hero-section">
 <div class="container">
 <div class="row align-items-center">
-<div class="col-lg-5 landing-fade-in">
+<div class="col-lg-5">
 <h1 class="landing-hero-title">BUSINESS CLOUD BACKUP SOLUTIONS</h1>
 <p class="landing-hero-subtitle">Professional backup for Microsoft 365, Google Workspace, virtual infrastructure and disaster recovery. Protect your business with Veeam Gold Partner technology and data stored in Spain.</p>
 <p class="landing-hero-disclaimer">* 81% of businesses using Microsoft 365 have suffered data loss due to accidental deletions, ransomware attacks or human error.</p>
@@ -43,9 +43,9 @@ faq_items:
 REQUEST INFORMATION <i class="fas fa-arrow-right landing-arrow-soft-green"></i>
 </a>
 </div>
-<div class="col-lg-7 text-center landing-slide-in-right">
+<div class="col-lg-7 text-center">
 <div class="landing-hero-img-wrapper">
-<img src="/img/hero-backup.png" alt="Enterprise cloud backup with Veeam and Brontobyte Cloud" class="landing-hero-img-custom backup-hero-img" width="700" height="560" loading="lazy">
+<img src="/img/hero-backup.png" alt="Enterprise cloud backup with Veeam and Brontobyte Cloud" class="landing-hero-img-custom backup-hero-img" width="700" height="560" fetchpriority="high">
 </div>
 </div>
 </div>

@@ -59,16 +59,16 @@ faq_items:
 <section class="landing-hero-section">
   <div class="container">
     <div class="row align-items-center">
-      <div class="col-lg-6 landing-fade-in">
+      <div class="col-lg-6">
         <h1 class="landing-hero-title">Què és la Ciberseguretat? El teu escut a l'era hiperconnectada</h1>
         <p class="landing-hero-subtitle">No es tracta només d'instal·lar un antivirus. És l'estratègia, la tecnologia i la cultura que protegeixen el que més importa: la teva informació, la teva operativa i la teva tranquil·litat.</p>
         <a href="/ca/guardianradar/" class="landing-btn landing-btn-primary">
           Descobreix com et protegeix GuardianHubX <i class="fas fa-arrow-right landing-arrow-soft-green"></i>
         </a>
       </div>
-      <div class="col-lg-6 text-center landing-slide-in-right">
+      <div class="col-lg-6 text-center">
         <div class="landing-hero-img-wrapper">
-          <img src="/img/cybersecurity-illustration.webp" alt="Il·lustració de ciberseguretat i protecció digital" class="landing-hero-img-custom" width="500" height="400" loading="lazy">
+          <img src="/img/cybersecurity-illustration.webp" alt="Il·lustració de ciberseguretat i protecció digital" class="landing-hero-img-custom" width="500" height="400" fetchpriority="high">
         </div>
       </div>
     </div>

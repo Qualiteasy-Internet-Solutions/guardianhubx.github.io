@@ -36,7 +36,7 @@ faq_items:
 <section class="landing-hero-section">
 <div class="container">
 <div class="row align-items-center">
-<div class="col-lg-5 landing-fade-in">
+<div class="col-lg-5">
 <h1 class="landing-hero-title">CÒPIES DE SEGURETAT PER A EMPRESES AL NÚVOL</h1>
 <p class="landing-hero-subtitle">Backup professional per a Microsoft 365, Google Workspace, infraestructura virtual i recuperació davant desastres. Protegeix el teu negoci amb tecnologia Veeam Gold Partner i dades a Espanya.</p>
 <p class="landing-hero-disclaimer">* El 81% de les empreses amb Microsoft 365 han patit pèrdua de dades per esborraments accidentals, atacs de ransomware o errors humans.</p>
@@ -44,9 +44,9 @@ faq_items:
 SOL·LICITAR INFORMACIÓ <i class="fas fa-arrow-right landing-arrow-soft-green"></i>
 </a>
 </div>
-<div class="col-lg-7 text-center landing-slide-in-right">
+<div class="col-lg-7 text-center">
 <div class="landing-hero-img-wrapper">
-<img src="/img/hero-backup.png" alt="Backup empresarial al núvol amb Veeam i Brontobyte Cloud" class="landing-hero-img-custom backup-hero-img" width="700" height="560" loading="lazy">
+<img src="/img/hero-backup.png" alt="Backup empresarial al núvol amb Veeam i Brontobyte Cloud" class="landing-hero-img-custom backup-hero-img" width="700" height="560" fetchpriority="high">
 </div>
 </div>
 </div>
