@@ -103,6 +103,15 @@ jobs:
           echo "Minifying JS..."
           find public -type f -name "*.js" -exec terser {} -c -m -o {} \;
 
+      # 5.5) Snapshot the currently published sitemaps (gh-pages) to diff against
+      - name: Snapshot published sitemaps
+        run: |
+          mkdir -p old_sitemaps
+          if git fetch --depth=1 origin gh-pages; then
+            for l in es ca en; do git show FETCH_HEAD:$l/sitemap.xml > old_sitemaps/$l.xml 2>/dev/null || true; done
+          fi
+        continue-on-error: true
+
       # 6) Deploy to GitHub Pages
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
@@ -113,90 +122,45 @@ jobs:
           user_name: "github-actions[bot]"
           user_email: "github-actions[bot]@users.noreply.github.com"
 
-      # 7) Notify Bing IndexNow about updated URLs (reads from generated sitemaps)
-      - name: Notify Bing IndexNow
+      # 7) IndexNow: submit ONLY URLs that are new or whose <lastmod> changed
+      #    vs. the previously published sitemap. Never the full sitemap
+      #    (Bing flags bulk/periodic batches). Covers pushes and scheduled posts.
+      - name: Notify IndexNow (changed URLs only)
         run: |
           python3 << 'PYTHON_EOF'
-          import re
-          import subprocess
-          import urllib.request
-          import json
+          import json, re, urllib.request
           from pathlib import Path
 
-          INDEXNOW_KEY = "69caace2e14746e7b6040ff8c5b15c48"
-          INDEXNOW_HOST = "guardianhubx.com"
-          INDEXNOW_KEY_LOCATION = "https://guardianhubx.com/69caace2e14746e7b6040ff8c5b15c48.txt"
-          INDEXNOW_API = "https://api.indexnow.org/indexnow"
+          KEY = "69caace2e14746e7b6040ff8c5b15c48"
+          URL_RE = re.compile(r'<url><loc>([^<]+)</loc>(?:<lastmod>([^<]*)</lastmod>)?')
 
-          # 1) Get changed content files from git
-          try:
-              result = subprocess.run(
-                  ["git", "diff", "--name-only", "HEAD~1..HEAD"],
-                  capture_output=True, text=True
-              )
-              changed_files = [f for f in result.stdout.strip().split('\n') if f]
-          except Exception:
-              changed_files = []
+          def entries(p):
+              return dict(URL_RE.findall(p.read_text())) if p.exists() else None
 
-          changed_content = [f for f in changed_files if f.startswith('content/')]
+          urls = []
+          for lang in ("es", "ca", "en"):
+              new = entries(Path(f"public/{lang}/sitemap.xml")) or {}
+              old = entries(Path(f"old_sitemaps/{lang}.xml"))
+              if old is None:
+                  print(f"{lang}: no previous sitemap, skipping (no full-site submit)")
+                  continue
+              urls += [u for u, lm in new.items() if old.get(u) != lm]
 
-          # 2) If content changed, extract real URLs from the generated sitemaps
-          urls = set()
-          if changed_content:
-              # Build set of slugs/filenames that changed
-              changed_stems = set()
-              for f in changed_content:
-                  stem = Path(f).stem  # e.g. "ataques-fuerza-bruta" from "content/es/blog/20260527-ataques-fuerza-bruta.md"
-                  changed_stems.add(stem)
-                  # Also match the numeric-prefix part stripped
-                  bare = re.sub(r'^\d{8}-', '', stem)
-                  changed_stems.add(bare)
-
-              # Read each language sitemap and keep URLs that match changed slugs
-              for lang in ('es', 'ca', 'en'):
-                  sitemap_path = Path(f'public/{lang}/sitemap.xml')
-                  if not sitemap_path.exists():
-                      # Fallback: root sitemap
-                      sitemap_path = Path('public/sitemap.xml')
-                  if not sitemap_path.exists():
-                      continue
-                  text = sitemap_path.read_text()
-                  for loc in re.findall(r'<loc>(https?://[^<]+)</loc>', text):
-                      path_part = loc.rstrip('/').split('/')[-1]
-                      if path_part in changed_stems or not changed_stems:
-                          urls.add(loc)
-
-          # 3) Fallback: read all sitemap URLs (scheduled builds or no content changes)
+          print(f"Changed URLs: {len(urls)}", *urls, sep="\n  ")
           if not urls:
-              print("No content changes detected — reading full sitemap for scheduled/full notify")
-              for sitemap_file in Path('public').rglob('sitemap.xml'):
-                  text = sitemap_file.read_text()
-                  for loc in re.findall(r'<loc>(https?://[^<]+)</loc>', text):
-                      urls.add(loc)
+              raise SystemExit(0)
 
-          url_list = list(urls)[:10000]
-          print(f"Notifying IndexNow about {len(url_list)} URLs...")
-          if url_list:
-              print(f"Sample: {url_list[:3]}")
-
-          payload = json.dumps({
-              "host": INDEXNOW_HOST,
-              "key": INDEXNOW_KEY,
-              "keyLocation": INDEXNOW_KEY_LOCATION,
-              "urlList": url_list
-          }).encode()
-
-          try:
-              req = urllib.request.Request(
-                  INDEXNOW_API,
-                  data=payload,
-                  headers={"Content-Type": "application/json"},
-                  method="POST"
-              )
-              with urllib.request.urlopen(req, timeout=15) as resp:
-                  print(f"✓ IndexNow OK: {resp.status} ({len(url_list)} URLs)")
-          except Exception as e:
-              print(f"⚠ IndexNow error: {e}")
-
+          req = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=json.dumps({
+                  "host": "guardianhubx.com",
+                  "key": KEY,
+                  "keyLocation": f"https://guardianhubx.com/{KEY}.txt",
+                  "urlList": urls,
+              }).encode(),
+              headers={"Content-Type": "application/json; charset=utf-8"},
+          )
+          with urllib.request.urlopen(req, timeout=15) as r:
+              print(f"✓ IndexNow {r.status}")
           PYTHON_EOF
         continue-on-error: true
