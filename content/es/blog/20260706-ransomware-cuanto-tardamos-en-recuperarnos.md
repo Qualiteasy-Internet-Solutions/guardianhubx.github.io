@@ -7,6 +7,8 @@ draft: false
 slug: "ransomware-cuanto-tardamos-en-recuperarnos"
 url: "/blog/ransomware-cuanto-tardamos-en-recuperarnos/"
 layout: "blog"
+lastmod: 2026-12-04T08:00:00+00:00
+translationKey: "ransomware-cuanto-tardamos-en-recuperarnos"
 categories:
   - ciberseguridad
 tags:
@@ -36,7 +38,6 @@ Un empleado abre un archivo adjunto. O hace clic en un enlace. En minutos, el so
 **Escenario real.** Lunes, 8:47 de la mañana. El equipo llega a la oficina y los sistemas no responden. El servidor de archivos está cifrado. El sistema de gestión de pedidos, inaccesible. El correo corporativo, bloqueado. Sin copia de seguridad reciente accesible, la empresa se enfrenta a dos opciones: pagar o reconstruir desde cero. Ninguna es buena.
 
 - **22 días** — tiempo medio de recuperación tras un ataque de ransomware
-- **60%** — de las pymes que sufren un ataque grave cierran en los 6 meses siguientes
 - **1 de 4** — empresas que pagan el rescate no recuperan todos sus datos
 
 ## El problema real no es el ataque. Es no estar preparado
@@ -52,13 +53,57 @@ El error más frecuente: tener copias de seguridad conectadas a la misma red que
 - Plan de recuperación documentado: quién hace qué y en qué orden
 - Tiempo de recuperación objetivo conocido por dirección (¿horas? ¿días?)
 - Segmentación de red para limitar la propagación
-- No asumir que el seguro cibernético cubre la paralización operativa sin verificarlo
-- No haber probado nunca una restauración real desde el backup
+- Saber qué cubre realmente el seguro de ciberriesgos en caso de paralización
+- Al menos una restauración real probada en los últimos meses
+
+## Los primeros 30 minutos
+
+Son las 8:30. Los empleados empiezan a llamar: no funciona el ERP, las carpetas compartidas tampoco, algunos ordenadores muestran errores y el correo empieza a fallar. ¿Qué hacemos? No dentro de tres horas: ahora.
+
+En esa primera media hora hay que responder, sin improvisar:
+
+- Quién dirige la respuesta y quién puede tomar decisiones.
+- Qué sistemas están afectados y si hay que aislar equipos de la red.
+- A quién hay que avisar: dirección, proveedor informático, aseguradora, clientes.
+- Cómo nos comunicamos si el correo no funciona.
+- Qué evidencias hay que conservar antes de tocar nada.
+
+Improvisar todo esto en mitad de un incidente multiplica la presión y los errores. Si está escrito en una página y todo el mundo sabe dónde está, se gana un tiempo precioso.
+
+## ¿Qué recuperamos primero?
+
+ERP, archivos, CRM, facturación, producción... Cada empresa tendrá un orden distinto, y ese orden **hay que decidirlo antes del incidente**, no durante. Para cada sistema conviene saber dos cosas: cuánto tiempo puede estar parado sin que el negocio se resienta seriamente, y cuántos datos (horas, días) podemos permitirnos perder. Esas dos respuestas definen la frecuencia de las copias y el orden de recuperación.
+
+## Tener copias no es lo mismo que poder recuperarse
+
+Puedes tener terabytes de [copias de seguridad](/es/copias-de-seguridad-empresa/) y aun así tardar semanas en volver a funcionar. Las preguntas incómodas:
+
+- ¿Cuándo restaurasteis una copia por última vez?
+- ¿Cuánto tardó?
+- ¿Quién sabe hacerlo, y qué pasa si esa persona está de vacaciones?
+- ¿Están disponibles las credenciales necesarias si el sistema principal ha caído?
+- ¿Podrían las copias verse afectadas por el mismo ataque?
+
+Si alguna respuesta es «no lo sé», ya has encontrado un punto que mejorar.
+
+## Haz la prueba: 30 minutos con dirección
+
+Reúne durante media hora a dirección, a quien lleve la informática y a los responsables de las áreas críticas. Plantea este escenario: **«Mañana a las 9:00 perdemos todos los sistemas durante 24 horas».** Y empezad a preguntar: ¿cómo trabajamos?, ¿a quién llamamos?, ¿qué recuperamos primero?, ¿cómo contactamos con los clientes?, ¿dónde están los teléfonos de emergencia?, ¿quién decide?
+
+Probablemente aparecerán problemas que ningún software había detectado. Eso también es hacer ciberseguridad.
 
 Pagar el rescate no garantiza recuperar los datos ni que el atacante no vuelva. La única protección real es no depender de esa decisión. Y eso se construye antes del ataque, no durante.
 
 Si el incidente ya ha ocurrido, aquí detallamos [qué hacer en los primeros 60 minutos tras un ataque de ransomware](/blog/guia-60-minutos-ataque-ransomware/). Y si quieres reforzar la prevención antes de que llegue ese momento, esta guía explica [cómo proteger tu red frente a ataques de ransomware](/blog/como-proteger-red-ataques-ransomware/).
 
 Invertir en una estrategia de backup robusta y en un plan de recuperación probado no es un gasto de IT. Es el seguro de vida operativo de la empresa. Y como todo seguro, su valor se mide el día que lo necesitas.
+
+## Preguntas frecuentes
+
+**¿Cuánto se tarda en recuperarse de un ransomware?** Depende sobre todo de la preparación: con copias aisladas, probadas y un plan escrito pueden ser horas o pocos días; sin ellos, semanas.
+
+**¿Hay que pagar el rescate?** Pagar no garantiza recuperar los datos ni que el atacante no vuelva, y financia nuevos ataques. La mejor posición es no depender de esa decisión.
+
+**¿Qué es un ejercicio de mesa?** Una reunión en la que se simula un incidente y se repasa qué haría cada persona. No requiere tecnología y es una de las formas más baratas de descubrir carencias.
 
 ¿Sabes cuánto tardaría tu empresa en recuperarse hoy si sufriera un ataque? En [GuardianHubX](/es/guardianradar/) podemos ayudarte a evaluarlo y a reforzar tu estrategia de continuidad.

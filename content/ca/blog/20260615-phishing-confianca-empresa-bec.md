@@ -7,6 +7,8 @@ draft: false
 slug: "phishing-confianca-empresa-bec"
 url: "/blog/ca/phishing-confianca-empresa-bec/"
 layout: "blog"
+lastmod: 2026-12-04T08:00:00+00:00
+translationKey: "phishing-confianza-empresa-bec"
 categories:
   - ciberseguretat
 tags:
@@ -52,6 +54,30 @@ LinkedIn mostra els noms del teu equip directiu, els seus càrrecs i les seves r
 
 **Noves incorporacions.** Encara no coneixen els processos interns ni els proveïdors. Més propenses a seguir instruccions sense verificar.
 
+## La variant més silenciosa: «t'envio la factura corregida»
+
+No tot el BEC arriba amb urgència i en nom del CEO. Una de les variants més rendibles és molt més tranquil·la. És dimarts al matí i administració rep un correu d'un proveïdor habitual: «Bon dia. T'adjunto la factura corregida. Hem canviat d'entitat bancària, així que per a aquest pagament fes servir el nou IBAN indicat al document».
+
+No hi ha amenaces ni faltes d'ortografia. La factura és real, el proveïdor és conegut i l'import té sentit. S'actualitza el compte, es fa la transferència i, dies després, arriba la trucada: «Encara no hem rebut el pagament».
+
+Un correu d'una empresa desconeguda que demanés 15.000 euros despertaria sospites. Però aquí el cervell troba senyals de legitimitat per tot arreu: coneixes el proveïdor, esperaves la factura, l'import quadra, el missatge continua una conversa real i la signatura és la de sempre. I aleshores deixem de comprovar **l'única cosa que ha canviat: el compte bancari**.
+
+Per aconseguir-ho, l'atacant pot suplantar l'adreça del proveïdor, registrar un domini gairebé idèntic o, en el pitjor dels casos, haver entrat abans en una bústia real (del proveïdor o teva) i haver llegit durant setmanes les converses, les factures i les dates de pagament. Com més context té, més convincent resulta.
+
+### El procediment que l'atura
+
+La regla és senzilla: **qualsevol canvi de compte bancari es verifica per un segon canal**. No serveix respondre el mateix correu preguntant si és correcte, ni trucar al telèfon que apareix en aquell missatge. Cal trucar al contacte habitual a un número que ja tinguessis registrat.
+
+Encara millor si el procés està escrit i no depèn que algú se'n recordi en aquell moment:
+
+1. Es rep la sol·licitud de canvi de compte.
+2. El canvi queda bloquejat temporalment.
+3. Una segona persona revisa la sol·licitud.
+4. Es contacta amb el proveïdor per un canal conegut prèviament.
+5. Només després de verificar-ho es modifica l'IBAN.
+
+No es tracta de complicar l'administració, sinó d'afegir fricció exactament allà on pot evitar una pèrdua. La mateixa lògica serveix quan l'estafador es fa passar per un treballador per desviar-ne la nòmina.
+
 ## Què pot fer una empresa per reduir aquest risc
 
 La tecnologia ajuda, però no resol aquest problema sola. La defensa més efectiva combina processos clars amb persones informades:
@@ -69,5 +95,13 @@ Saber que el phishing existeix no n'hi ha prou. La diferència entre un equip qu
 La plataforma de [formació en phishing de GuardianHubX](/ca/formacio-phishing-software/) permet llançar campanyes de phishing simulat completament personalitzades —adaptades al teu sector, el teu llenguatge intern i el teu nivell de risc— i mesurar en temps real qui hi faria clic, qui reportaria l'atac i qui necessita més formació.
 
 El phishing no explota vulnerabilitats de programari. Explota la confiança, la jerarquia i la bona voluntat de les persones. Per això no es resol només amb tecnologia: es resol també amb cultura, processos i un equip que hagi practicat com reaccionar abans que passi de debò.
+
+## Preguntes freqüents
+
+**Què és el frau BEC?** *Business Email Compromise*: atacs en què es fa servir el correu empresarial i l'enginyeria social perquè un treballador faci un pagament, lliuri informació o faci una altra acció en benefici de l'atacant.
+
+**Què és el frau del canvi d'IBAN?** Una variant del BEC en què se suplanta o es compromet un proveïdor perquè l'empresa li pagui en un compte controlat per delinqüents.
+
+**Com comprovo un canvi de compte bancari?** Trucant al proveïdor a un número que ja tinguessis, mai al que apareix al correu, i confirmant les dades noves abans de pagar.
 
 Vols detectar accessos anòmals abans que es converteixin en un incident? [GuardianRadar](/ca/guardianradar/) monitoritza la teva organització en temps real.

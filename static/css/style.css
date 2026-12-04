@@ -77,10 +77,12 @@ header {
 
 header img.logo {
     max-width: 280px;
+    height: auto; /* width/height attrs are for CLS only; keep aspect ratio when it shrinks */
 }
 
 header img.logo-petit {
     max-width: 200px;
+    height: auto;
 }
 
 .contact form button {

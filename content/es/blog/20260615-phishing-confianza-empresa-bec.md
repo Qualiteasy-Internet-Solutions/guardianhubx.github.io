@@ -7,6 +7,8 @@ draft: false
 slug: "phishing-confianza-empresa-bec"
 url: "/blog/phishing-confianza-empresa-bec/"
 layout: "blog"
+lastmod: 2026-12-04T08:00:00+00:00
+translationKey: "phishing-confianza-empresa-bec"
 categories:
   - ciberseguridad
 tags:
@@ -52,6 +54,30 @@ LinkedIn muestra los nombres de tu equipo directivo, sus cargos y sus relaciones
 
 **Nuevas incorporaciones.** No conocen aún los procesos internos ni a los proveedores. Más propensos a seguir instrucciones sin verificar.
 
+## La variante más silenciosa: «te envío la factura corregida»
+
+No todo el BEC llega con urgencia y en nombre del CEO. Una de las variantes más rentables es mucho más tranquila. Es martes por la mañana y administración recibe un correo de un proveedor habitual: «Buenos días. Te adjunto la factura corregida. Hemos cambiado de entidad bancaria, así que para este pago utiliza el nuevo IBAN indicado en el documento».
+
+No hay amenazas ni faltas de ortografía. La factura es real, el proveedor es conocido y el importe tiene sentido. Se actualiza la cuenta, se hace la transferencia y, días después, llega la llamada: «Todavía no hemos recibido el pago».
+
+Un correo de una empresa desconocida pidiendo 15.000 euros despertaría sospechas. Pero aquí el cerebro encuentra señales de legitimidad por todas partes: conoces al proveedor, esperabas la factura, el importe cuadra, el mensaje continúa una conversación real y la firma es la de siempre. Y entonces dejamos de comprobar **lo único que ha cambiado: la cuenta bancaria**.
+
+Para conseguirlo, el atacante puede suplantar la dirección del proveedor, registrar un dominio casi idéntico o, en el peor caso, haber entrado antes en un buzón real (del proveedor o tuyo) y leído durante semanas las conversaciones, las facturas y las fechas de pago. Cuanto más contexto tiene, más convincente resulta.
+
+### El procedimiento que lo detiene
+
+La regla es sencilla: **cualquier cambio de cuenta bancaria se verifica por un segundo canal**. No vale responder al mismo correo preguntando si es correcto, ni llamar al teléfono que aparece en ese mensaje. Hay que llamar al contacto habitual a un número que ya tuvieras registrado.
+
+Mejor aún si el proceso está escrito y no depende de que alguien se acuerde en el momento:
+
+1. Se recibe la solicitud de cambio de cuenta.
+2. El cambio queda bloqueado temporalmente.
+3. Una segunda persona revisa la solicitud.
+4. Se contacta con el proveedor por un canal conocido de antemano.
+5. Solo después de verificarlo se modifica el IBAN.
+
+No se trata de complicar la administración, sino de añadir fricción exactamente donde puede evitar una pérdida. La misma lógica sirve cuando el estafador se hace pasar por un empleado para desviar su nómina.
+
 ## Qué puede hacer una empresa para reducir este riesgo
 
 La tecnología ayuda, pero no resuelve este problema sola. La defensa más efectiva combina procesos claros con personas informadas:
@@ -69,5 +95,13 @@ Saber que el phishing existe no es suficiente. La diferencia entre un equipo que
 La plataforma de [formación en phishing de GuardianHubX](/es/formacion-phishing-software/) permite lanzar campañas de phishing simulado completamente personalizadas —adaptadas a tu sector, tu lenguaje interno y tu nivel de riesgo— y medir en tiempo real quién haría clic, quién reportaría el ataque y quién necesita más formación.
 
 El phishing no explota vulnerabilidades de software. Explota la confianza, la jerarquía y la buena voluntad de las personas. Por eso no se resuelve solo con tecnología: se resuelve también con cultura, procesos y un equipo que haya practicado cómo reaccionar antes de que ocurra de verdad.
+
+## Preguntas frecuentes
+
+**¿Qué es el fraude BEC?** *Business Email Compromise*: ataques en los que se usa el correo empresarial y la ingeniería social para que un empleado haga un pago, entregue información o realice otra acción en beneficio del atacante.
+
+**¿Qué es el fraude del cambio de IBAN?** Una variante del BEC en la que se suplanta o compromete a un proveedor para que la empresa le pague en una cuenta controlada por delincuentes.
+
+**¿Cómo compruebo un cambio de cuenta bancaria?** Llamando al proveedor a un número que ya tuvieras, nunca al que aparece en el correo, y confirmando los nuevos datos antes de pagar.
 
 ¿Quieres detectar accesos anómalos antes de que se conviertan en un incidente? [GuardianRadar](/es/guardianradar/) monitoriza tu organización en tiempo real.
