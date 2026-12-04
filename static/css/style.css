@@ -1,5 +1,14 @@
 /* DM Sans (self-hosted, variable 100-1000) */
 /* latin-ext */
+/* Metric-matched fallback so the DM Sans swap causes no layout shift (CLS). Measured vs Arial: width 0.934, asc .99, desc .31 */
+@font-face {
+  font-family: 'DM Sans Fallback';
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('Roboto');
+  size-adjust: 93.4%;
+  ascent-override: 106%;
+  descent-override: 33.2%;
+  line-gap-override: 0%;
+}
 @font-face {
   font-family: 'DM Sans';
   font-style: italic;
@@ -63,7 +72,7 @@ html {
 }
 
 body {
-    font-family: 'DM Sans', 'Helvetica Neue', sans-serif !important;
+    font-family: 'DM Sans', 'DM Sans Fallback', 'Helvetica Neue', sans-serif !important;
     background: linear-gradient(180deg, #ffffff 0%, #f8f9ff 100%) !important;
     color: var(--landing-text-dark) !important;
     line-height: 1.6 !important;
