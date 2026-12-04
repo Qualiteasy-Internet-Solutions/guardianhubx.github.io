@@ -6,6 +6,7 @@ ogImage: "/img/phishing-fishing-attack.svg"
 ogImageAlt: "Ilustración de ataque de phishing y protección contra correos falsos"
 translationKey: "phishing-what-is-how-to-avoid"
 date: 2026-02-22T00:00:00+00:00
+lastmod: 2026-12-04
 layout: "landing-ciberseguridad"
 translations:
 - lang: ca
@@ -18,7 +19,7 @@ faq_items:
 - question: "¿Cuál es la diferencia entre phishing, smishing y vishing?"
   answer: "Phishing utiliza correo electrónico, smishing usa SMS/mensajería móvil, y vishing emplea llamadas telefónicas. Todos comparten el mismo objetivo: manipular mediante ingeniería social. El vishing es particularmente efectivo porque la voz genera más confianza que un email, especialmente cuando usan tecnología para clonar la voz de un superior."
 - question: "¿Qué es el fraude del CEO y por qué es tan peligroso?"
-  answer: "El fraude del CEO (CEO fraud o BEC) es un ataque dirigido a empleados con acceso a pagos, suplantando al director general. El atacante solicita una transferencia urgente aprovechando la presión jerárquica. Es peligroso porque causa pérdidas financieras directas e inmediatas, often irrecuperables. En 2025, millones de euros fueron robados en Europa mediante esta técnica."
+  answer: "El fraude del CEO (CEO fraud o BEC) es un ataque dirigido a empleados con acceso a pagos, suplantando al director general. El atacante solicita una transferencia urgente aprovechando la presión jerárquica. Es peligroso porque causa pérdidas financieras directas e inmediatas, a menudo irrecuperables. En 2025, millones de euros fueron robados en Europa mediante esta técnica."
 - question: "¿Cómo puedo identificar un correo de phishing?"
   answer: "Busca señales de alerta: urgencia extrema, solicitudes de confidencialidad, enlaces sospechosos, errores gramaticales, direcciones de correo ligeramente diferentes, solicitudes de contraseña, adjuntos inesperados. Verifica los detalles del remitente, mantén el cursor sobre enlaces sin hacer clic, y cuando tengas dudas, contacta directamente a la empresa por teléfono."
 - question: "¿Por qué la formación es más importante que solo la tecnología?"
@@ -27,6 +28,10 @@ faq_items:
   answer: "Una simulación de phishing es el envío controlado de correos fraudulentos para medir la vulnerabilidad de tu equipo sin riesgo real. Si un empleado cae en la trampa, recibe un 'momento educativo' explicando qué debería haber visto. Es la herramienta más efectiva para entrenar al factor humano de manera práctica."
 - question: "¿Qué debo hacer si caigo en un ataque de phishing?"
   answer: "Actúa rápidamente siguiendo el modelo I.C.E.R.: Identificar qué información se comprometió, Contener bloqueando acceso a cuentas, Erradicar el malware, Recuperar desde copias de seguridad. Notifica a tu equipo de IT, cambia contraseñas inmediatamente, avisa al banco si datos financieros están comprometidos, y reporta el incidente a INCIBE (017)."
+- question: "¿Cuáles son los tipos de phishing más comunes?"
+  answer: "Los más comunes son el phishing por correo electrónico, el smishing (SMS y WhatsApp), el vishing (llamadas telefónicas), el quishing (códigos QR), el spear phishing (ataques personalizados), el whaling (dirigido a directivos), el clone phishing (copia de un correo legítimo) y el fraude del CEO o BEC. Muchos se combinan con spoofing, la falsificación del remitente."
+- question: "¿Qué es el spoofing?"
+  answer: "El spoofing es la falsificación de la identidad de un remitente: una dirección de correo, un número de teléfono, un dominio o una web que imitan a una persona o empresa de confianza. Es la base de la mayoría de ataques de phishing. En el correo se combate configurando SPF, DKIM y DMARC en tu dominio y formando al equipo para verificar remitentes."
 ---
 
 <script type="application/ld+json">
@@ -149,7 +154,7 @@ faq_items:
 <section class="landing-section landing-section-alt">
 <div class="container">
   <h2 class="landing-section-title landing-fade-in">Tipos de Phishing: Conoce el Enemigo</h2>
-  <p class="landing-section-subtitle landing-fade-in">El phishing no es solo correo electrónico. Evoluciona constantemente, adaptándose a nuevos canales y aprovechando nuevas tecnologías como la IA y los deepfakes.</p>
+  <p class="landing-section-subtitle landing-fade-in">Los principales tipos de phishing son: phishing por correo, smishing (SMS y mensajería), vishing (llamadas), quishing (códigos QR), spear phishing (ataques personalizados), whaling (dirigido a directivos), spoofing (suplantación del remitente) y clone phishing (copia de un correo legítimo). Todos buscan lo mismo: engañarte para que entregues credenciales, dinero o acceso.</p>
   <div class="row g-4">
     <div class="col-lg-6 col-md-6 landing-fade-in">
       <div class="landing-benefit-card">
@@ -203,6 +208,24 @@ faq_items:
         </div>
         <h3 class="landing-benefit-title">Whale Phishing</h3>
         <p class="landing-benefit-text">Variante del spear phishing dirigida exclusivamente a altos ejecutivos y personas con acceso a fondos críticos. El objetivo es mucho más valioso, por lo que el ataque es más sofisticado.</p>
+      </div>
+    </div>
+    <div class="col-lg-6 col-md-6 landing-fade-in">
+      <div class="landing-benefit-card">
+        <div class="landing-benefit-icon">
+          <i class="fas fa-user-secret"></i>
+        </div>
+        <h3 class="landing-benefit-title">Spoofing</h3>
+        <p class="landing-benefit-text">Suplantación del remitente: el atacante falsifica la dirección de correo, el número de teléfono o el dominio para que el mensaje parezca venir de alguien de confianza. Es la técnica base de casi todos los demás tipos de phishing y se frena con SPF, DKIM y DMARC.</p>
+      </div>
+    </div>
+    <div class="col-lg-6 col-md-6 landing-fade-in">
+      <div class="landing-benefit-card">
+        <div class="landing-benefit-icon">
+          <i class="fas fa-clone"></i>
+        </div>
+        <h3 class="landing-benefit-title">Clone Phishing</h3>
+        <p class="landing-benefit-text">El atacante copia un correo legítimo que ya recibiste (una factura, un envío, una notificación) y lo reenvía casi idéntico, cambiando solo el enlace o el adjunto por uno malicioso. Funciona porque el mensaje te resulta familiar.</p>
       </div>
     </div>
   </div>

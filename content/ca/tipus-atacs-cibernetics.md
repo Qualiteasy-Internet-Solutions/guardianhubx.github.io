@@ -98,7 +98,7 @@ Avalua la teva ciberseguretat <i class="fas fa-arrow-right landing-arrow-soft-gr
 <p class="mb-3 landing-text-muted">Un atac cibernètic és qualsevol intent maliciós d'accedir, robar, alterar o destruir sistemes informàtics, xarxes, dispositius o dades digitals. Els ciberdelinqüents utilitzen diferents tècniques depenent del seu objectiu: robar credencials, segrestar informació, paralitzar operacions, espiar comunicacions, obtenir beneficis econòmics o filtrar dades confidencials.</p>
 <p class="mb-3 landing-text-muted">En l'actualitat, els atacs automatitzats mitjançant <strong>intel·ligència artificial</strong> i eines de <strong>malware com a servei (MaaS)</strong> han multiplicat exponencialment l'exposició d'empreses de qualsevol mida.</p>
 <p class="mb-4 landing-text-muted">Els atacants poden explotar vulnerabilitats tècniques (fallades de seguretat, software sense actualitzar) però també debilitats humanes (confiança, urgència, desconeixement) mitjançant <strong>enginyeria social</strong> cada vegada més sofisticada.</p>
-<a href="/ca/que-es-la-ciberseguritat/" class="landing-btn landing-btn-primary">
+<a href="/ca/que-es-la-ciberseguretat/" class="landing-btn landing-btn-primary">
 Aprèn més sobre ciberseguretat <i class="fas fa-arrow-right landing-arrow-soft-green"></i>
 </a>
 </div>
@@ -630,7 +630,7 @@ Avalua la teva ciberseguretat amb el nostre test gratuit <i class="fas fa-arrow-
 <div class="card-body">
 <h6 class="card-title" style="color: #E74C3C;">🎯 Què és Ciberseguretat?</h6>
 <p class="card-text small">Concepte fonamental: més allà d'antivirus. La Tríada CIA i amenaces actuals.</p>
-<a href="/ca/que-es-la-ciberseguritat/" class="btn btn-sm btn-outline-primary">Llegir guia →</a>
+<a href="/ca/que-es-la-ciberseguretat/" class="btn btn-sm btn-outline-primary">Llegir guia →</a>
 </div>
 </div>
 </div>

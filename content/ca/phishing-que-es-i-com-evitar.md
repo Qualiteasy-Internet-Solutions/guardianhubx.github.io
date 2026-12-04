@@ -5,6 +5,7 @@ ogImage: "/img/phishing-fishing-attack.svg"
 ogImageAlt: "Il·lustració d'atac de phishing i protecció contra correus falsos"
 translationKey: "phishing-what-is-how-to-avoid"
 date: 2026-02-22T00:00:00+00:00
+lastmod: 2026-12-04
 layout: "landing-ciberseguridad"
 translations:
 - lang: es
@@ -26,6 +27,10 @@ faq_items:
   answer: "Una simulació de phishing és l'enviament controlat de correus fraudulents per mesurar la vulnerabilitat del teu equip sense risc real. Si un empleat cau en la trampa, rep un 'moment educatiu' explicant què hauria hagut de veure. És l'eina més efectiva per entrenar el factor humà de manera pràctica."
 - question: "Què haig de fer si caig en un atac de phishing?"
   answer: "Actua ràpidament seguint el model I.C.E.R.: Identificar quina informació es va comprometre, Contenir bloquejant accés a comptes, Erradicar el malware, Recuperar des de còpies de seguretat. Notifica al teu equip d'IT, canvia les contraseyes immediatament, avisa al banc si dades financeres estan compromeses, i reporta l'incident a INCIBE (017)."
+- question: "Quins són els tipus de phishing més habituals?"
+  answer: "Els més habituals són el phishing per correu electrònic, l'smishing (SMS i WhatsApp), el vishing (trucades telefòniques), el quishing (codis QR), l'spear phishing (atacs personalitzats), el whaling (adreçat a directius), el clone phishing (còpia d'un correu legítim) i el frau del CEO o BEC. Molts es combinen amb l'spoofing, la falsificació del remitent."
+- question: "Què és l'spoofing?"
+  answer: "L'spoofing és la falsificació de la identitat d'un remitent: una adreça de correu, un número de telèfon, un domini o un web que imiten una persona o empresa de confiança. És la base de la majoria d'atacs de phishing. En el correu es combat configurant SPF, DKIM i DMARC al teu domini i formant l'equip perquè verifiqui els remitents."
 ---
 
 <script type="application/ld+json">
@@ -148,7 +153,7 @@ faq_items:
 <section class="landing-section landing-section-alt">
 <div class="container">
   <h2 class="landing-section-title landing-fade-in">Tipus de Phishing: Coneix l'Enemic</h2>
-  <p class="landing-section-subtitle landing-fade-in">El phishing no és només correu electrònic. Evoluciona constantment, adaptant-se a nous canals i aprofitant noves tecnologies com la IA i els deepfakes.</p>
+  <p class="landing-section-subtitle landing-fade-in">Els principals tipus de phishing són: phishing per correu, smishing (SMS i missatgeria), vishing (trucades), quishing (codis QR), spear phishing (atacs personalitzats), whaling (adreçat a directius), spoofing (suplantació del remitent) i clone phishing (còpia d'un correu legítim). Tots busquen el mateix: enganyar-te perquè lliuris credencials, diners o accés.</p>
   <div class="row g-4">
     <div class="col-lg-6 col-md-6 landing-fade-in">
       <div class="landing-benefit-card">
@@ -202,6 +207,24 @@ faq_items:
         </div>
         <h3 class="landing-benefit-title">Whale Phishing</h3>
         <p class="landing-benefit-text">Variant del spear phishing dirigida exclusivament a alts executius i persones amb accés a fons crítics. L'objectiu és molt més valuós, per la qual cosa l'atac és més sofisticat.</p>
+      </div>
+    </div>
+    <div class="col-lg-6 col-md-6 landing-fade-in">
+      <div class="landing-benefit-card">
+        <div class="landing-benefit-icon">
+          <i class="fas fa-user-secret"></i>
+        </div>
+        <h3 class="landing-benefit-title">Spoofing</h3>
+        <p class="landing-benefit-text">Suplantació del remitent: l'atacant falsifica l'adreça de correu, el número de telèfon o el domini perquè el missatge sembli d'algú de confiança. És la tècnica base de gairebé tots els altres tipus de phishing i s'atura amb SPF, DKIM i DMARC.</p>
+      </div>
+    </div>
+    <div class="col-lg-6 col-md-6 landing-fade-in">
+      <div class="landing-benefit-card">
+        <div class="landing-benefit-icon">
+          <i class="fas fa-clone"></i>
+        </div>
+        <h3 class="landing-benefit-title">Clone Phishing</h3>
+        <p class="landing-benefit-text">L'atacant copia un correu legítim que ja has rebut (una factura, un enviament, una notificació) i el reenvia gairebé idèntic, canviant només l'enllaç o l'adjunt per un de maliciós. Funciona perquè el missatge et resulta familiar.</p>
       </div>
     </div>
   </div>

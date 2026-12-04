@@ -6,6 +6,7 @@ ogImage: "/img/phishing-fishing-attack.svg"
 ogImageAlt: "Illustration of phishing attack and protection against fake emails"
 translationKey: "phishing-what-is-how-to-avoid"
 date: 2026-02-22T00:00:00+00:00
+lastmod: 2026-12-04
 layout: "landing-ciberseguridad"
 translations:
 - lang: es
@@ -27,6 +28,10 @@ faq_items:
   answer: "A phishing simulation is the controlled sending of fraudulent emails to measure your team's vulnerability without real risk. If an employee falls for it, they receive an 'educational moment' explaining what they should have noticed. It is the most effective tool for training the human factor in a practical way."
 - question: "What should I do if I fall for a phishing attack?"
   answer: "Act quickly following the I.C.E.R. model: Identify what information was compromised, Contain by blocking access to accounts, Eradicate malware, Recover from backups. Notify your IT team, change passwords immediately, alert your bank if financial data is compromised, and report the incident to INCIBE (017)."
+- question: "What are the most common types of phishing?"
+  answer: "The most common are email phishing, smishing (SMS and WhatsApp), vishing (phone calls), quishing (QR codes), spear phishing (targeted attacks), whaling (aimed at executives), clone phishing (a copy of a legitimate email) and CEO fraud or BEC. Many are combined with spoofing, which fakes the sender's identity."
+- question: "What is spoofing?"
+  answer: "Spoofing is faking a sender's identity: an email address, phone number, domain or website that imitates a trusted person or company. It underpins most phishing attacks. For email, you counter it by configuring SPF, DKIM and DMARC on your domain and training your team to verify senders."
 ---
 
 <script type="application/ld+json">
@@ -146,7 +151,7 @@ faq_items:
 <section class="landing-section landing-section-alt">
 <div class="container">
   <h2 class="landing-section-title landing-fade-in">Phishing Types: Know Your Enemy</h2>
-  <p class="landing-section-subtitle landing-fade-in">Phishing is not just email. It constantly evolves, adapting to new channels and leveraging new technologies like AI and deepfakes.</p>
+  <p class="landing-section-subtitle landing-fade-in">The main types of phishing are: email phishing, smishing (SMS and messaging apps), vishing (phone calls), quishing (QR codes), spear phishing (targeted attacks), whaling (aimed at executives), spoofing (faking the sender) and clone phishing (a copy of a legitimate email). They all want the same thing: to trick you into handing over credentials, money or access.</p>
   <div class="row g-4">
     <div class="col-lg-6 col-md-6 landing-fade-in">
       <div class="landing-benefit-card">
@@ -200,6 +205,24 @@ faq_items:
         </div>
         <h3 class="landing-benefit-title">Whale Phishing</h3>
         <p class="landing-benefit-text">A variant of spear phishing targeting exclusively senior executives and people with access to critical funds. The target is much more valuable, so the attack is more sophisticated.</p>
+      </div>
+    </div>
+    <div class="col-lg-6 col-md-6 landing-fade-in">
+      <div class="landing-benefit-card">
+        <div class="landing-benefit-icon">
+          <i class="fas fa-user-secret"></i>
+        </div>
+        <h3 class="landing-benefit-title">Spoofing</h3>
+        <p class="landing-benefit-text">The attacker fakes the email address, phone number or domain so the message appears to come from someone you trust. It is the building block of almost every other type of phishing, and SPF, DKIM and DMARC are what stop it.</p>
+      </div>
+    </div>
+    <div class="col-lg-6 col-md-6 landing-fade-in">
+      <div class="landing-benefit-card">
+        <div class="landing-benefit-icon">
+          <i class="fas fa-clone"></i>
+        </div>
+        <h3 class="landing-benefit-title">Clone Phishing</h3>
+        <p class="landing-benefit-text">The attacker copies a legitimate email you have already received (an invoice, a delivery, a notification) and resends it almost unchanged, swapping only the link or attachment for a malicious one. It works because the message looks familiar.</p>
       </div>
     </div>
   </div>

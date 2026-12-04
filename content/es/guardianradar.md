@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-04
 title: "GuardianRadar | Ciberseguridad para Autónomos y Pymes"
 description: "Protege tu negocio de hackers y filtraciones. Servicio de vigilancia digital y alertas para autónomos y pequeñas empresas. Sin instalaciones. Desde 9,99€."
 
@@ -70,6 +71,8 @@ testimonials:
 faq_title: "Preguntas Frecuentes y Dudas Habituales"
 faq_subtitle: "Resolvemos las dudas que suelen tener nuestros clientes antes de empezar."
 faq_items:
+  - question: "¿Qué es la monitorización de la dark web?"
+    answer: "La monitorización de la dark web es un servicio que rastrea de forma continua foros, mercados clandestinos y bases de datos filtradas en busca de información de tu empresa: correos corporativos, contraseñas, datos bancarios o documentos. Si aparece algo, recibes una alerta para cambiar credenciales y actuar antes de que los delincuentes lo usen. GuardianRadar lo incluye en la cuota mensual, sin instalar nada en tus equipos."
   - question: "¿Qué servicios incluye exactamente la cuota mensual?"
     answer: "Tu suscripción activa inmediatamente estos **7 puntos de defensa**:<br>
     1. **Vigilancia de Dominio:** Detectamos imitadores de tu web.<br>

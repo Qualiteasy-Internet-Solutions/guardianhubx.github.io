@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-04
 title: "GuardianRadar | Cybersecurity for Small Businesses"
 hero_title: "GuardianRadar: Digital Surveillance"
 
@@ -69,6 +70,8 @@ testimonials:
 faq_title: "Frequently Asked Questions"
 faq_subtitle: "We answer the doubts our clients usually have before starting."
 faq_items:
+  - question: "What is dark web monitoring?"
+    answer: "Dark web monitoring is a service that continuously scans forums, underground marketplaces and leaked databases for your company's information: business email addresses, passwords, banking details or documents. If something turns up, you get an alert so you can change credentials and act before criminals use it. GuardianRadar includes it in the monthly fee, with nothing to install on your devices."
   - question: "What exactly does the monthly fee cover?"
     answer: "Your subscription immediately activates these **7 defense points**:<br>
     1. **Domain Monitoring:** We detect website imitators.<br>

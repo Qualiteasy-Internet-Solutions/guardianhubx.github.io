@@ -12,10 +12,10 @@
     {{ if $index }},{{ end }}
     {
       "@type": "Question",
-      "name": "{{ $item.question | safeJS }}",
+      "name": {{ $item.question | plainify | jsonify | safeJS }},
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "{{ $item.answer | safeJS }}"
+        "text": {{ $item.answer | markdownify | plainify | htmlUnescape | jsonify | safeJS }}
       }
     }
     {{ end }}

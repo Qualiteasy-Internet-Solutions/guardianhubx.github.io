@@ -1,5 +1,6 @@
 ---
 title: "Diccionari de Ciberseguretat: Referència Ràpida 2026"
+lastmod: 2026-12-04
 description: "Referència interactiva de 100+ termes de ciberseguretat. Phishing, ransomware, Zero Trust, firewall i més. Domina el llenguatge de la seguretat digital."
 ogImage: "/img/diccionario-digital-seguridad-informatica.webp"
 ogImageAlt: "Diccionari digital de ciberseguretat i conceptes de seguretat informàtica"
@@ -21,6 +22,12 @@ faq_items:
     answer: "Malware és el terme general per a qualsevol software maliciós. Un virus és un tipus específic que necessita d'un programa amfitrió per a propagar-se. El ransomware és malware que xifra fitxers i exigeix rescat. Tots són malware, però no tot malware és un virus o ransomware."
   - question: "Per què hauria de fer backup si tinc antivirus?"
     answer: "L'antivirus prevé alguns atacs, però no tots. Si sofres ransomware, un atac dirigit o pèrdua de dades, el backup és la teva xarxa de seguretat final. Sense backup, perds informació irrecuperablement."
+  - question: "Què és un cuc informàtic?"
+    answer: "Un cuc informàtic és un tipus de programari maliciós que es replica i es propaga automàticament d'un equip a un altre a través de la xarxa, sense que l'usuari hagi d'obrir cap fitxer. A diferència d'un virus, no necessita enganxar-se a un altre programa. Es combat mantenint els sistemes actualitzats, segmentant la xarxa i protegint els equips."
+  - question: "Què és un exploit en ciberseguretat?"
+    answer: "Un exploit és un fragment de codi o una tècnica que aprofita una vulnerabilitat d'un programa o sistema per fer una cosa que no hauria de permetre, com prendre el control de l'equip o robar dades. Si la vulnerabilitat encara no té pegat, s'anomena exploit de dia zero (zero-day). La millor defensa és aplicar les actualitzacions de seguretat com més aviat millor."
+  - question: "Què és una backdoor o porta del darrere?"
+    answer: "Una backdoor o porta del darrere és un accés ocult que permet entrar en un sistema sense passar per l'autenticació normal. La pot instal·lar un atacant després d'una intrusió o pot venir amagada en programari compromès. És perillosa perquè permet tornar a entrar encara que canviïs les contrasenyes; per això, després d'un incident, cal revisar a fons els accessos remots i els usuaris."
 ---
 
 <script type="application/ld+json">
@@ -255,8 +262,30 @@ faq_items:
 <i class="fas fa-dagger"></i>
 </div>
 <h5 class="landing-benefit-title">⚔️ Exploit</h5>
-<p class="landing-benefit-text"><strong>Codi o tècnica que aprofita una vulnerabilitat.</strong> Transforma una debilitat en accés no autoritzat. La finestra entre vulnerabilitat i pegat és crítica.</p>
+<p class="landing-benefit-text"><strong>Un exploit és un codi o una tècnica que aprofita una vulnerabilitat d'un programa o sistema.</strong> Converteix una fallada de seguretat en accés no autoritzat, robatori de dades o execució de programari maliciós. La finestra entre la publicació de la vulnerabilitat i la instal·lació del pegat és crítica.</p>
 <small class="text-muted">→ Zero-day: Exploit sense pegat disponible (risc màxim)</small>
+</div>
+</div>
+
+<div class="col-lg-6 col-md-6 landing-fade-in">
+<div class="landing-benefit-card">
+<div class="landing-benefit-icon">
+<i class="fas fa-bug"></i>
+</div>
+<h5 class="landing-benefit-title">🪱 Cuc informàtic</h5>
+<p class="landing-benefit-text"><strong>Un cuc informàtic és un programari maliciós que es replica i es propaga sol d'un equip a un altre a través de la xarxa, sense que ningú hagi d'obrir cap fitxer.</strong> A diferència del virus, no necessita un programa amfitrió ni la intervenció de l'usuari. Satura xarxes i sovint obre la porta a altres atacs, com el ransomware.</p>
+<small class="text-muted">→ Exemple: WannaCry (2017) va infectar més de 200.000 equips en pocs dies</small>
+</div>
+</div>
+
+<div class="col-lg-6 col-md-6 landing-fade-in">
+<div class="landing-benefit-card">
+<div class="landing-benefit-icon">
+<i class="fas fa-door-open"></i>
+</div>
+<h5 class="landing-benefit-title">🚪 Backdoor (porta del darrere)</h5>
+<p class="landing-benefit-text"><strong>Una backdoor o porta del darrere és un accés ocult a un sistema que permet entrar sense passar per l'autenticació normal.</strong> La pot instal·lar un atacant després d'una intrusió o pot venir amagada en programari compromès. Li permet tornar a entrar quan vulgui, encara que canviïs les contrasenyes.</p>
+<small class="text-muted">→ Defensa: actualitzar, revisar els accessos remots i monitorar les connexions</small>
 </div>
 </div>
 

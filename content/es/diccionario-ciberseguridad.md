@@ -1,5 +1,6 @@
 ---
 title: "Diccionario de Ciberseguridad: Referencia Rápida 2026"
+lastmod: 2026-12-04
 description: "Referencia interactiva de 100+ términos de ciberseguridad. Phishing, ransomware, Zero Trust, firewall y más. Domina el lenguaje de la seguridad digital."
 ogImage: "/img/diccionario-digital-seguridad-informatica.webp"
 ogImageAlt: "Diccionario digital de ciberseguridad y conceptos de seguridad informática"
@@ -21,6 +22,12 @@ faq_items:
   answer: "Malware es el término general para cualquier software malicioso. Un virus es un tipo específico que necesita de un programa anfitrión para propagarse. El ransomware es malware que cifra archivos y exige rescate. Todos son malware, pero no todo malware es un virus o ransomware."
 - question: "¿Por qué debería hacer backup si tengo antivirus?"
   answer: "El antivirus previene algunos ataques, pero no todos. Si sufres ransomware, un ataque dirigido o pérdida de datos, el backup es tu red de seguridad final. Sin backup, pierdes información irrecuperablemente."
+- question: "¿Qué es un gusano informático?"
+  answer: "Un gusano informático es un tipo de malware que se replica y se propaga automáticamente de un equipo a otro a través de la red, sin necesidad de que el usuario abra un archivo. A diferencia de un virus, no necesita adherirse a otro programa. Se combate manteniendo los sistemas actualizados, segmentando la red y usando protección en los equipos."
+- question: "¿Qué es un exploit en ciberseguridad?"
+  answer: "Un exploit es un fragmento de código o una técnica que aprovecha una vulnerabilidad de un programa o sistema para hacer algo que no debería permitir, como tomar el control del equipo o robar datos. Si la vulnerabilidad aún no tiene parche, se llama exploit de día cero (zero-day). La mejor defensa es aplicar las actualizaciones de seguridad cuanto antes."
+- question: "¿Qué es una backdoor o puerta trasera?"
+  answer: "Una backdoor o puerta trasera es un acceso oculto que permite entrar en un sistema saltándose la autenticación normal. Puede instalarla un atacante después de una intrusión o venir escondida en software comprometido. Es peligrosa porque permite volver a entrar aunque cambies las contraseñas, por eso tras un incidente hay que revisar a fondo los accesos remotos y los usuarios."
 ---
 
 <script type="application/ld+json">
@@ -250,8 +257,30 @@ faq_items:
 <i class="fas fa-dagger"></i>
 </div>
 <h5 class="landing-benefit-title">⚔️ Exploit</h5>
-<p class="landing-benefit-text"><strong>Código o técnica que aprovecha una vulnerabilidad.</strong> Transforma una debilidad en acceso no autorizado. La ventana entre vulnerabilidad y patch es crítica.</p>
+<p class="landing-benefit-text"><strong>Un exploit es un código o técnica que aprovecha una vulnerabilidad de un programa o sistema.</strong> Convierte un fallo de seguridad en acceso no autorizado, robo de datos o ejecución de malware. La ventana entre que se publica la vulnerabilidad y se instala el parche es crítica.</p>
 <small class="text-muted">→ Zero-day: Exploit sin patch disponible (riesgo máximo)</small>
+</div>
+</div>
+
+<div class="col-lg-6 col-md-6 landing-fade-in">
+<div class="landing-benefit-card">
+<div class="landing-benefit-icon">
+<i class="fas fa-bug"></i>
+</div>
+<h5 class="landing-benefit-title">🪱 Gusano informático</h5>
+<p class="landing-benefit-text"><strong>Un gusano informático es un malware que se replica y se propaga solo de un equipo a otro a través de la red, sin que nadie tenga que abrir un archivo.</strong> A diferencia del virus, no necesita un programa anfitrión ni intervención del usuario. Satura redes y suele abrir la puerta a otros ataques, como el ransomware.</p>
+<small class="text-muted">→ Ejemplo: WannaCry (2017) infectó más de 200.000 equipos en días</small>
+</div>
+</div>
+
+<div class="col-lg-6 col-md-6 landing-fade-in">
+<div class="landing-benefit-card">
+<div class="landing-benefit-icon">
+<i class="fas fa-door-open"></i>
+</div>
+<h5 class="landing-benefit-title">🚪 Backdoor (puerta trasera)</h5>
+<p class="landing-benefit-text"><strong>Una backdoor o puerta trasera es un acceso oculto a un sistema que permite entrar saltándose la autenticación normal.</strong> Puede instalarla un atacante tras una intrusión o venir escondida en software comprometido. Permite volver a entrar cuando quiera, aunque cambies las contraseñas.</p>
+<small class="text-muted">→ Defensa: actualizar, revisar accesos remotos y monitorizar conexiones</small>
 </div>
 </div>
 

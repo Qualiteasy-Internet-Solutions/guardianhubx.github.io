@@ -28,7 +28,7 @@ translationKey: "infostealers-silent-threat-2026"
 
 Els últims anys, els infostealers s'han convertit en una de les amenaces més silencioses i rendibles de l'ecosistema criminal digital. Malgrat que ja vam abordar aquest tema en el nostre [anterior anàlisi sobre infostealers](/blog/ca/infostealers-amenaca-robatori-dades/), el panorama del 2026 ha evolucionat de manera significativa amb noves variants, tècniques d'evasió més sofisticades i un canvi en l'enfocament dels atacants cap a empreses mitjanes.
 
-A diferència del ransomware, que fa soroll i bloqueja sistemes, els infostealers actuen de forma discreta, robant informació crítica sense que l'organització ho detecti a temps. Entendre què són, com funcionen i quin impacte poden tenir és clau per a qualsevol empresa que gestioni credencials, dades financeres o informació estratègica. Com a empresa de [ciberseguretat](/ca/que-es-la-ciberseguritat/), sabem que els infostealers són un vector d'atac cada vegada més sofisticat que requereix una defensa activa.
+A diferència del ransomware, que fa soroll i bloqueja sistemes, els infostealers actuen de forma discreta, robant informació crítica sense que l'organització ho detecti a temps. Entendre què són, com funcionen i quin impacte poden tenir és clau per a qualsevol empresa que gestioni credencials, dades financeres o informació estratègica. Com a empresa de [ciberseguretat](/ca/que-es-la-ciberseguretat/), sabem que els infostealers són un vector d'atac cada vegada més sofisticat que requereix una defensa activa.
 
 ## Què és un infostealer
 

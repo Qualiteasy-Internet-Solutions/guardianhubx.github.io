@@ -10,7 +10,7 @@ translations:
   - lang: es
     path: "/es/que-es-la-ciberseguridad/"
   - lang: ca
-    path: "/ca/que-es-la-ciberseguritat/"
+    path: "/ca/que-es-la-ciberseguretat/"
 faq_items:
   - question: "What is cybersecurity exactly?"
     answer: "Cybersecurity is the practice of protecting computers, servers, mobile devices, electronic systems, networks, and data from malicious attacks. In the real world, it's the technological and cultural strategy that safeguards what matters most: your information, your operations, and your digital peace of mind."

@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-04
 title: "GuardianRadar | Ciberseguretat per a Autònoms i Pimes"
 hero_title: "GuardianRadar: Vigilància Digital"
 description: "Protegeix el teu negoci de hackers i filtracions. Vigilància digital i alertes per a autònoms i pimes. Sense instal·lacions ni tecnicismes. Des de 9,99€."
@@ -68,6 +69,8 @@ testimonials:
 faq_title: "Preguntes Freqüents i Dubtes Habituals"
 faq_subtitle: "Resolem els dubtes que solen tenir els nostres clients abans de començar."
 faq_items:
+  - question: "Què és la monitorització de la dark web?"
+    answer: "La monitorització de la dark web és un servei que rastreja contínuament fòrums, mercats clandestins i bases de dades filtrades a la recerca d'informació de la teva empresa: correus corporatius, contrasenyes, dades bancàries o documents. Si hi apareix alguna cosa, reps una alerta per canviar les credencials i actuar abans que els delinqüents la facin servir. GuardianRadar ho inclou a la quota mensual, sense instal·lar res als teus equips."
   - question: "Quins serveis inclou exactament la quota mensual?"
     answer: "La teva subscripció activa immediatament aquests **7 punts de defensa**:<br>
     1. **Vigilància de Domini:** Detectem imitadors de la teva web.<br>

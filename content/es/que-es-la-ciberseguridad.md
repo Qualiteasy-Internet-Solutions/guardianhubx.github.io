@@ -9,7 +9,7 @@ date: 2026-02-22T00:00:00+00:00
 layout: "landing-ciberseguridad"
 translations:
   - lang: ca
-    path: "/ca/que-es-la-ciberseguritat/"
+    path: "/ca/que-es-la-ciberseguretat/"
   - lang: en
     path: "/en/what-is-cybersecurity/"
 faq_items:

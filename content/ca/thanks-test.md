@@ -43,7 +43,7 @@ sitemap_exclude: true
   </div>
   <h5 class="thanks-card-title">Amenaces</h5>
   <p class="thanks-card-text">Aprèn sobre les amenaces més comunes del 2026.</p>
-  <a href="/ca/que-es-la-ciberseguritat/" class="thanks-card-link">Llegir guia →</a>
+  <a href="/ca/que-es-la-ciberseguretat/" class="thanks-card-link">Llegir guia →</a>
 </div>
 </div>
 

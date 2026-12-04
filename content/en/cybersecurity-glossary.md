@@ -1,5 +1,6 @@
 ---
 title: "Cybersecurity Glossary: Your Complete Reference 2026"
+lastmod: 2026-12-04
 description: "Interactive reference of 100+ cybersecurity terms. Phishing, ransomware, Zero Trust, firewall and more. Master the language of digital security."
 ogImage: "/img/diccionario-digital-seguridad-informatica.webp"
 ogImageAlt: "Digital cybersecurity glossary and information security concepts"
@@ -21,6 +22,12 @@ faq_items:
   answer: "Malware is the general term for any malicious software. A virus is a specific type that needs a host program to spread. Ransomware is malware that encrypts files and demands payment. All are malware, but not all malware is a virus or ransomware."
 - question: "Why should I back up if I have antivirus?"
   answer: "Antivirus prevents some attacks, but not all. If you suffer ransomware, a targeted attack, or data loss, backup is your final safety net. Without backup, you lose information permanently."
+- question: "What is a computer worm?"
+  answer: "A computer worm is a type of malware that copies itself and spreads automatically from one device to another across a network, without the user opening any file. Unlike a virus, it does not need to attach to another program. You counter it by keeping systems updated, segmenting the network and protecting every device."
+- question: "What is an exploit in cybersecurity?"
+  answer: "An exploit is a piece of code or a technique that takes advantage of a vulnerability in a program or system to do something it should not allow, such as taking control of the device or stealing data. If the vulnerability has no patch yet, it is called a zero-day exploit. The best defense is to apply security updates as soon as possible."
+- question: "What is a backdoor in cybersecurity?"
+  answer: "A backdoor is a hidden access point that lets someone into a system while bypassing normal authentication. An attacker may install it after a break-in, or it may come hidden in compromised software. It is dangerous because it allows re-entry even after passwords are changed, which is why remote access and user accounts must be reviewed thoroughly after an incident."
 ---
 
 <script type="application/ld+json">
@@ -215,7 +222,25 @@ Discover how to apply these concepts <i class="fas fa-arrow-right landing-arrow-
 <i class="fas fa-code"></i>
 </div>
 <h3>Exploit</h3>
-<p>Code or technique that takes advantage of a vulnerability. Attackers use exploits; defenders patch vulnerabilities.</p>
+<p>An exploit is code or a technique that takes advantage of a vulnerability in a program or system to gain unauthorized access, steal data or run malware. Attackers use exploits; defenders patch vulnerabilities. An exploit for a flaw with no patch yet is called a zero-day.</p>
+</div>
+</div>
+<div class="col-lg-6 col-md-6 landing-fade-in">
+<div class="landing-benefit-card">
+<div class="landing-benefit-icon">
+<i class="fas fa-bug"></i>
+</div>
+<h3>Computer Worm</h3>
+<p>A computer worm is malware that copies itself and spreads from one device to another across a network, with no one needing to open a file. Unlike a virus, it does not need a host program or user action. Worms can flood networks and often open the door to other attacks such as ransomware; WannaCry (2017) infected over 200,000 computers within days.</p>
+</div>
+</div>
+<div class="col-lg-6 col-md-6 landing-fade-in">
+<div class="landing-benefit-card">
+<div class="landing-benefit-icon">
+<i class="fas fa-door-open"></i>
+</div>
+<h3>Backdoor</h3>
+<p>A backdoor is a hidden way into a system that bypasses normal authentication. An attacker may plant it after a break-in, or it may ship hidden in compromised software. It lets the attacker come back at will, even after passwords are changed, so after any incident remote access and user accounts need a thorough review.</p>
 </div>
 </div>
 <div class="col-lg-6 col-md-6 landing-fade-in">
