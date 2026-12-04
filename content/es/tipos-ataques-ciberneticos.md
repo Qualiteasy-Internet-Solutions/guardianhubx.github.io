@@ -64,7 +64,7 @@ Evalúa tu ciberseguridad <i class="fas fa-arrow-right landing-arrow-soft-green"
 </div>
 <div class="col-lg-6 text-center">
 <div class="landing-hero-img-wrapper">
-<img src="/img/tipos-ataques-ciberneticos-hero.webp" alt="Ilustración de infraestructura en la nube y tipos de ataques cibernéticos" class="landing-hero-img-custom" width="500" height="400" fetchpriority="high">
+<img src="/img/tipos-ataques-ciberneticos-hero-1000.webp" alt="Ilustración de infraestructura en la nube y tipos de ataques cibernéticos" class="landing-hero-img-custom" width="500" height="400" fetchpriority="high">
 </div>
 </div>
 </div>

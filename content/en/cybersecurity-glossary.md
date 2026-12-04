@@ -67,7 +67,7 @@ Discover how to apply these concepts <i class="fas fa-arrow-right landing-arrow-
 </div>
 <div class="col-lg-6 text-center">
 <div class="landing-hero-img-wrapper">
-<img src="/uploads/diccionario-digital-seguridad-informatica.webp" alt="Digital glossary of cybersecurity concepts" class="landing-hero-img-custom" width="500" height="400" fetchpriority="high">
+<img src="/uploads/diccionario-digital-seguridad-informatica-1000.webp" alt="Digital glossary of cybersecurity concepts" class="landing-hero-img-custom" width="500" height="400" fetchpriority="high">
 </div>
 </div>
 </div>

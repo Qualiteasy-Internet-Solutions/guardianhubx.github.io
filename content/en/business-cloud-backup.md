@@ -45,7 +45,7 @@ REQUEST INFORMATION <i class="fas fa-arrow-right landing-arrow-soft-green"></i>
 </div>
 <div class="col-lg-7 text-center">
 <div class="landing-hero-img-wrapper">
-<img src="/img/hero-backup.png" alt="Enterprise cloud backup with Veeam and Brontobyte Cloud" class="landing-hero-img-custom backup-hero-img" width="700" height="560" fetchpriority="high">
+<img src="/img/hero-backup-1000.webp" alt="Enterprise cloud backup with Veeam and Brontobyte Cloud" class="landing-hero-img-custom backup-hero-img" width="700" height="560" fetchpriority="high">
 </div>
 </div>
 </div>

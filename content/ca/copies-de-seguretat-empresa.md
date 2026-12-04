@@ -46,7 +46,7 @@ SOL·LICITAR INFORMACIÓ <i class="fas fa-arrow-right landing-arrow-soft-green">
 </div>
 <div class="col-lg-7 text-center">
 <div class="landing-hero-img-wrapper">
-<img src="/img/hero-backup.png" alt="Backup empresarial al núvol amb Veeam i Brontobyte Cloud" class="landing-hero-img-custom backup-hero-img" width="700" height="560" fetchpriority="high">
+<img src="/img/hero-backup-1000.webp" alt="Backup empresarial al núvol amb Veeam i Brontobyte Cloud" class="landing-hero-img-custom backup-hero-img" width="700" height="560" fetchpriority="high">
 </div>
 </div>
 </div>

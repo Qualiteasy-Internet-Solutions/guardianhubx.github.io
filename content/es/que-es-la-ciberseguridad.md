@@ -66,7 +66,7 @@ faq_items:
       </div>
       <div class="col-lg-6 text-center">
         <div class="landing-hero-img-wrapper">
-          <img src="/img/cybersecurity-illustration.webp" alt="Ilustración de ciberseguridad y protección digital" class="landing-hero-img-custom" width="500" height="400" fetchpriority="high">
+          <img src="/img/cybersecurity-illustration-1000.webp" alt="Ilustración de ciberseguridad y protección digital" class="landing-hero-img-custom" width="500" height="400" fetchpriority="high">
         </div>
       </div>
     </div>

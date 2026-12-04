@@ -117,7 +117,7 @@ faq_items:
     </div>
     <div class="col-lg-6 text-center">
       <div class="landing-hero-img-wrapper">
-        <img src="/img/ransomware-attack-hero.webp" alt="Ataque de ransomware cifrando datos de empresa" class="landing-hero-img-custom img-fluid" width="500" height="400" fetchpriority="high">
+        <img src="/img/ransomware-attack-hero-1000.webp" alt="Ataque de ransomware cifrando datos de empresa" class="landing-hero-img-custom img-fluid" width="500" height="400" fetchpriority="high">
       </div>
     </div>
   </div>

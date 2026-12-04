@@ -62,7 +62,7 @@ Avalua la teva ciberseguretat <i class="fas fa-arrow-right landing-arrow-soft-gr
 </div>
 <div class="col-lg-6 text-center">
 <div class="landing-hero-img-wrapper">
-<img src="/img/tipos-ataques-ciberneticos-hero.webp" alt="Il·lustració d'infraestructura en núvol i tipus d'atacs cibernètics" class="landing-hero-img-custom" width="500" height="400" fetchpriority="high">
+<img src="/img/tipos-ataques-ciberneticos-hero-1000.webp" alt="Il·lustració d'infraestructura en núvol i tipus d'atacs cibernètics" class="landing-hero-img-custom" width="500" height="400" fetchpriority="high">
 </div>
 </div>
 </div>

@@ -62,7 +62,7 @@ Assess your cybersecurity <i class="fas fa-arrow-right landing-arrow-soft-green"
 </div>
 <div class="col-lg-6 text-center">
 <div class="landing-hero-img-wrapper">
-<img src="/img/tipos-ataques-ciberneticos-hero.webp" alt="Illustration of cloud infrastructure and types of cyberattacks" class="landing-hero-img-custom" width="500" height="400" fetchpriority="high">
+<img src="/img/tipos-ataques-ciberneticos-hero-1000.webp" alt="Illustration of cloud infrastructure and types of cyberattacks" class="landing-hero-img-custom" width="500" height="400" fetchpriority="high">
 </div>
 </div>
 </div>

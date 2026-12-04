@@ -38,7 +38,7 @@ faq_items:
       </div>
       <div class="col-lg-6 text-center">
         <div class="landing-hero-img-wrapper">
-          <img src="/img/formacion-phishing.svg" 
+          <img src="/img/formacion-phishing-1000.webp" 
                alt="Formació en phishing per empreses - Software de seguretat digital" 
                class="landing-hero-img-custom"
                width="500"
