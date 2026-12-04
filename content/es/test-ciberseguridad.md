@@ -5,7 +5,7 @@ ogImage: "/img/guardianradar-cover.webp"
 ogImageAlt: "Test de Ciberseguridad: Evalúa gratis el nivel de protección de tu empresa"
 translationKey: "cybersecurity-test"
 layout: "landing-ciberseguridad"
-aliases: ["/test-ciberseguridad.html"]
+aliases: ["/../test-ciberseguridad.html"]
 translations:
   - lang: ca
     path: "/ca/test-ciberseguretat/"

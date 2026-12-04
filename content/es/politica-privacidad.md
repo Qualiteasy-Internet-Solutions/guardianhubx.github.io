@@ -1,6 +1,6 @@
 ---
 aliases:
-  - /es/politica-de-privacidad/
+  - /politica-de-privacidad/
 title: "Política de Privacidad | Protección de tus Datos"
 description: "Política de Privacidad de GuardianHubX. Compromiso con la protección de datos personales conforme al RGPD y la LOPDGDD."
 translationKey: "privacy-policy"

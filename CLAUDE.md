@@ -12,7 +12,7 @@ hugo server
 hugo --gc --minify --destination public
 ```
 
-Hugo **0.146.0 extended** is required. No Node.js dependencies at project level — minification (clean-css-cli, terser) runs only in CI.
+Hugo **0.166.0 extended** is required (same version in CI: deploy.yml). No Node.js dependencies at project level — minification (clean-css-cli, terser) runs only in CI.
 
 ## Deployment
 

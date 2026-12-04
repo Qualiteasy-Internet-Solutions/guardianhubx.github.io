@@ -31,7 +31,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: '0.146.7'
+          hugo-version: '0.166.0'
           extended: true
 
       # 2.5) Generate /stats/config.js so the dashboard auto-connects.
