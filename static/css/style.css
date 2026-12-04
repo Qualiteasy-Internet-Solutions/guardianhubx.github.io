@@ -2481,3 +2481,16 @@ header img.logo-petit, #main-nav img.logo-petit { max-width: 140px; }
   .testimonials-section .row::-webkit-scrollbar{display:none}
   .testimonials-section .row>*{flex:0 0 86%;max-width:86%;scroll-snap-align:center}
 }
+/* Mobile, all pages: no sideways scroll from g-5 gutters, wrapping breadcrumbs,
+   card grids (3+ cols of lg-4/lg-3) become swipe rows. ponytail: :has() needs Safari 15.4+/Chrome 105+, older browsers just keep the stack */
+@media (max-width:767px){
+  .row.g-5{--bs-gutter-x:1.5rem}
+  .breadcrumb{flex-wrap:wrap}
+  .breadcrumb-item.active{min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .row.g-4:has(>[class*="col-lg-4"]:nth-child(3)):not(form .row),
+  .row.g-4:has(>[class*="col-lg-3"]:nth-child(3)):not(form .row),
+  .about-sec--light .row.g-4{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:10px;justify-content:flex-start!important}
+  .row.g-4:has(>[class*="col-lg-4"]:nth-child(3)):not(form .row)>*,
+  .row.g-4:has(>[class*="col-lg-3"]:nth-child(3)):not(form .row)>*,
+  .about-sec--light .row.g-4>*{flex:0 0 84%;max-width:84%;scroll-snap-align:center}
+}
