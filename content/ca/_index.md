@@ -15,12 +15,13 @@ faq_items:
 
 ---
 <main class="container my-5">
-<section class="bg-white py-1">
+<section class="home-hero py-1">
   <div class="container">
     <div class="row align-items-center">
       <div class="col-lg-7">
-        <h1 class="landing-section-title text-start mb-3" style="font-size: 2.5rem;">
-          Ciberseguretat per a Empreses i Autònoms: comença vigilant el teu negoci
+        <span class="hero-pill"><span class="hero-pill-dot"></span>GuardianRadar · Vigilància 24/7<span class="d-none d-md-inline"> · alertes per WhatsApp</span></span>
+        <h1 class="landing-section-title text-start mb-3">
+          Ciberseguretat per a Empreses i Autònoms: <span class="hero-hl">comença vigilant el teu negoci</span>
         </h1>
         <p class="mb-3 landing-text-muted fs-5">
           Amb <strong>GuardianRadar</strong> vigilem el teu domini, els teus correus i la teva reputació digital 24/7 des de fora, sense instal·lar res. Si apareix una amenaça real, una persona la verifica i t'avisa per WhatsApp amb els passos per resoldre-la.

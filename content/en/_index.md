@@ -15,12 +15,13 @@ faq_items:
 
 ---
 <main class="container my-5">
-<section class="bg-white py-1">
+<section class="home-hero py-1">
   <div class="container">
     <div class="row align-items-center">
       <div class="col-lg-7">
-        <h1 class="landing-section-title text-start mb-3" style="font-size: 2.5rem;">
-          Cybersecurity for Businesses and Freelancers: start by monitoring your business
+        <span class="hero-pill"><span class="hero-pill-dot"></span>GuardianRadar · 24/7 monitoring<span class="d-none d-md-inline"> · WhatsApp alerts</span></span>
+        <h1 class="landing-section-title text-start mb-3">
+          Cybersecurity for Businesses and Freelancers: <span class="hero-hl">start by monitoring your business</span>
         </h1>
         <p class="mb-3 landing-text-muted fs-5">
           With <strong>GuardianRadar</strong> we monitor your domain, your mailboxes and your online reputation 24/7 from the outside, with nothing to install. If a real threat appears, a person verifies it and alerts you on WhatsApp with the steps to fix it.

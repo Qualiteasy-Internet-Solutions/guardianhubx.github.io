@@ -2353,7 +2353,7 @@ body.scrolled #page-title {
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e"); }
 #top-bar .form-select option { color: #1a1a1a; }
 .home-navbar, #main-nav { background: rgba(255, 255, 255, .88) !important; backdrop-filter: saturate(180%) blur(12px); -webkit-backdrop-filter: saturate(180%) blur(12px);
-  border-bottom: 1px solid rgba(13, 44, 86, .08); }
+  border-bottom: 0; }
 body.scrolled .home-navbar, body.scrolled #main-nav { box-shadow: 0 6px 24px rgba(13, 44, 86, .08); }
 header img.logo { max-width: 190px; }
 body.scrolled header img.logo { max-width: 140px; }
@@ -2395,3 +2395,14 @@ header img.logo-petit, #main-nav img.logo-petit { max-width: 140px; }
   .pricing-box .styled-table th, .pricing-box .styled-table td { padding: .55rem .35rem; font-size: .82rem; }
   .pricing-box .styled-table { width: 100%; }
 }
+
+/* Home hero: pill + gradient highlight + soft background */
+.home-hero{background:radial-gradient(1200px 500px at 85% 0%,#e3efff 0%,rgba(227,239,255,0) 60%),linear-gradient(180deg,#f5f9ff 0%,#fff 100%);border-radius:0 0 2rem 2rem}
+.home-hero h1{font-size:2.5rem;line-height:1.15}
+.hero-pill{display:inline-flex;align-items:center;gap:.5rem;padding:.35rem .9rem;margin-bottom:1rem;border-radius:999px;background:#0d2c56;color:#fff;font-size:.85rem;font-weight:600;box-shadow:0 4px 14px rgba(13,44,86,.18)}
+.hero-pill-dot{width:8px;height:8px;border-radius:50%;background:#2ee59d;box-shadow:0 0 0 0 rgba(46,229,157,.7);animation:hero-pulse 2s infinite}
+@keyframes hero-pulse{70%{box-shadow:0 0 0 8px rgba(46,229,157,0)}100%{box-shadow:0 0 0 0 rgba(46,229,157,0)}}
+.hero-hl{background:linear-gradient(90deg,#0d6efd,#00b4d8);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (max-width:767px){.home-hero{padding-top:.5rem!important}.home-hero h1{font-size:2rem}.hero-pill{font-size:.78rem}.home-hero .btn-lg{width:100%;font-size:.92rem;padding:.75rem .5rem;white-space:nowrap}.home-hero .btn-lg i{display:none}.home-hero h1{margin-bottom:1rem!important;padding-bottom:0}#languageSwitcher{padding-right:1.5rem;background-position:right .35rem center;background-size:10px 8px}}
+@media (prefers-reduced-motion:reduce){.hero-pill-dot{animation:none}}
+@media (max-width:991px){header img.logo{max-width:145px}.home-navbar{padding:.4rem .75rem!important}.with-home-header main{margin-top:0!important}.with-home-header{padding-top:170px!important}}
