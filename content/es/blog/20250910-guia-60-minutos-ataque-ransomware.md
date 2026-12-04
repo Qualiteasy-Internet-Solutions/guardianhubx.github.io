@@ -3,6 +3,7 @@ title: 'Guía rápida: qué hacer en los primeros 60 minutos tras un ataque de r
 seoTitle: "Qué hacer en los primeros 60 minutos tras un ransomware"
 author: GuardianHubX
 date: 2025-09-10 00:00:00+00:00
+lastmod: 2026-12-04
 draft: false
 slug: guia-60-minutos-ataque-ransomware
 url: "/blog/guia-60-minutos-ataque-ransomware/"
@@ -18,112 +19,81 @@ tags:
 - ransomware
 - respuesta-incidentes
 - seguridad-informática
-description: Descubre qué pasos seguir en los primeros 60 minutos tras un ataque de
-  ransomware para minimizar daños y acelerar la recuperación de tu empresa.
+description: "Qué hacer en los primeros 60 minutos tras un ataque de ransomware: aislar, avisar al 017, documentar, comunicar y las 72 horas del RGPD."
 cover:
   image: uploads/guia-ataque-ransomware.webp
   alt: Ilustración de ransomware bloqueando un ordenador
   caption: 'Fuente: GuardianHubX'
 ---
 
+Es lunes, 8:00. Enciendes el ordenador y los archivos tienen nombres extraños. Nadie puede entrar en el programa de gestión. En una pantalla aparece un mensaje pidiendo un pago. Es un ataque de [ransomware](/es/ransomware-que-es-y-como-protegerse/): un malware que cifra los archivos y bloquea los sistemas hasta que se paga un rescate.
 
-El **ransomware** se ha convertido en una de las amenazas más dañinas para empresas de todos los tamaños. Este tipo de **malware** cifra los archivos y bloquea el acceso a los sistemas hasta que se paga un rescate.  
+Lo que pase en la primera hora va a condicionar todo lo demás: cuánto se tarda en volver a trabajar, cuántos datos se pierden y cómo lo viven tus clientes. Un ciberataque no se gestiona improvisando. Esta es la secuencia para los primeros 60 minutos, tengas una empresa, un despacho o un colegio.
 
-**Lecturas relacionadas:**
-- [5 errores comunes de ciberseguridad que cometen las pymes (y cómo evitarlos)](/blog/errores-comunes-ciberseguridad-pymes/)
-- [Ciberseguridad en pymes: riesgos y soluciones sin infraestructura interna](/blog/ciberseguridad-pymes-riesgos-soluciones/)
-- [¿Qué es un vector de ataque y cómo proteger tu empresa de ellos?](/blog/vector-ataque-como-proteger-empresa/)
+## Lo que no debes hacer
 
+- **No pagues el rescate.** No garantiza que recuperes los datos y te marca como objetivo que paga.
+- **No apagues los equipos.** Al apagarlos se pueden perder pistas útiles para entender qué ha pasado.
+- **No contestes a los atacantes** ni borres nada, aunque parezca que así se arregla.
+- **No conectes memorias USB ni discos de copia** a los equipos afectados.
 
-> **Ver también:** [guía de respuesta rápida](/blog/como-proteger-red-ataques-ransomware/)
-Lejos de ser un problema exclusivo de las grandes corporaciones, cada vez más **pymes** se ven afectadas, ya que suelen contar con menos recursos y medidas de protección.  
+## ⏱️ Minutos 0 a 10: aislar
 
-Según estudios recientes, más del **70 % de las pymes** que sufren un ataque de ransomware tardan semanas en recuperar su actividad, y muchas no logran volver a la normalidad.  
-Por eso, los **primeros 60 minutos** tras un ataque son determinantes para minimizar daños y acelerar la recuperación.
+- Desconecta de la red los equipos afectados: cable fuera y wifi desactivada.
+- Desconecta discos externos y unidades compartidas para que el cifrado no llegue a las copias.
+- Si parece que afecta a toda la oficina, valora con tu técnico cortar la conexión a internet.
+- Comprueba si hay otros equipos con los mismos síntomas.
 
-A continuación, los pasos que tu empresa debe seguir durante esa primera hora crítica:
+## 📢 Minutos 10 a 20: avisar
 
----
+- A quien dirige y a tu informático o proveedor de ciberseguridad.
+- Si no tienes a nadie o no sabes por dónde empezar, llama al **017 de INCIBE**: ofrece ayuda gratuita y confidencial en ciberseguridad a empresas, autónomos y ciudadanos.
 
-## ⏱️ Minuto 0 – 15: Detectar y aislar el ataque
-- No apagues los equipos de golpe: podrías eliminar evidencias.  
-- Desconecta inmediatamente los dispositivos afectados de la red (cable y Wi-Fi).  
-- Desactiva accesos compartidos y desconecta discos externos o USB.  
-- Revisa si hay otros equipos con síntomas similares.  
+## 🗂️ Minutos 20 a 40: documentar y evaluar
 
----
+- Haz fotos de las pantallas y guarda el mensaje de rescate.
+- Anota desde cuándo ocurre y qué equipos, cuentas y servicios están afectados.
+- Comprueba si tienes [copias de seguridad](/es/copias-de-seguridad-empresa/) recientes y fuera de la red, pero no intentes restaurarlas todavía: primero hay que asegurarse de que el atacante ya no está dentro.
+- Si se sospecha de una cuenta concreta, cambia su contraseña desde un equipo limpio.
 
-## 📢 Minuto 15 – 30: Contener y notificar
-- Informa de inmediato al responsable de TI o proveedor de ciberseguridad.  
-- Notifica al equipo directivo para activar el plan de contingencia.  
-- Revisa qué sistemas están comprometidos y evita que el ataque se propague a servidores o copias de seguridad conectadas.  
+## 🚨 Minutos 40 a 60: comunicar y decidir
 
----
+- Envía un mensaje breve y tranquilo al equipo: qué ha pasado, qué no deben hacer (encender equipos, conectar memorias USB, reenviar correos sospechosos) y cómo se va a trabajar hoy.
+- Si tus clientes, o las familias en un colegio, van a notarlo, mejor un mensaje corto y honesto que el silencio.
+- Decide con tu técnico el siguiente paso: análisis del alcance, limpieza y plan de recuperación.
 
-## 🗂️ Minuto 30 – 45: Evaluar y proteger evidencias
-- No pagues el rescate: no hay garantías de recuperar los datos.  
-- Conserva mensajes de rescate, direcciones IP, registros del sistema y evidencias.  
-- Comprueba si tienes **copias de seguridad** recientes, pero no intentes restaurarlas todavía.  
-- Documenta todas las acciones realizadas para el análisis forense.  
+## Después de la primera hora: el reloj de las 72 horas
 
----
+Si hay datos personales afectados de clientes, empleados, pacientes o alumnos, el RGPD obliga a notificarlo a la **Agencia Española de Protección de Datos en un máximo de 72 horas** desde que lo sabes, salvo que sea improbable que suponga un riesgo para las personas. Ese reloj empieza a correr el lunes a las 8:00, no cuando termine la investigación.
 
-## 🚨 Minuto 45 – 60: Activar el plan de respuesta
-- Contacta con **INCIBE-CERT** u organismos oficiales de ciberseguridad.  
-- Prepara comunicación interna para empleados y externa hacia clientes y socios.  
-- Si no tienes un plan formal de respuesta, empieza a diseñarlo con lo aprendido.  
+Si tenéis delegado de protección de datos (los centros educativos, por ejemplo, están obligados a tenerlo), avísale cuanto antes. Y presenta denuncia ante la Policía Nacional, la Guardia Civil o, en Cataluña, los Mossos d'Esquadra: la necesitarás para el seguro y para cualquier reclamación posterior.
 
----
+## Si trabajas solo
 
+La secuencia es la misma, pero todo recae en ti. Por eso es aún más importante tener anotado de antemano el teléfono de tu técnico o proveedor, saber que el 017 existe y tener una copia de seguridad que no esté conectada a tu ordenador.
 
-## Minutos 1-15: Acción Inmediata
+## Lo mejor es tenerlo escrito antes
 
-**Aislamiento:**
-1. Desconecta máquina infectada de la red (físicamente si es posible)
-2. Apaga conexión inalámbrica
-3. No apagues el dispositivo (información en memoria)
-4. Notifica al equipo de TI designado
+En plena crisis nadie piensa con claridad. Un plan de una página, impreso y guardado fuera del ordenador, decide por ti:
 
-## Minutos 15-45: Evaluación y Contención
+- Teléfonos de tu técnico o proveedor, del 017 y de tu aseguradora si tienes un seguro de ciberriesgos.
+- Quién decide y quién avisa a quién.
+- Dónde están las copias de seguridad y cómo se restauran.
+- Contacto del delegado de protección de datos, si lo tenéis.
+- Un mensaje modelo para el equipo y otro para los clientes.
 
-**Evalúa el alcance:**
-- ¿Qué dispositivos están afectados?
-- ¿Qué datos comprometidos?
-- ¿Se propagó por la red?
+## Preguntas frecuentes
 
-**Contención:**
-- Aísla toda la red si es necesario
-- Desactiva cuentas comprometidas
-- Cambia contraseñas críticas
-- Busca punto de entrada
+**¿Apago el ordenador o lo desconecto de la red?** Desconéctalo de la red, pero no lo apagues: en la memoria puede haber información útil para el análisis.
 
-## Minutos 45-60: Análisis y Decisión
+**¿Debo pagar el rescate?** No. Pagar no garantiza recuperar los datos, financia a los atacantes y aumenta la probabilidad de que vuelvan.
 
-**Análisis:**
-- Screenshots del escritorio
-- Documenta archivos encriptados
-- Busca notas de rescate
-- Identifica tipo de ransomware
+**¿Tengo que notificar el ataque?** Si hay datos personales afectados y existe riesgo para las personas, sí: a la AEPD en un máximo de 72 horas. Además, conviene denunciarlo.
 
-**Decisión crítica:**
-- ¡NO PAGUES el rescate!
-- Involucra autoridades locales
-- Prepara plan de recuperación de backups
-- Comienza análisis forense
 ## ✅ Conclusión
-Los **primeros 60 minutos** tras un ataque de ransomware marcan la diferencia entre una recuperación rápida y un desastre prolongado.  
 
-La clave: **aislar la amenaza, notificar, proteger evidencias y activar protocolos de respuesta**.  
+Los primeros 60 minutos tras un ataque de ransomware marcan la diferencia entre una recuperación rápida y un desastre prolongado: **aislar, avisar, documentar y comunicar**, sin pagar ni borrar nada.
 
-Sin embargo, la mejor defensa está en la **prevención**:  
-- Contar con copias de seguridad fiables y probadas.  
-- Invertir en formación en ciberseguridad para empleados.  
-- Mantener sistemas actualizados.  
-- Disponer de un plan de respuesta ante incidentes.  
+Pero la mejor respuesta es la que ya está preparada: copias de seguridad probadas, [formación para el equipo](/es/formacion-phishing-software/), sistemas actualizados y un plan de una página.
 
-🔗 ¿Quieres saber si tu empresa está preparada frente al ransomware?  
-Haz el [test gratuito de ciberseguridad de GuardianHubX](https://guardianhubx.com/es/test-ciberseguridad/) y descubre en menos de 5 minutos tu nivel de protección digital.
-
-> ⏰ **Responde a Ataques de Ransomware in 60 Minutes** — Proven incident response framework.
->
-> **[→ Descarga Plan de Respuesta a Ransomware (Gratis)](https://guardianhubx.com/es/#contact)** — Guía paso a paso + consulta experta.
+¿Quieres saber si tu empresa está preparada? Haz el [test gratuito de ciberseguridad](/es/test-ciberseguridad/) y descubre en pocos minutos tu nivel de protección. Y si quieres ayuda para preparar tu plan de respuesta, [contacta con nosotros](/es/#contact).

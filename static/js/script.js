@@ -56,6 +56,12 @@ document.addEventListener("DOMContentLoaded", function () {
           pathSegments = currentPath.split("/").slice(2).join("/");
         }
 
+        // Blog slugs differ per language: without a known translation, go to the blog index
+        if (currentPath.startsWith("/blog/")) {
+          window.location.href = selectedLang === "ca" ? "/blog/ca/" : "/blog/";
+          return;
+        }
+
         if (selectedLang === "es") {
           // Going to Spanish (no prefix)
           window.location.href = "/" + pathSegments;

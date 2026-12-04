@@ -7,6 +7,7 @@ draft: false
 slug: "soc-edr-mdr-pymes"
 url: "/blog/soc-edr-mdr-pymes/"
 layout: "blog"
+translationKey: "soc-edr-mdr-pymes"
 categories:
   - ciberseguridad
 tags:
