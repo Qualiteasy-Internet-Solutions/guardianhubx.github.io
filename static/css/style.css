@@ -2415,3 +2415,69 @@ header img.logo-petit, #main-nav img.logo-petit { max-width: 140px; }
 @media (max-width:767px){.home-hero{padding-top:.5rem!important}.home-hero h1{font-size:2rem}.hero-pill{font-size:.78rem}.home-hero .btn-lg{width:100%;font-size:.92rem;padding:.75rem .5rem;white-space:nowrap}.home-hero .btn-lg i{display:none}.home-hero h1{margin-bottom:1rem!important;padding-bottom:0}#languageSwitcher{padding-right:1.5rem;background-position:right .35rem center;background-size:10px 8px}}
 @media (prefers-reduced-motion:reduce){.hero-pill-dot{animation:none}}
 @media (max-width:991px){header img.logo{max-width:145px}.home-navbar{padding:.4rem .75rem!important}.with-home-header main{margin-top:0!important}.with-home-header{padding-top:170px!important}}
+
+/* Radar page, mobile only: explainer hero, 2-col features, swipe carousel */
+@media (max-width:991px){
+  .radar-hero-lead{font-size:1.05rem;color:#4a5568;margin:.75rem 0 0}
+  .radar-steps{list-style:none;counter-reset:s;padding:0;margin:1rem 0 0;text-align:left}
+  .radar-steps li{counter-increment:s;display:flex;gap:.6rem;align-items:center;margin-bottom:.5rem;font-weight:600;font-size:.95rem;color:#0d2c56}
+  .radar-steps li::before{content:counter(s);flex:0 0 26px;height:26px;border-radius:50%;background:#0d2c56;color:#fff;display:grid;place-items:center;font-size:.8rem}
+  .features-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .feature-card{flex-direction:column;padding:12px}
+  .feature-icon{margin:0 0 6px;text-align:left;font-size:1.3rem}
+  .feature-content h4,.feature-content .h5{font-size:.95rem!important;line-height:1.25;margin-bottom:.25rem}
+  .feature-card-whatsapp{grid-column:1/-1}
+  .feature-content p{font-size:.8rem}
+  .radar-image-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -12px;padding:0 12px 10px;scrollbar-width:none}
+  .radar-image-grid::-webkit-scrollbar{display:none}
+  .radar-image-grid>.text-center{flex:0 0 82%;scroll-snap-align:center;flex-direction:column;padding:8px}
+  .radar-image-grid .radar-img-limit{height:230px;width:100%;object-fit:contain}
+  body.scrolled #main-nav .logo-petit{max-width:100px}
+  .radar-cap{font-size:.88rem;font-weight:600;color:#0d2c56;margin:.5rem 0 .25rem}
+}
+/* Home solution tabs, mobile: 2-col grid of pills instead of a hidden horizontal scroll */
+@media (max-width:767px){
+  .pack-desktop-bar{flex-wrap:wrap}.pack-dots{display:none!important}
+  .pack-tabs{flex-wrap:wrap;overflow:visible;gap:6px;padding:10px!important;width:100%}
+  .pack-tabs .nav-item{flex:1 1 calc(50% - 6px)}
+  .pack-tabs .nav-link{width:100%;border:1px solid #e3e8ef;border-radius:10px;padding:.5rem .6rem;font-size:.88rem;text-align:left;background:#fff}
+  .pack-tabs .nav-link.active{background:#0d2c56;color:#fff;border-color:#0d2c56;margin-bottom:0}
+  .pack-tabs .nav-link.active i{color:#7fd3ff}
+}
+/* Mobile home: swipe rows instead of long stacks, compact sticky header, tighter sections */
+@media (max-width:767px){
+  .home-pillars .row.g-4,.recent-posts-section .row.g-4{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:10px}
+  .home-pillars .row.g-4::-webkit-scrollbar,.recent-posts-section .row.g-4::-webkit-scrollbar{display:none}
+  .home-pillars .row.g-4>*,.recent-posts-section .row.g-4>*{flex:0 0 84%;max-width:84%;scroll-snap-align:center}
+  body.scrolled header img.logo{max-width:100px}
+  .pack-tabs .nav-item{flex:0 0 calc(50% - 3px);min-width:0}
+  .pack-tabs .nav-link{overflow:hidden;text-overflow:ellipsis;font-size:.82rem;padding:.5rem .45rem}.pack-tabs .nav-link i{margin-right:.25rem}
+  .pack-desktop .badge{white-space:normal;text-align:left;line-height:1.35}
+  main > section.py-5,main > section.home-pillars{padding-top:2rem!important;padding-bottom:2rem!important}
+}
+/* Mobile footer: compact brand row, top-level menu in 2 cols, partner chips, no article list */
+@media (max-width:767px){
+  footer>.container>.row>div:first-child{flex-direction:row!important;flex-wrap:wrap;justify-content:center;align-items:center!important;gap:.5rem 1.25rem}
+  footer>.container>.row>div:first-child>a:first-child,footer>.container>.row>div:first-child>p{flex:0 0 100%;text-align:center;margin-bottom:0!important}
+  footer>.container>.row>div:first-child>a:first-child img{max-width:130px;height:auto}
+  footer>.container>.row>div:first-child>a:not(:first-child){margin-top:0!important}
+  footer>.container>.row>div:first-child>a:not(:first-child) img{max-height:64px;width:auto}
+  .footer-menu-nav .dropdown-menu,.footer-menu-nav .nav-item.dropdown{display:none!important}
+  .footer-menu-nav .navbar-nav{flex-direction:row!important;flex-wrap:wrap;gap:.1rem 1rem}
+  .footer-menu-nav .nav-item{flex:0 0 calc(50% - .5rem)}
+  footer>.container>.row>div:nth-child(3) ul{display:flex;flex-wrap:wrap;gap:.4rem}
+  footer>.container>.row>div:nth-child(3) li{margin:0!important}
+  footer>.container>.row>div:nth-child(3) li a{display:inline-block;padding:.3rem .75rem;border:1px solid #dee2e6;border-radius:999px;background:#fff}
+  footer>.container>.row>div:nth-child(4){display:none}
+  footer .bg-dark{padding:2rem 0!important;margin-top:2rem!important}
+  footer .bg-dark .mb-4{margin-bottom:1rem!important}
+  .home-hero .col-lg-5{display:none}
+}
+/* Radar mobile: unbroken prices, swipe testimonials */
+@media (max-width:767px){
+  .pricing-box td:last-child,.pricing-box th:last-child{white-space:nowrap}
+  .pricing-box table{font-size:.85rem}
+  .testimonials-section .row{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:10px}
+  .testimonials-section .row::-webkit-scrollbar{display:none}
+  .testimonials-section .row>*{flex:0 0 86%;max-width:86%;scroll-snap-align:center}
+}

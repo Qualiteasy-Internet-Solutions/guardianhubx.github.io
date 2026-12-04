@@ -11,6 +11,11 @@ slug: "guardianradar"
 layout: "radar"
 logo: "/img/guardianradar-logo.webp"
 tagline: "Sin instalaciones. Sin tecnicismos. Sin complicaciones."
+hero_lead: "Te avisamos **por WhatsApp** si tu empresa está en peligro en Internet: contraseñas filtradas, suplantaciones y estafas. Desde **9,99 €/mes**."
+hero_steps:
+  - "Nos das tu dominio y tus correos"
+  - "Vigilamos 24/7, sin instalar nada"
+  - "Si hay un peligro real, te avisamos por WhatsApp"
 hero_cta: "Activar mi Radar Ahora"
 promo:
   title: "¡3 meses gratis!"
