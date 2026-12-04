@@ -1,4 +1,60 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GuardianHubX - Ciberseguretat per a Empreses i Autònoms on GuardianHubX - Ciberseguretat</title><link>https://guardianhubx.com/ca/</link><description>Recent content in GuardianHubX - Ciberseguretat per a Empreses i Autònoms on GuardianHubX - Ciberseguretat</description><generator>Hugo</generator><language>ca</language><lastBuildDate>Mon, 10 Aug 2026 08:00:00 +0000</lastBuildDate><atom:link href="https://guardianhubx.com/ca/index.xml" rel="self" type="application/rss+xml"/><item><title>Les estafes amb reserves d'hotels que afecten empreses: com protegir els teus empleats</title><link>https://guardianhubx.com/blog/ca/estafes-reserves-hotels-empreses/</link><pubDate>Mon, 10 Aug 2026 08:00:00 +0000</pubDate><guid>https://guardianhubx.com/blog/ca/estafes-reserves-hotels-empreses/</guid><description>&lt;p>Viatjar per feina forma part del dia a dia de moltes empreses. Reserves d&amp;rsquo;hotel, bitllets d&amp;rsquo;avió, lloguer de vehicles o desplaçaments per assistir a reunions i congressos són operacions habituals. Tot i això, el que per a una empresa és una rutina, per a un ciberdelinqüent representa una excel·lent oportunitat.&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GuardianHubX - Ciberseguretat per a Empreses i Autònoms on GuardianHubX - Ciberseguretat</title><link>https://guardianhubx.com/ca/</link><description>Recent content in GuardianHubX - Ciberseguretat per a Empreses i Autònoms on GuardianHubX - Ciberseguretat</description><generator>Hugo</generator><language>ca</language><lastBuildDate>Fri, 04 Dec 2026 08:00:00 +0000</lastBuildDate><atom:link href="https://guardianhubx.com/ca/index.xml" rel="self" type="application/rss+xml"/><item><title>SOC, EDR i MDR: què són i quin necessita la teva pime</title><link>https://guardianhubx.com/blog/ca/soc-edr-mdr-pimes/</link><pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate><guid>https://guardianhubx.com/blog/ca/soc-edr-mdr-pimes/</guid><description>&lt;p>Quan una pime comença a prendre&amp;rsquo;s seriosament la ciberseguretat, de seguida apareixen tres sigles: &lt;strong>SOC, EDR i MDR&lt;/strong>. Els proveïdors les fan servir constantment i no sempre queda clar què és cada cosa, quant costa ni si una empresa de deu persones ho necessita de debò. En aquest article expliquem els tres conceptes amb un llenguatge clar i t&amp;rsquo;ajudem a decidir quin nivell de protecció té sentit per al teu negoci. Si t&amp;rsquo;interessa el context general, comença per la nostra guia sobre &lt;a href="https://guardianhubx.com/ca/que-es-la-ciberseguretat/">què és la ciberseguretat&lt;/a>.&lt;/p></description></item><item><title>Diccionari de Ciberseguretat: Referència Ràpida 2026</title><link>https://guardianhubx.com/ca/diccionari-ciberseguretat/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/ca/diccionari-ciberseguretat/</guid><description>&lt;script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Diccionari de Ciberseguretat: Referència Ràpida 2026",
+ "description": "Referència interactiva de 100+ termes de ciberseguretat amb definicions essencials per a empreses.",
+ "image": "/img/diccionario-digital-seguridad-informatica.webp",
+ "author": {
+ "@type": "Organization",
+ "name": "GuardianHubX"
+ },
+ "datePublished": "2026-03-20T00:00:00+00:00",
+ "dateModified": "2026-03-20T00:00:00+00:00",
+ "publisher": {
+ "@type": "Organization",
+ "name": "GuardianHubX",
+ "logo": {
+ "@type": "ImageObject",
+ "url": "/img/guardianhubx-logo.webp"
+ }
+ }
+}
+&lt;/script>
+&lt;section class="landing-hero-section">
+&lt;div class="container">
+&lt;div class="row align-items-center">
+&lt;div class="col-lg-6 landing-fade-in">
+&lt;h1 class="landing-hero-title">Diccionari de Ciberseguretat: El Llenguatge de la Protecció Digital&lt;/h1>
+&lt;p class="landing-hero-subtitle">100+ termes clau que tota empresa ha de dominar. Des de phishing fins a Zero Trust, aquí trobaràs definicions clares, exemples pràctics i el context que necessites per protegir-te.&lt;/p></description></item><item><title>GuardianRadar | Ciberseguretat per a Autònoms i Pimes</title><link>https://guardianhubx.com/ca/guardianradar/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/ca/guardianradar/</guid><description>&lt;p>El teu negoci a Internet vigilat com ho faria un hacker&amp;hellip; però per avisar-te a temps.&lt;/p>
+&lt;h3 class="mb-4">El teu escut digital cobreix aquests 7 fronts:&lt;/h3>
+&lt;div class="features-grid">
+ &lt;div class="feature-card">
+ &lt;div class="feature-icon">&lt;i class="fas fa-envelope">&lt;/i>&lt;/div>
+ &lt;div class="feature-content">
+ &lt;div class="h5 fw-bold">Comptes i Domini&lt;/div>
+ &lt;p>Monitoritzem la teva identitat corporativa i evitem suplantacions.&lt;/p>
+ &lt;/div>
+ &lt;/div>
+ &lt;div class="feature-card">
+ &lt;div class="feature-icon">&lt;i class="fas fa-user-secret">&lt;/i>&lt;/div>
+ &lt;div class="feature-content">
+ &lt;div class="h5 fw-bold">La Dark Web&lt;/div>
+ &lt;p>Rastreig continu de les teves dades filtrades en mercats negres.&lt;/p>
+ &lt;/div>
+ &lt;/div>
+ &lt;div class="feature-card">
+ &lt;div class="feature-icon">&lt;i class="fas fa-key">&lt;/i>&lt;/div>
+ &lt;div class="feature-content">
+ &lt;div class="h5 fw-bold">Contrasenyes&lt;/div>
+ &lt;p>T'avisem a l'instant si les teves claus antigues o actuals estan compromeses.&lt;/p>
+ &lt;/div>
+ &lt;/div>
+ &lt;div class="feature-card">
+ &lt;div class="feature-icon">&lt;i class="fas fa-id-card">&lt;/i>&lt;/div>
+ &lt;div class="feature-content">
+ &lt;div class="h5 fw-bold">Dades Crítiques&lt;/div>
+ &lt;p>Vigilància de DNI, targetes de crèdit i comptes bancaris exposats.&lt;/p></description></item><item><title>Les estafes amb reserves d'hotels que afecten empreses: com protegir els teus empleats</title><link>https://guardianhubx.com/blog/ca/estafes-reserves-hotels-empreses/</link><pubDate>Mon, 10 Aug 2026 08:00:00 +0000</pubDate><guid>https://guardianhubx.com/blog/ca/estafes-reserves-hotels-empreses/</guid><description>&lt;p>Viatjar per feina forma part del dia a dia de moltes empreses. Reserves d&amp;rsquo;hotel, bitllets d&amp;rsquo;avió, lloguer de vehicles o desplaçaments per assistir a reunions i congressos són operacions habituals. Tot i això, el que per a una empresa és una rutina, per a un ciberdelinqüent representa una excel·lent oportunitat.&lt;/p>
 &lt;p>Els darrers anys han augmentat de forma considerable les campanyes de frau relacionades amb reserves d&amp;rsquo;hotels. Els atacants aprofiten que els empleats esperen rebre confirmacions, canvis de reserva o sol·licituds de pagament per enviar missatges extremadament convincents. El resultat pot ser el robatori de credencials corporatives, dades bancàries o fins i tot l&amp;rsquo;accés a tota la infraestructura de l&amp;rsquo;empresa.&lt;/p></description></item><item><title>Compte amb els WhatsApp falsos a l'estiu: com evitar les estafes que afecten empreses</title><link>https://guardianhubx.com/blog/ca/whatsapp-falsos-estiu-empreses/</link><pubDate>Mon, 03 Aug 2026 08:00:00 +0000</pubDate><guid>https://guardianhubx.com/blog/ca/whatsapp-falsos-estiu-empreses/</guid><description>&lt;p>Durant l&amp;rsquo;estiu és habitual rebre missatges relacionats amb viatges, hotels, paqueteria o canvis d&amp;rsquo;última hora. Precisament aquesta normalitat és la que aprofiten els ciberdelinqüents per llançar campanyes de frau cada cop més sofisticades.&lt;/p>
 &lt;p>Avui dia ja no només arriben correus electrònics fraudulents. WhatsApp s&amp;rsquo;ha convertit en un dels canals preferits dels atacants per enganyar tant particulars com empreses. Un simple missatge pot semblar inofensiu, però al darrere s&amp;rsquo;hi pot amagar un intent de robatori de credencials, una estafa econòmica o fins i tot l&amp;rsquo;inici d&amp;rsquo;un atac de &lt;a href="https://guardianhubx.com/ca/tipus-atacs-cibernetics/">ransomware&lt;/a>.&lt;/p></description></item><item><title>Com protegir els empleats que treballen des d'hotels, aeroports o apartaments</title><link>https://guardianhubx.com/blog/ca/protegir-empleats-hotels-aeroports/</link><pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate><guid>https://guardianhubx.com/blog/ca/protegir-empleats-hotels-aeroports/</guid><description>&lt;p>Cada cop són més els professionals que aprofiten les vacances per combinar treball i descans. Uns dies des d&amp;rsquo;un apartament a la platja, una videotrucada des de l&amp;rsquo;hotel o respondre correus mentre esperen un vol s&amp;rsquo;ha convertit en una cosa habitual.&lt;/p>
 &lt;p>Però mentre els empleats canvien d&amp;rsquo;oficina, els ciberdelinqüents canvien d&amp;rsquo;estratègia. Les xarxes WiFi públiques, els dispositius sense supervisió, els carregadors USB o fins i tot els missatges de WhatsApp relacionats amb reserves de viatge són alguns dels mètodes més utilitzats per comprometre empreses durant els mesos d&amp;rsquo;estiu.&lt;/p></description></item><item><title>Com detectar un correu fraudulent en menys de 30 segons: la guia definitiva</title><link>https://guardianhubx.com/blog/ca/detectar-correu-fraudulent-30-segons/</link><pubDate>Mon, 20 Jul 2026 08:00:00 +0000</pubDate><guid>https://guardianhubx.com/blog/ca/detectar-correu-fraudulent-30-segons/</guid><description>&lt;p>Cada dia s&amp;rsquo;envien més de 3.400 milions de correus electrònics fraudulents a tot el món. Molts semblen completament legítims: utilitzen logotips reals, firmes professionals i fins i tot un llenguatge gairebé perfecte gràcies a la intel·ligència artificial.&lt;/p>
@@ -91,7 +147,7 @@
  &lt;h1 class="landing-hero-title">Ransomware: Què és i com protegir la teva empresa&lt;/h1>
  &lt;p class="landing-hero-subtitle">Un únic atac pot xifrar els teus servidors, bloquejar l'activitat durant setmanes i generar costos de recuperació devastadors. Aprèn a prevenir-lo.&lt;/p></description></item><item><title>Atacs de força bruta: per què la teva contrasenya ja no és suficient</title><link>https://guardianhubx.com/blog/ca/atacs-forca-bruta-contrasenya/</link><pubDate>Wed, 27 May 2026 12:00:00 +0000</pubDate><guid>https://guardianhubx.com/blog/ca/atacs-forca-bruta-contrasenya/</guid><description>&lt;p>Pensar que una contrasenya per si sola protegeix un compte ja no és realista. Avui no només existeix l&amp;rsquo;atac clàssic de força bruta, on un sistema prova combinacions fins a acertar. També estan els atacs de diccionari, el password spraying i el credential stuffing, on els atacants reutilitzen credencials robades d&amp;rsquo;altres filtracions per entrar en comptes legítimes.&lt;/p>
 &lt;p>La amenaça no està només a Internet. Si un dels teus empleats reutilitza la mateixa contrasenya en múltiples serveis i aquesta clau es filtra en un servei extern (un SaaS, una plataforma de treball, una xarxa social), un atacant pot provar aquesta combinació automàticament en el teu correu corporatiu o en els teus sistemes.&lt;/p></description></item><item><title>Configuració segura de Microsoft Teams, Zoom i Google Meet per a la teva empresa</title><link>https://guardianhubx.com/blog/ca/teams-zoom-meet-configuracio-segura/</link><pubDate>Wed, 27 May 2026 11:00:00 +0000</pubDate><guid>https://guardianhubx.com/blog/ca/teams-zoom-meet-configuracio-segura/</guid><description>&lt;p>Una videoconferència sense protecció és com deixar la porta de la teva oficina oberta. Qualsevol pot entrar, escoltar, gravar i fins i tot suplantar-se com a empleat.&lt;/p>
-&lt;p>La bona notícia és que Teams, Zoom i Google Meet ja inclouen els controls que necessites. El problema és que molt poques empreses els activen. Aquesta és una part crítica de la teva &lt;a href="https://guardianhubx.com/ca/que-es-la-ciberseguritat/">seguretat informàtica&lt;/a> en el teletreball.&lt;/p>
+&lt;p>La bona notícia és que Teams, Zoom i Google Meet ja inclouen els controls que necessites. El problema és que molt poques empreses els activen. Aquesta és una part crítica de la teva &lt;a href="https://guardianhubx.com/ca/que-es-la-ciberseguretat/">seguretat informàtica&lt;/a> en el teletreball.&lt;/p>
 &lt;hr>
 &lt;h2 id="què-pot-sortir-malament">Què pot sortir malament&lt;/h2>
 &lt;p>&lt;strong>Accés sense control.&lt;/strong> Sense lobby o sala d&amp;rsquo;espera, qualsevol amb l&amp;rsquo;enllaç entra directament. Si és una reunió interna, algú desconegut estarà escoltant.&lt;/p></description></item><item><title>Segur de ciberriscos: què cobre i quant costa per a pimes</title><link>https://guardianhubx.com/blog/ca/segur-ciberriscos-pimes-cobertura-preu/</link><pubDate>Wed, 27 May 2026 10:00:00 +0000</pubDate><guid>https://guardianhubx.com/blog/ca/segur-ciberriscos-pimes-cobertura-preu/</guid><description>&lt;p>Cada vegada més pimes es fan la mateixa pregunta: si sofrim un ciberatac, qui paga la factura real? Perquè el problema no és només l&amp;rsquo;atac. És la parada del negoci, la recuperació tècnica, les reclamacions de tercers, la gestió de la crisi i, en molts casos, l&amp;rsquo;impacte reputacional.&lt;/p>
@@ -131,7 +187,7 @@
 &lt;p>Una contrasenya filtrada no és només un inconvenient tècnic; és la clau maestra que permet als atacants realitzar fraudes financers, suplantar la teva identitat professional o segrestar la infraestructura de la teva empresa. A GuardianHubX sabem que el temps de reacció és el factor que separa un espaventol d&amp;rsquo;una catàstrofe.&lt;/p></description></item><item><title>Estafes de la Renda 2026: detecta els fraus de l'Agència Tributària</title><link>https://guardianhubx.com/blog/ca/estafes-renda-2026-fraus-agencia-tributaria/</link><pubDate>Wed, 01 Apr 2026 09:00:00 +0000</pubDate><guid>https://guardianhubx.com/blog/ca/estafes-renda-2026-fraus-agencia-tributaria/</guid><description>&lt;p>La &lt;strong>Campanya de la Renda 2025&lt;/strong> (que es presenta al 2026) arranca oficialment a internet el &lt;strong>8 d&amp;rsquo;abril de 2026&lt;/strong>, però els ciberdelinqüents fa setmanes que estan treballant. Des de mitjans de març, l&amp;rsquo;Agència Tributària i l&amp;rsquo;INCIBE ja han alertat de onades massives d&amp;rsquo;atacs amb tècniques que enguany són més sofisticades que mai.&lt;/p>
 &lt;p>A GuardianHubX portem setmanes monitoritzant aquestes campanyes i, lamentablement, el 2026 porta &amp;ldquo;novetats&amp;rdquo; tecnològiques que fan que sigui més difícil que mai distingir la realitat de la ficció. Aquesta guia t&amp;rsquo;explica què està passant i com protegir-te.&lt;/p></description></item><item><title>He rebut un correu sospitós: és phishing i què haig de fer?</title><link>https://guardianhubx.com/blog/ca/correu-sospitos-identificar-phishing-que-fer/</link><pubDate>Sun, 22 Mar 2026 09:00:00 +0000</pubDate><guid>https://guardianhubx.com/blog/ca/correu-sospitos-identificar-phishing-que-fer/</guid><description>&lt;p>Rebre un correu electrònic inesperat ja no és quelcom excepcional. Tanmateix, quan aquest missatge sol·licita informació sensible, inclou enllaços estranys o genera sensació d&amp;rsquo;urgència, és legítim preguntar-se: estic davant d&amp;rsquo;un intent de phishing?&lt;/p>
 &lt;p>El &lt;a href="https://guardianhubx.com/ca/phishing-que-es-i-com-evitar/">phishing&lt;/a> és una de les tècniques d&amp;rsquo;atac més utilitzades en el món. El seu èxit no depèn tant de la tecnologia com de la manipulació psicològica. Per això, qualsevol empleat, directiu o usuari pot convertir-se en objectiu. El 2026, el phishing continua sent el vector d&amp;rsquo;atac número u, responsable del 91% dels incidents de ciberseguretat exitosos.&lt;/p></description></item><item><title>Infostealers: L'amenaça silenciosa que roba credencials el 2026</title><link>https://guardianhubx.com/blog/ca/infostealers-amena%C3%A7a-empreses-2026/</link><pubDate>Fri, 20 Mar 2026 09:00:00 +0000</pubDate><guid>https://guardianhubx.com/blog/ca/infostealers-amena%C3%A7a-empreses-2026/</guid><description>&lt;p>Els últims anys, els infostealers s&amp;rsquo;han convertit en una de les amenaces més silencioses i rendibles de l&amp;rsquo;ecosistema criminal digital. Malgrat que ja vam abordar aquest tema en el nostre &lt;a href="https://guardianhubx.com/blog/ca/infostealers-amenaca-robatori-dades/">anterior anàlisi sobre infostealers&lt;/a>, el panorama del 2026 ha evolucionat de manera significativa amb noves variants, tècniques d&amp;rsquo;evasió més sofisticades i un canvi en l&amp;rsquo;enfocament dels atacants cap a empreses mitjanes.&lt;/p>
-&lt;p>A diferència del ransomware, que fa soroll i bloqueja sistemes, els infostealers actuen de forma discreta, robant informació crítica sense que l&amp;rsquo;organització ho detecti a temps. Entendre què són, com funcionen i quin impacte poden tenir és clau per a qualsevol empresa que gestioni credencials, dades financeres o informació estratègica. Com a empresa de &lt;a href="https://guardianhubx.com/ca/que-es-la-ciberseguritat/">ciberseguretat&lt;/a>, sabem que els infostealers són un vector d&amp;rsquo;atac cada vegada més sofisticat que requereix una defensa activa.&lt;/p></description></item><item><title>Teletreball Segur en 2026: Com Protegir la Teva Empresa</title><link>https://guardianhubx.com/blog/ca/teletreball-segur-2026-protegir-empresa/</link><pubDate>Tue, 17 Mar 2026 09:00:00 +0000</pubDate><guid>https://guardianhubx.com/blog/ca/teletreball-segur-2026-protegir-empresa/</guid><description>&lt;p>El teletreball s&amp;rsquo;ha consolidat com un model estructural en empreses de tots els tamanys. El que va començar com una solució puntual s&amp;rsquo;ha convertit en una nova arquitectura operativa: equips distribuïts, accés remot a sistemes crítics i ús intensiu de serveis al núvol.&lt;/p>
+&lt;p>A diferència del ransomware, que fa soroll i bloqueja sistemes, els infostealers actuen de forma discreta, robant informació crítica sense que l&amp;rsquo;organització ho detecti a temps. Entendre què són, com funcionen i quin impacte poden tenir és clau per a qualsevol empresa que gestioni credencials, dades financeres o informació estratègica. Com a empresa de &lt;a href="https://guardianhubx.com/ca/que-es-la-ciberseguretat/">ciberseguretat&lt;/a>, sabem que els infostealers són un vector d&amp;rsquo;atac cada vegada més sofisticat que requereix una defensa activa.&lt;/p></description></item><item><title>Teletreball Segur en 2026: Com Protegir la Teva Empresa</title><link>https://guardianhubx.com/blog/ca/teletreball-segur-2026-protegir-empresa/</link><pubDate>Tue, 17 Mar 2026 09:00:00 +0000</pubDate><guid>https://guardianhubx.com/blog/ca/teletreball-segur-2026-protegir-empresa/</guid><description>&lt;p>El teletreball s&amp;rsquo;ha consolidat com un model estructural en empreses de tots els tamanys. El que va començar com una solució puntual s&amp;rsquo;ha convertit en una nova arquitectura operativa: equips distribuïts, accés remot a sistemes crítics i ús intensiu de serveis al núvol.&lt;/p>
 &lt;p>Tanmateix, aquesta evolució també ha transformat el mapa de riscos. Cada empleat remot representa un possible punt d&amp;rsquo;entrada per a un atacant si no existeixen controls adequats. En 2026, la seguretat del teletreball ja no pot dependre únicament d&amp;rsquo;un antivirus o una VPN tradicional. Requereix una estratègia integral basada en visibilitat, control i prevenció contínua.&lt;/p></description></item><item><title>49% de les Empreses No Inverteix en Ciberseguretat: El Risc Ignorat</title><link>https://guardianhubx.com/blog/ca/49-porcent-empreses-no-inverteix-ciberseguretat/</link><pubDate>Sun, 15 Mar 2026 09:00:00 +0000</pubDate><guid>https://guardianhubx.com/blog/ca/49-porcent-empreses-no-inverteix-ciberseguretat/</guid><description>&lt;p>La digitalització avança sense pausa. L&amp;rsquo;ús del núvol, el teletreball i la dependència de dades s&amp;rsquo;han convertit en la base de l&amp;rsquo;activitat empresarial moderna. Tanmateix, una xifra recent resulta preocupant: &lt;strong>només el 49% de les organitzacions inverteix en ciberseguretat&lt;/strong>, fins i tot després d&amp;rsquo;haver sofrit incidents o filtracions de dades.&lt;/p>
 &lt;p>Aquesta no és només una estadística més. És una senyal clara que moltes empreses segueixen subestimant un risc que ja no és hipotètic: és real, quotidià i està al lloc.&lt;/p></description></item><item><title>Diccionari de Ciberseguretat: Conceptes Clau 2026</title><link>https://guardianhubx.com/blog/ca/diccionari-ciberseguretat-conceptes-clau/</link><pubDate>Wed, 04 Mar 2026 09:00:00 +0000</pubDate><guid>https://guardianhubx.com/blog/ca/diccionari-ciberseguretat-conceptes-clau/</guid><description>&lt;p>La ciberseguretat és avui un pilar estructural en qualsevol organització. No es tracta únicament de tecnologia, sinó de &lt;a href="https://guardianhubx.com/blog/ca/les-dades-de-ciberatacs-a-empreses/">gestió del risc&lt;/a>, protecció d&amp;rsquo;actius i continuïtat del negoci. Comprendre la seva terminologia permet a directius i responsables tècnics prendre decisions informades, prioritzar inversions i anticipar-se a amenaces.&lt;/p>
 &lt;p>A continuació, es desenvolupen els conceptes essencials que tota empresa hauria de conèixer.&lt;/p>
@@ -227,7 +283,7 @@
  &lt;div class="row align-items-center">
  &lt;div class="col-lg-6 landing-fade-in">
  &lt;h1 class="landing-hero-title">Phishing: Què és i com evitar. La amenaça número una&lt;/h1>
- &lt;p class="landing-hero-subtitle">Inicia el 91% dels atacs reeixits. Aprèn a identificar correus falsos, entrenar el teu equip i crear defenses que funcionen.&lt;/p></description></item><item><title>Què és la Ciberseguretat? El teu escut a l'era hiperconnectada</title><link>https://guardianhubx.com/ca/que-es-la-ciberseguritat/</link><pubDate>Sun, 22 Feb 2026 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/ca/que-es-la-ciberseguritat/</guid><description>&lt;script type="application/ld+json">
+ &lt;p class="landing-hero-subtitle">Inicia el 91% dels atacs reeixits. Aprèn a identificar correus falsos, entrenar el teu equip i crear defenses que funcionen.&lt;/p></description></item><item><title>Què és la Ciberseguretat? El teu escut a l'era hiperconnectada</title><link>https://guardianhubx.com/ca/que-es-la-ciberseguretat/</link><pubDate>Sun, 22 Feb 2026 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/ca/que-es-la-ciberseguretat/</guid><description>&lt;script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@type": "Article",
@@ -678,35 +734,7 @@ SOL·LICITAR INFORMACIÓ &lt;i class="fas fa-arrow-right landing-arrow-soft-gree
 &lt;section class="landing-section bg-light">
 &lt;div class="container">
 &lt;h2 class="landing-section-title text-center">Tecnologia certificada i partners de confiança&lt;/h2>
-&lt;p class="text-center landing-text-muted mx-auto mb-5 backup-narrow">Treballem amb els líders del sector i disposem de les certificacions de seguretat més exigents per protegir les dades crítiques de la teva empresa.&lt;/p></description></item><item><title>Diccionari de Ciberseguretat: Referència Ràpida 2026</title><link>https://guardianhubx.com/ca/diccionari-ciberseguretat/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/ca/diccionari-ciberseguretat/</guid><description>&lt;script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "Article",
- "headline": "Diccionari de Ciberseguretat: Referència Ràpida 2026",
- "description": "Referència interactiva de 100+ termes de ciberseguretat amb definicions essencials per a empreses.",
- "image": "/img/diccionario-digital-seguridad-informatica.webp",
- "author": {
- "@type": "Organization",
- "name": "GuardianHubX"
- },
- "datePublished": "2026-03-20T00:00:00+00:00",
- "dateModified": "2026-03-20T00:00:00+00:00",
- "publisher": {
- "@type": "Organization",
- "name": "GuardianHubX",
- "logo": {
- "@type": "ImageObject",
- "url": "/img/guardianhubx-logo.webp"
- }
- }
-}
-&lt;/script>
-&lt;section class="landing-hero-section">
-&lt;div class="container">
-&lt;div class="row align-items-center">
-&lt;div class="col-lg-6 landing-fade-in">
-&lt;h1 class="landing-hero-title">Diccionari de Ciberseguretat: El Llenguatge de la Protecció Digital&lt;/h1>
-&lt;p class="landing-hero-subtitle">100+ termes clau que tota empresa ha de dominar. Des de phishing fins a Zero Trust, aquí trobaràs definicions clares, exemples pràctics i el context que necessites per protegir-te.&lt;/p></description></item><item><title>Edgewatch | Monitorització Continua de Amenaces Cibernètiques</title><link>https://guardianhubx.com/ca/edgewatch/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/ca/edgewatch/</guid><description>&lt;section class="about mb-5 container text-center">
+&lt;p class="text-center landing-text-muted mx-auto mb-5 backup-narrow">Treballem amb els líders del sector i disposem de les certificacions de seguretat més exigents per protegir les dades crítiques de la teva empresa.&lt;/p></description></item><item><title>Edgewatch | Monitorització Continua de Amenaces Cibernètiques</title><link>https://guardianhubx.com/ca/edgewatch/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/ca/edgewatch/</guid><description>&lt;section class="about mb-5 container text-center">
  &lt;h2>Protecció Cibernètica Proactiva amb Edgewatch&lt;/h2>
  &lt;img src="https://guardianhubx.com/img/edgewatch-logo.jpg" alt="Logo d'Edgewatch - Solució avançada de ciberseguretat" class="img-fluid mb-2" style="max-height: 100px;">
  &lt;p>
@@ -847,7 +875,7 @@ SOL·LICITAR INFORMACIÓ &lt;i class="fas fa-arrow-right landing-arrow-soft-gree
 &lt;/div>
 &lt;h5 class="thanks-card-title">Aprèn&lt;/h5>
 &lt;p class="thanks-card-text">Descobreix què és la ciberseguretat i com protegir-te.&lt;/p>
-&lt;a href="https://guardianhubx.com/ca/que-es-la-ciberseguritat/" class="thanks-card-link">Llegir guia →&lt;/a>
+&lt;a href="https://guardianhubx.com/ca/que-es-la-ciberseguretat/" class="thanks-card-link">Llegir guia →&lt;/a>
 &lt;/div>
 &lt;/div>
 &lt;!-- Explore Products -->
@@ -866,35 +894,7 @@ SOL·LICITAR INFORMACIÓ &lt;i class="fas fa-arrow-right landing-arrow-soft-gree
  &lt;/p>
  &lt;p class="text-center">
  Des de la protecció d'endpoints fins a la gestió de contrasenyes, còpies de seguretat automatitzades, formació en phishing, seguretat de xarxa o localització de dispositius. Cada partner aporta una peça clau per cobrir els pilars de la &lt;strong>&lt;a href="https://guardianhubx.com/ca/objectius-ciberseguretat/">prevenció, detecció i recuperació&lt;/a>&lt;/strong>.
- &lt;/p></description></item><item><title>GuardianRadar | Ciberseguretat per a Autònoms i Pimes</title><link>https://guardianhubx.com/ca/guardianradar/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/ca/guardianradar/</guid><description>&lt;p>El teu negoci a Internet vigilat com ho faria un hacker&amp;hellip; però per avisar-te a temps.&lt;/p>
-&lt;h3 class="mb-4">El teu escut digital cobreix aquests 7 fronts:&lt;/h3>
-&lt;div class="features-grid">
- &lt;div class="feature-card">
- &lt;div class="feature-icon">&lt;i class="fas fa-envelope">&lt;/i>&lt;/div>
- &lt;div class="feature-content">
- &lt;div class="h5 fw-bold">Comptes i Domini&lt;/div>
- &lt;p>Monitoritzem la teva identitat corporativa i evitem suplantacions.&lt;/p>
- &lt;/div>
- &lt;/div>
- &lt;div class="feature-card">
- &lt;div class="feature-icon">&lt;i class="fas fa-user-secret">&lt;/i>&lt;/div>
- &lt;div class="feature-content">
- &lt;div class="h5 fw-bold">La Dark Web&lt;/div>
- &lt;p>Rastreig continu de les teves dades filtrades en mercats negres.&lt;/p>
- &lt;/div>
- &lt;/div>
- &lt;div class="feature-card">
- &lt;div class="feature-icon">&lt;i class="fas fa-key">&lt;/i>&lt;/div>
- &lt;div class="feature-content">
- &lt;div class="h5 fw-bold">Contrasenyes&lt;/div>
- &lt;p>T'avisem a l'instant si les teves claus antigues o actuals estan compromeses.&lt;/p>
- &lt;/div>
- &lt;/div>
- &lt;div class="feature-card">
- &lt;div class="feature-icon">&lt;i class="fas fa-id-card">&lt;/i>&lt;/div>
- &lt;div class="feature-content">
- &lt;div class="h5 fw-bold">Dades Crítiques&lt;/div>
- &lt;p>Vigilància de DNI, targetes de crèdit i comptes bancaris exposats.&lt;/p></description></item><item><title>iDrive | Còpies de Seguretat en Núvol i Recuperació ante Desastres</title><link>https://guardianhubx.com/ca/idrive/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/ca/idrive/</guid><description>&lt;section class="about mb-5 container text-center">
+ &lt;/p></description></item><item><title>iDrive | Còpies de Seguretat en Núvol i Recuperació ante Desastres</title><link>https://guardianhubx.com/ca/idrive/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/ca/idrive/</guid><description>&lt;section class="about mb-5 container text-center">
  &lt;picture>
  &lt;source srcset="https://guardianhubx.com/img/idrive-logo.avif" type="image/avif">
  &lt;source srcset="https://guardianhubx.com/img/idrive-logo.webp" type="image/webp">

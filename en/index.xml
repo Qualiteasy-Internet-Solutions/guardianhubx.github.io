@@ -1,4 +1,60 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GuardianHubX - Cybersecurity for Businesses and Freelancers on GuardianHubX - Cybersecurity</title><link>https://guardianhubx.com/en/</link><description>Recent content in GuardianHubX - Cybersecurity for Businesses and Freelancers on GuardianHubX - Cybersecurity</description><generator>Hugo</generator><language>en</language><lastBuildDate>Wed, 10 Jun 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://guardianhubx.com/en/index.xml" rel="self" type="application/rss+xml"/><item><title>Ransomware: What is it and how to protect your business. Complete guide</title><link>https://guardianhubx.com/en/ransomware-what-is-and-how-to-protect/</link><pubDate>Wed, 10 Jun 2026 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/en/ransomware-what-is-and-how-to-protect/</guid><description>&lt;script type="application/ld+json">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GuardianHubX - Cybersecurity for Businesses and Freelancers on GuardianHubX - Cybersecurity</title><link>https://guardianhubx.com/en/</link><description>Recent content in GuardianHubX - Cybersecurity for Businesses and Freelancers on GuardianHubX - Cybersecurity</description><generator>Hugo</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://guardianhubx.com/en/index.xml" rel="self" type="application/rss+xml"/><item><title>Cybersecurity Glossary: Your Complete Reference 2026</title><link>https://guardianhubx.com/en/cybersecurity-glossary/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/en/cybersecurity-glossary/</guid><description>&lt;script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "Article",
+"headline": "Cybersecurity Glossary: Your Complete Reference 2026",
+"description": "Interactive reference of 100+ cybersecurity terms with essential definitions for enterprises.",
+"image": "/img/diccionario-digital-seguridad-informatica.webp",
+"author": {
+ "@type": "Organization",
+ "name": "GuardianHubX"
+},
+"datePublished": "2026-03-20T00:00:00+00:00",
+"dateModified": "2026-03-20T00:00:00+00:00",
+"publisher": {
+ "@type": "Organization",
+ "name": "GuardianHubX",
+ "logo": {
+ "@type": "ImageObject",
+ "url": "/img/guardianhubx-logo.webp"
+ }
+}
+}
+&lt;/script>
+&lt;section class="landing-hero-section">
+&lt;div class="container">
+&lt;div class="row align-items-center">
+&lt;div class="col-lg-6 landing-fade-in">
+&lt;h1 class="landing-hero-title">Cybersecurity Glossary: The Language of Digital Protection&lt;/h1>
+&lt;p class="landing-hero-subtitle">100+ key terms every enterprise must master. From phishing to Zero Trust, find clear definitions, practical examples, and the context you need to protect yourself.&lt;/p></description></item><item><title>GuardianRadar | Cybersecurity for Small Businesses</title><link>https://guardianhubx.com/en/guardianradar/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/en/guardianradar/</guid><description>&lt;p>Your business on the Internet monitored like a hacker would&amp;hellip; but to warn you in time.&lt;/p>
+&lt;h3 class="mb-4">Your digital shield covers these 7 fronts:&lt;/h3>
+&lt;div class="features-grid">
+ &lt;div class="feature-card">
+ &lt;div class="feature-icon">&lt;i class="fas fa-envelope">&lt;/i>&lt;/div>
+ &lt;div class="feature-content">
+ &lt;div class="h5 fw-bold">Accounts &amp; Domain&lt;/div>
+ &lt;p>We monitor your corporate identity and prevent spoofing.&lt;/p>
+ &lt;/div>
+ &lt;/div>
+ &lt;div class="feature-card">
+ &lt;div class="feature-icon">&lt;i class="fas fa-user-secret">&lt;/i>&lt;/div>
+ &lt;div class="feature-content">
+ &lt;div class="h5 fw-bold">The Dark Web&lt;/div>
+ &lt;p>Continuous tracking of your data leaked in black markets.&lt;/p>
+ &lt;/div>
+ &lt;/div>
+ &lt;div class="feature-card">
+ &lt;div class="feature-icon">&lt;i class="fas fa-key">&lt;/i>&lt;/div>
+ &lt;div class="feature-content">
+ &lt;div class="h5 fw-bold">Passwords&lt;/div>
+ &lt;p>We warn you instantly if your old or current passwords are compromised.&lt;/p>
+ &lt;/div>
+ &lt;/div>
+ &lt;div class="feature-card">
+ &lt;div class="feature-icon">&lt;i class="fas fa-id-card">&lt;/i>&lt;/div>
+ &lt;div class="feature-content">
+ &lt;div class="h5 fw-bold">Critical Data&lt;/div>
+ &lt;p>Surveillance of exposed ID numbers, credit cards, and bank accounts.&lt;/p></description></item><item><title>Ransomware: What is it and how to protect your business. Complete guide</title><link>https://guardianhubx.com/en/ransomware-what-is-and-how-to-protect/</link><pubDate>Wed, 10 Jun 2026 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/en/ransomware-what-is-and-how-to-protect/</guid><description>&lt;script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@type": "Article",
@@ -703,35 +759,7 @@ REQUEST INFORMATION &lt;i class="fas fa-arrow-right landing-arrow-soft-green">&l
 &lt;h2 class="landing-section-title text-center">Certified technology and trusted partners&lt;/h2>
 &lt;p class="text-center landing-text-muted mx-auto mb-5 backup-narrow">We work with industry leaders and hold the most demanding security certifications to protect your business's critical data.&lt;/p></description></item><item><title>Cookies Policy | Manage Your Privacy Settings</title><link>https://guardianhubx.com/en/cookies-policy/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/en/cookies-policy/</guid><description>&lt;p>This Cookies Policy aims to inform you about the use of cookies and similar technologies when you visit &lt;strong>guardianhubx.com&lt;/strong>, a website operated by Qualiteasy Internet Solutions, S.L. By using our site and accepting the cookie banner, you confirm you have been informed in accordance with this policy.&lt;/p>
 &lt;h3 id="1-what-are-cookies">1. What are cookies?&lt;/h3>
-&lt;p>Cookies are small text files stored on your device when you visit a website. They are used to improve the user experience and to collect information about browsing behavior.&lt;/p></description></item><item><title>Cybersecurity Glossary: Your Complete Reference 2026</title><link>https://guardianhubx.com/en/cybersecurity-glossary/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/en/cybersecurity-glossary/</guid><description>&lt;script type="application/ld+json">
-{
-"@context": "https://schema.org",
-"@type": "Article",
-"headline": "Cybersecurity Glossary: Your Complete Reference 2026",
-"description": "Interactive reference of 100+ cybersecurity terms with essential definitions for enterprises.",
-"image": "/img/diccionario-digital-seguridad-informatica.webp",
-"author": {
- "@type": "Organization",
- "name": "GuardianHubX"
-},
-"datePublished": "2026-03-20T00:00:00+00:00",
-"dateModified": "2026-03-20T00:00:00+00:00",
-"publisher": {
- "@type": "Organization",
- "name": "GuardianHubX",
- "logo": {
- "@type": "ImageObject",
- "url": "/img/guardianhubx-logo.webp"
- }
-}
-}
-&lt;/script>
-&lt;section class="landing-hero-section">
-&lt;div class="container">
-&lt;div class="row align-items-center">
-&lt;div class="col-lg-6 landing-fade-in">
-&lt;h1 class="landing-hero-title">Cybersecurity Glossary: The Language of Digital Protection&lt;/h1>
-&lt;p class="landing-hero-subtitle">100+ key terms every enterprise must master. From phishing to Zero Trust, find clear definitions, practical examples, and the context you need to protect yourself.&lt;/p></description></item><item><title>Cybersecurity Newsletter | Monthly Tips &amp; Best Practices</title><link>https://guardianhubx.com/en/newsletter/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/en/newsletter/</guid><description>&lt;style>
+&lt;p>Cookies are small text files stored on your device when you visit a website. They are used to improve the user experience and to collect information about browsing behavior.&lt;/p></description></item><item><title>Cybersecurity Newsletter | Monthly Tips &amp; Best Practices</title><link>https://guardianhubx.com/en/newsletter/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/en/newsletter/</guid><description>&lt;style>
  @font-face {
  font-display: block;
  font-family: Roboto;
@@ -948,35 +976,7 @@ REQUEST INFORMATION &lt;i class="fas fa-arrow-right landing-arrow-soft-green">&l
  &lt;/p>
  &lt;p class="text-center">
  From endpoint protection to password management, automated backups, phishing training, network security, and device tracking—each partner brings a key piece to support the pillars of &lt;strong>&lt;a href="https://guardianhubx.com/en/cybersecurity-goals/">prevention, detection, and recovery&lt;/a>&lt;/strong>.
- &lt;/p></description></item><item><title>GuardianRadar | Cybersecurity for Small Businesses</title><link>https://guardianhubx.com/en/guardianradar/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/en/guardianradar/</guid><description>&lt;p>Your business on the Internet monitored like a hacker would&amp;hellip; but to warn you in time.&lt;/p>
-&lt;h3 class="mb-4">Your digital shield covers these 7 fronts:&lt;/h3>
-&lt;div class="features-grid">
- &lt;div class="feature-card">
- &lt;div class="feature-icon">&lt;i class="fas fa-envelope">&lt;/i>&lt;/div>
- &lt;div class="feature-content">
- &lt;div class="h5 fw-bold">Accounts &amp; Domain&lt;/div>
- &lt;p>We monitor your corporate identity and prevent spoofing.&lt;/p>
- &lt;/div>
- &lt;/div>
- &lt;div class="feature-card">
- &lt;div class="feature-icon">&lt;i class="fas fa-user-secret">&lt;/i>&lt;/div>
- &lt;div class="feature-content">
- &lt;div class="h5 fw-bold">The Dark Web&lt;/div>
- &lt;p>Continuous tracking of your data leaked in black markets.&lt;/p>
- &lt;/div>
- &lt;/div>
- &lt;div class="feature-card">
- &lt;div class="feature-icon">&lt;i class="fas fa-key">&lt;/i>&lt;/div>
- &lt;div class="feature-content">
- &lt;div class="h5 fw-bold">Passwords&lt;/div>
- &lt;p>We warn you instantly if your old or current passwords are compromised.&lt;/p>
- &lt;/div>
- &lt;/div>
- &lt;div class="feature-card">
- &lt;div class="feature-icon">&lt;i class="fas fa-id-card">&lt;/i>&lt;/div>
- &lt;div class="feature-content">
- &lt;div class="h5 fw-bold">Critical Data&lt;/div>
- &lt;p>Surveillance of exposed ID numbers, credit cards, and bank accounts.&lt;/p></description></item><item><title>iDrive | Secure Cloud Backup &amp; Disaster Recovery</title><link>https://guardianhubx.com/en/idrive/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/en/idrive/</guid><description>&lt;section class="about mb-5 container text-center">
+ &lt;/p></description></item><item><title>iDrive | Secure Cloud Backup &amp; Disaster Recovery</title><link>https://guardianhubx.com/en/idrive/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://guardianhubx.com/en/idrive/</guid><description>&lt;section class="about mb-5 container text-center">
  &lt;picture>
  &lt;source srcset="https://guardianhubx.com/img/idrive-logo.avif" type="image/avif">
  &lt;source srcset="https://guardianhubx.com/img/idrive-logo.webp" type="image/webp">
