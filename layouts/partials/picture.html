@@ -58,8 +58,9 @@
 {{/* No explicit size: read it from the file so the browser can reserve space (CLS) */}}
 {{ if not $width }}
   {{ $probe := cond $webpExists (printf "static%s" $webpPath) (printf "static%s" $src) }}
-  {{ if and (fileExists $probe) (not (strings.HasSuffix $probe ".svg")) }}
-    {{ with imageConfig $probe }}{{ $width = .Width }}{{ $height = .Height }}{{ end }}
+  {{ if and (fileExists $probe) (not (strings.HasSuffix $probe ".svg")) (not (strings.HasSuffix $probe ".avif")) }}
+    {{/* try: Hugo 0.146 (CI) can't decode some files (e.g. animated webp); skip sizing instead of failing */}}
+    {{ with try (imageConfig $probe) }}{{ with .Value }}{{ $width = .Width }}{{ $height = .Height }}{{ end }}{{ end }}
   {{ end }}
 {{ end }}
 
