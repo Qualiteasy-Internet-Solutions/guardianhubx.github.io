@@ -27,6 +27,7 @@
         {{- $t := $p.title | default (i18n $p.title_key) }}
         {{- $d := index $p $lang }}
         {{- $pg := site.GetPage $p.page }}
+        {{- $img := $p.img }}{{ if fileExists (printf "static/img/%s-%s.webp" $p.img $lang) }}{{ $img = printf "%s-%s" $p.img $lang }}{{ end }}
         <div class="tab-pane fade{{ if eq $i 0 }} show active{{ end }}" id="pack-{{ $p.page }}" role="tabpanel" aria-labelledby="pack-tab-{{ $p.page }}">
           <div class="row g-4 align-items-center">
             <div class="col-lg-5">
@@ -45,7 +46,7 @@
             </div>
             <div class="col-lg-7">
               <figure class="mb-0">
-                <picture><source srcset="/img/{{ $p.img }}.avif" type="image/avif"><img src="/img/{{ $p.img }}.webp" alt="{{ $t }}: {{ $L.cap }}" class="img-fluid rounded-3 shadow-sm" loading="lazy" width="1512" height="806"></picture>
+                <picture><source srcset="/img/{{ $img }}.avif" type="image/avif"><img src="/img/{{ $img }}.webp" alt="{{ $t }}: {{ $L.cap }}" class="img-fluid rounded-3 shadow-sm" loading="lazy" width="1512" height="806"></picture>
                 <figcaption class="small text-muted text-center mt-2">{{ $L.cap }}</figcaption>
               </figure>
             </div>

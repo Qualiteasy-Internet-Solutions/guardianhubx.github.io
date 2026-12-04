@@ -197,8 +197,8 @@ El teu negoci a Internet vigilat com ho faria un hacker... però per avisar-te a
 <div class="my-5">
 <h3 class="radar-process-title">Així ho veus al teu panell</h3>
 <div class="row g-4 mb-2">
-  <div class="col-md-6"><picture><source srcset="/img/app-guardianradar.avif" type="image/avif"><img src="/img/app-guardianradar.webp" alt="Panell de GuardianRadar amb riscos, correus filtrats i seguretat del domini" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture></div>
-  <div class="col-md-6"><picture><source srcset="/img/app-guardianradar-filtraciones.avif" type="image/avif"><img src="/img/app-guardianradar-filtraciones.webp" alt="Detall de filtracions de credencials per correu a GuardianRadar" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture></div>
+  <div class="col-md-6"><picture><source srcset="/img/app-guardianradar-ca.avif" type="image/avif"><img src="/img/app-guardianradar-ca.webp" alt="Panell de GuardianRadar amb riscos, correus filtrats i seguretat del domini" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture></div>
+  <div class="col-md-6"><picture><source srcset="/img/app-guardianradar-filtraciones-ca.avif" type="image/avif"><img src="/img/app-guardianradar-filtraciones-ca.webp" alt="Detall de filtracions de credencials per correu a GuardianRadar" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture></div>
 </div>
 <p class="small text-muted text-center">Panell del client de GuardianRadar (dades de demostració)</p>
 

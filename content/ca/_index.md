@@ -88,7 +88,7 @@ faq_items:
       </div>
       <div class="col-lg-7">
         <figure class="mb-0">
-          <picture><source srcset="/img/app-salud-seguridad.avif" type="image/avif"><img src="/img/app-salud-seguridad.webp" alt="Panell de GuardianHubX amb l'estat de seguretat de totes les solucions" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture>
+          <picture><source srcset="/img/app-salud-seguridad-ca.avif" type="image/avif"><img src="/img/app-salud-seguridad-ca.webp" alt="Panell de GuardianHubX amb l'estat de seguretat de totes les solucions" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture>
           <figcaption class="small text-muted text-center mt-2">Panell de GuardianHubX (dades de demostració)</figcaption>
         </figure>
       </div>

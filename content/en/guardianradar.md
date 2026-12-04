@@ -199,8 +199,8 @@ Your business on the Internet monitored like a hacker would... but to warn you i
 <div class="my-5">
 <h3 class="radar-process-title">What you see in your dashboard</h3>
 <div class="row g-4 mb-2">
-  <div class="col-md-6"><picture><source srcset="/img/app-guardianradar.avif" type="image/avif"><img src="/img/app-guardianradar.webp" alt="GuardianRadar dashboard with risks, leaked mailboxes and domain security" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture></div>
-  <div class="col-md-6"><picture><source srcset="/img/app-guardianradar-filtraciones.avif" type="image/avif"><img src="/img/app-guardianradar-filtraciones.webp" alt="Credential leak details per mailbox in GuardianRadar" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture></div>
+  <div class="col-md-6"><picture><source srcset="/img/app-guardianradar-en.avif" type="image/avif"><img src="/img/app-guardianradar-en.webp" alt="GuardianRadar dashboard with risks, leaked mailboxes and domain security" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture></div>
+  <div class="col-md-6"><picture><source srcset="/img/app-guardianradar-filtraciones-en.avif" type="image/avif"><img src="/img/app-guardianradar-filtraciones-en.webp" alt="Credential leak details per mailbox in GuardianRadar" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture></div>
 </div>
 <p class="small text-muted text-center">GuardianRadar client dashboard (demo data)</p>
 

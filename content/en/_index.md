@@ -88,7 +88,7 @@ faq_items:
       </div>
       <div class="col-lg-7">
         <figure class="mb-0">
-          <picture><source srcset="/img/app-salud-seguridad.avif" type="image/avif"><img src="/img/app-salud-seguridad.webp" alt="GuardianHubX dashboard showing the security status of every solution" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture>
+          <picture><source srcset="/img/app-salud-seguridad-en.avif" type="image/avif"><img src="/img/app-salud-seguridad-en.webp" alt="GuardianHubX dashboard showing the security status of every solution" class="img-fluid rounded-3 shadow" loading="lazy" width="1512" height="806"></picture>
           <figcaption class="small text-muted text-center mt-2">GuardianHubX dashboard (demo data)</figcaption>
         </figure>
       </div>
