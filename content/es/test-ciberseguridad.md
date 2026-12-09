@@ -98,6 +98,22 @@ faq_items:
   </div>
 </section>
 
+<!-- Qué mide -->
+<section class="landing-section landing-section-alt">
+  <div class="container">
+    <h2 class="landing-section-title text-start">¿Qué mide el test de ciberseguridad?</h2>
+    <p class="mb-3 landing-text-muted">Las preguntas se adaptan a tu perfil (dirección, responsable de IT o empleado) y repasan las áreas donde se producen la mayoría de incidentes en una pyme:</p>
+    <ul class="landing-text-muted">
+      <li class="mb-2"><strong>Accesos:</strong> verificación en dos pasos y gestión de contraseñas.</li>
+      <li class="mb-2"><strong>Copias de seguridad:</strong> si existen, dónde se guardan y si podrías recuperarte de un ransomware.</li>
+      <li class="mb-2"><strong>Protección de equipos:</strong> antivirus, actualizaciones y gestión de vulnerabilidades.</li>
+      <li class="mb-2"><strong>Factor humano:</strong> formación y simulaciones de phishing, uso de wifis públicas.</li>
+      <li class="mb-2"><strong>Respuesta a incidentes:</strong> si sabrías qué hacer ante un ataque y si tienes un seguro de ciberriesgos.</li>
+    </ul>
+    <p class="landing-text-muted">Al terminar recibes por correo un <strong>informe en PDF</strong> con tu nivel de riesgo, los puntos débiles detectados y una lista de acciones prioritarias adaptadas a tu empresa.</p>
+  </div>
+</section>
+
 <!-- Resultados Section -->
 <section class="landing-section">
   <div class="container">

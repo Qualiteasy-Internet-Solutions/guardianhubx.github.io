@@ -97,6 +97,22 @@ faq_items:
   </div>
 </section>
 
+<!-- Qué mide -->
+<section class="landing-section landing-section-alt">
+  <div class="container">
+    <h2 class="landing-section-title text-start">What does the cybersecurity test measure?</h2>
+    <p class="mb-3 landing-text-muted">The questions adapt to your role (management, IT lead or employee) and cover the areas where most SME incidents happen:</p>
+    <ul class="landing-text-muted">
+      <li class="mb-2"><strong>Access:</strong> two-step verification and password management.</li>
+      <li class="mb-2"><strong>Backups:</strong> whether you have them, where they are stored and whether you could recover from ransomware.</li>
+      <li class="mb-2"><strong>Device protection:</strong> antivirus, updates and vulnerability management.</li>
+      <li class="mb-2"><strong>Human factor:</strong> phishing training and simulations, public Wi-Fi use.</li>
+      <li class="mb-2"><strong>Incident response:</strong> whether you would know what to do in an attack and whether you have cyber insurance.</li>
+    </ul>
+    <p class="landing-text-muted">When you finish, you receive a <strong>PDF report</strong> by email with your risk level, the weak spots found and a prioritised action list tailored to your business.</p>
+  </div>
+</section>
+
 <!-- Results Section -->
 <section class="landing-section">
   <div class="container">

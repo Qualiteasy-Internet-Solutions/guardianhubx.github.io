@@ -98,12 +98,28 @@ faq_items:
   </div>
 </section>
 
+<!-- Qué mide -->
+<section class="landing-section landing-section-alt">
+  <div class="container">
+    <h2 class="landing-section-title text-start">Què mesura el test de ciberseguretat?</h2>
+    <p class="mb-3 landing-text-muted">Les preguntes s'adapten al teu perfil (direcció, responsable d'IT o empleat) i repassen les àrees on es produeixen la majoria d'incidents en una pime:</p>
+    <ul class="landing-text-muted">
+      <li class="mb-2"><strong>Accessos:</strong> verificació en dos passos i gestió de contrasenyes.</li>
+      <li class="mb-2"><strong>Còpies de seguretat:</strong> si n'hi ha, on es guarden i si et podries recuperar d'un ransomware.</li>
+      <li class="mb-2"><strong>Protecció d'equips:</strong> antivirus, actualitzacions i gestió de vulnerabilitats.</li>
+      <li class="mb-2"><strong>Factor humà:</strong> formació i simulacions de phishing, ús de wifis públiques.</li>
+      <li class="mb-2"><strong>Resposta a incidents:</strong> si sabries què fer davant d'un atac i si tens una assegurança de ciberriscos.</li>
+    </ul>
+    <p class="landing-text-muted">En acabar reps per correu un <strong>informe en PDF</strong> amb el teu nivell de risc, els punts febles detectats i una llista d'accions prioritàries adaptades a la teva empresa.</p>
+  </div>
+</section>
+
 <!-- Resultats Section -->
 <section class="landing-section">
   <div class="container">
     <div class="row align-items-center">
       <div class="col-lg-8 landing-slide-in-left order-1 order-md-2">
-        <h2 class="landing-section-title text-start">Reb el teu informe complet <span class="green-pastel">gratis</span></h2>
+        <h2 class="landing-section-title text-start">Rep el teu informe complet <span class="green-pastel">gratis</span></h2>
         <p class="mb-3 landing-text-muted">Obtindras un anàlisi detallat de totes les vulnerabilitats detectades i recomanacions per solventar-les.</p>
         <p class="mb-3 landing-text-muted">Et proposarem també un pla d’actuació prioritzat segons les teves necessitats.</p>
         <button onclick="window.location='https://guardianhubx.com/ca/test'"  class="landing-btn landing-btn-primary">

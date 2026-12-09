@@ -26,7 +26,7 @@ SoloShield está diseñado para freelancers, consultores y profesionales autóno
 - Updater 
 - Antivirus de última generación
 - Gestión de contraseñas
-- Gesitón de red segura y encriptada
+- Gestión de red segura y encriptada
 - Respaldo de copias extra
 - Sistema antirobo
 

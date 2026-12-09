@@ -35,4 +35,6 @@ IronWall brings together in a single ecosystem everything your organization need
 **For your internet-facing systems:**  
 - Advanced scanning of exposed assets: websites, routers, and servers  
 
+It is built to stop the threats that do the most damage to a business: a [ransomware attack](/en/ransomware-what-is-and-how-to-protect/) that encrypts all your files, [phishing](/en/phishing-what-is-and-how-to-avoid/) aimed at your employees, or credential theft.
+
 IronWall is the ultimate armor that takes your company's cybersecurity to the next level — ready for anything that comes your way.

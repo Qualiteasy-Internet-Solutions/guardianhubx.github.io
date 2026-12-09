@@ -47,7 +47,7 @@ faq_items:
 <section class="home-pillars">
   <div class="container position-relative">
     <h2 class="home-pillars-title">El teu escut digital complet</h2>
-    <p class="home-pillars-sub">Cobrim la prevenció, la detecció i la resposta davant incidents per a <a href="/ca/ciberseguretat-pimes/">pimes</a> i autònoms, des de <a href="/ca/empresa-ciberseguretat-barcelona/">Barcelona</a> a tot Espanya.</p>
+    <p class="home-pillars-sub">Cobrim la prevenció, la detecció i la resposta davant incidents per a <a href="/ca/ciberseguretat-pimes/">pimes</a> i <a href="/ca/ciberseguretat-autonoms/">autònoms</a>, des de <a href="/ca/empresa-ciberseguretat-barcelona/">Barcelona</a> a tot Espanya.</p>
     <div class="row g-4">
       <div class="col-12 col-md-4">
         <div class="pillar pillar-1">

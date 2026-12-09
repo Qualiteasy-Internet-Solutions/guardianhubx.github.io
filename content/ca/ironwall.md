@@ -35,4 +35,6 @@ IronWall reuneix en un únic ecosistema tot el que la teva organització necessi
 **Per als sistemes exposats a internet:**
 - Anàlisi avançada de punts d’exposició: webs, routers i servidors
 
+Està pensat per frenar les amenaces que més mal fan a una empresa: un [atac de ransomware](/ca/ransomware-que-es-i-com-protegir-se/) que xifra tots els teus arxius, el [phishing](/ca/phishing-que-es-i-com-evitar/) dirigit als teus empleats o el robatori de credencials.
+
 IronWall és el blindatge que porta la ciberseguretat de la teva empresa a un altre nivell, preparat per a tot el que pugui passar.

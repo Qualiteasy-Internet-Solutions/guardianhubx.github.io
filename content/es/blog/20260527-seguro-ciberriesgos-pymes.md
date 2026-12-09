@@ -31,6 +31,15 @@ keywords:
   - "cobertura ciberataque"
   - "costo ciberseguro empresa"
 translationKey: "cyber-insurance-pymes-coverage-cost"
+faq_items:
+  - question: "¿Es lo mismo una póliza de ciberriesgos que un seguro de ciberriesgos?"
+    answer: "Sí. Póliza de ciberriesgos, seguro de ciberriesgos, ciberseguro o seguro cibernético son nombres distintos para el mismo producto: un seguro que cubre parte del impacto económico de un incidente de ciberseguridad."
+  - question: "¿El seguro de ciberriesgos cubre el ransomware?"
+    answer: "Normalmente sí, dentro de la cobertura de ciberextorsión, pero suele tener sublímites y condiciones. Revisa qué cubre exactamente y qué medidas de seguridad te exige la aseguradora."
+  - question: "¿Es obligatorio un seguro de ciberriesgos para una pyme?"
+    answer: "No es obligatorio por ley con carácter general, pero cada vez más clientes, administraciones y contratos lo piden, y puede evitar que un incidente grave ponga en riesgo la continuidad del negocio."
+  - question: "¿Qué piden las aseguradoras para contratar un ciberseguro?"
+    answer: "Suelen pedir medidas básicas como verificación en dos pasos, copias de seguridad, antivirus actualizado y formación del personal. Cuanto mejor sea tu postura de seguridad, más fácil será contratarlo y mejores condiciones obtendrás."
 ---
 
 Cada vez más pymes se hacen la misma pregunta: si sufrimos un ciberataque, ¿quién paga la factura real? Porque el problema no es solo el ataque. Es la parada del negocio, la recuperación técnica, las reclamaciones de terceros, la gestión de la crisis y, en muchos casos, el impacto reputacional.
@@ -41,9 +50,9 @@ Además, no es un producto reservado a grandes corporaciones. Cada vez más solu
 
 ---
 
-## Qué es un seguro de ciberriesgos
+## Qué es un seguro (o póliza) de ciberriesgos
 
-Un seguro de ciberriesgos es una póliza diseñada para cubrir parte del impacto económico y operativo de un incidente de ciberseguridad. No sustituye a la prevención ni arregla por sí sola una mala postura de seguridad, pero sí puede ayudar a asumir costes que, para una pyme, pueden ser muy difíciles de absorber en solitario. La [ciberseguridad preventiva](/es/que-es-la-ciberseguridad/) sigue siendo tu primera línea de defensa.
+Seguro de ciberriesgos, póliza de ciberriesgos, ciberseguro o seguro cibernético: son nombres distintos para el mismo producto. Un seguro de ciberriesgos es una póliza diseñada para cubrir parte del impacto económico y operativo de un incidente de ciberseguridad. No sustituye a la prevención ni arregla por sí sola una mala postura de seguridad, pero sí puede ayudar a asumir costes que, para una pyme, pueden ser muy difíciles de absorber en solitario. La [ciberseguridad preventiva](/es/que-es-la-ciberseguridad/) sigue siendo tu primera línea de defensa.
 
 Este tipo de pólizas suelen plantearse como cobertura frente a incidentes como robo de datos, malware, extorsión, pérdida de negocio, asistencia técnica y responsabilidad frente a terceros.
 

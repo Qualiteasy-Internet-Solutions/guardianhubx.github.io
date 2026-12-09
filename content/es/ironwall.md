@@ -35,4 +35,6 @@ IronWall reúne en un único ecosistema todo lo que tu organización necesita pa
 **Para tus sistemas conectados a internet:**
 - Escaneo avanzado de puntos de exposición: webs, routers y servidores
 
+Está pensado para frenar las amenazas que más daño hacen a una empresa: un [ataque de ransomware](/es/ransomware-que-es-y-como-protegerse/) que cifra todos tus archivos, el [phishing](/es/phishing-que-es-y-como-evitar/) dirigido a tus empleados o el robo de credenciales. Y si llega lo peor, tienes una [guía para los primeros 60 minutos tras un ataque de ransomware](/blog/guia-60-minutos-ataque-ransomware/).
+
 IronWall es el blindaje que eleva la ciberseguridad de tu empresa a otro nivel, preparado para todo lo que venga.
