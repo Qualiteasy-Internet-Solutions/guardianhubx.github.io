@@ -130,7 +130,12 @@
             if (xhr.status === 200 && ok) {
               form.reset();
               var nextUrl = form.querySelector("input[name='_next']").value;
-              if (nextUrl) window.location.href = nextUrl;
+              // GA4 conversion via GTM; redirect after the tag fires, or after 1.2 s if GTM isn't loaded (no consent)
+              var went = false;
+              var go = function() { if (!went && nextUrl) { went = true; window.location.href = nextUrl; } };
+              window.dataLayer = window.dataLayer || [];
+              window.dataLayer.push({ event: "generate_lead", form_type: "contact", eventCallback: go, eventTimeout: 1200 });
+              setTimeout(go, 1200);
             } else {
               alert("Error al enviar el formulario. Por favor, intenta de nuevo.");
               if (submitButton) {

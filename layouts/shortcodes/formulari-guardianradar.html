@@ -526,6 +526,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     body: JSON.stringify(data)
                 }).then(res => {
                     if (res.ok) {
+                        (window.dataLayer = window.dataLayer || []).push({ event: 'generate_lead', form_type: 'guardianradar' });
                         step = 6; render();
                     } else {
                         form.innerHTML = `

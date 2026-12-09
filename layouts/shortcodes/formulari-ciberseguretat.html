@@ -367,6 +367,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
         fetch(SCRIPT_URL, { method: 'POST', body: emailData })
             .then(() => {
+                (window.dataLayer = window.dataLayer || []).push({ event: 'generate_lead', form_type: 'cyber_test' });
                 form.innerHTML = `
                     <div class="form-slide active" style="text-align:center; padding: 30px 10px;">
                         <div style="font-size: 60px; margin-bottom: 20px;">🚀</div>

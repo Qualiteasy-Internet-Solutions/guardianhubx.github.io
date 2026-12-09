@@ -98,7 +98,7 @@ faq_items:
   </div>
 </section>
 
-<!-- Qué mide -->
+<!-- Què mesura -->
 <section class="landing-section landing-section-alt">
   <div class="container">
     <h2 class="landing-section-title text-start">Què mesura el test de ciberseguretat?</h2>
