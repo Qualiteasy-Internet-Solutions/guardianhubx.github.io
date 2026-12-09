@@ -14,7 +14,7 @@ translations:
     path: "/ca/empresa-ciberseguretat-barcelona/"
 faq_items:
   - question: "Do you only work in Barcelona city?"
-    answer: "No. We serve all of Barcelona and its metropolitan area (Sant Cugat, L'Hospitalet, Badalona, Terrassa, Sabadell…) and, remotely, companies across Spain."
+    answer: "No. We serve Barcelona and its metropolitan area (Sant Cugat, Granollers, Sitges, Vilanova i la Geltrú…), all of Catalonia (Girona, Tarragona, Lleida) and, remotely, companies across Spain."
   - question: "How much does cybersecurity cost for an SME?"
     answer: "It depends on the number of devices and what you need to protect. We work with modular packs (LightCore, SmartLayer, IronWall) so you only pay for what you use. We'll prepare a no-obligation proposal."
   - question: "Do I need an in-house IT person?"
@@ -24,6 +24,8 @@ faq_items:
   - question: "Do you offer on-site support?"
     answer: "Yes. In Barcelona and the surrounding area we can come over when needed; most issues are solved remotely, which is faster."
 ---
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://guardianhubx.com/#localbusiness", "name": "GuardianHubX", "url": "https://guardianhubx.com/en/cybersecurity-company-barcelona/", "description": "Cybersecurity company in Barcelona for SMEs, startups and freelancers.", "telephone": "+34934153115", "email": "info@guardianhubx.com", "logo": "https://guardianhubx.com/img/logo_GHX_01-01.png", "image": "https://guardianhubx.com/img/cybersecurity-threat-detection-1000.webp", "hasMap": "https://maps.google.com/?cid=5015980538173865758", "sameAs": ["https://maps.google.com/?cid=5015980538173865758"], "areaServed": [{"@type": "City", "name": "Barcelona"}, {"@type": "City", "name": "Girona"}, {"@type": "City", "name": "Tarragona"}, {"@type": "City", "name": "Lleida"}, {"@type": "City", "name": "Granollers"}, {"@type": "City", "name": "Sitges"}, {"@type": "City", "name": "Vilanova i la Geltrú"}, {"@type": "State", "name": "Catalonia"}, {"@type": "Country", "name": "España"}], "knowsAbout": ["Ciberseguridad", "Ransomware", "Phishing", "Copias de seguridad", "ENS"]}</script>
+
 
 <!-- Hero Section -->
 <section class="landing-hero-section">

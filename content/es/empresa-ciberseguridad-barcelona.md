@@ -14,7 +14,7 @@ translations:
     path: "/en/cybersecurity-company-barcelona/"
 faq_items:
   - question: "¿Trabajáis solo en Barcelona ciudad?"
-    answer: "No. Damos servicio en toda Barcelona y su área metropolitana (Sant Cugat, L'Hospitalet, Badalona, Terrassa, Sabadell…) y, en remoto, a empresas de toda España."
+    answer: "No. Damos servicio en Barcelona y su área metropolitana (Sant Cugat, Granollers, Sitges, Vilanova i la Geltrú…), en toda Cataluña (Girona, Tarragona, Lleida) y, en remoto, a empresas de toda España."
   - question: "¿Cuánto cuesta la ciberseguridad para una pyme?"
     answer: "Depende del número de equipos y de lo que necesites proteger. Trabajamos con packs modulares (LightCore, SmartLayer, IronWall) para que solo pagues por lo que usas. Te preparamos una propuesta sin compromiso."
   - question: "¿Necesito tener un informático en plantilla?"
@@ -24,6 +24,8 @@ faq_items:
   - question: "¿Ofrecéis soporte presencial?"
     answer: "Sí. En Barcelona y alrededores podemos desplazarnos cuando hace falta; la mayoría de incidencias se resuelven en remoto, que es más rápido."
 ---
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://guardianhubx.com/#localbusiness", "name": "GuardianHubX", "url": "https://guardianhubx.com/es/empresa-ciberseguridad-barcelona/", "description": "Empresa de ciberseguridad en Barcelona para pymes, startups y autónomos.", "telephone": "+34934153115", "email": "info@guardianhubx.com", "logo": "https://guardianhubx.com/img/logo_GHX_01-01.png", "image": "https://guardianhubx.com/img/cybersecurity-threat-detection-1000.webp", "hasMap": "https://maps.google.com/?cid=5015980538173865758", "sameAs": ["https://maps.google.com/?cid=5015980538173865758"], "areaServed": [{"@type": "City", "name": "Barcelona"}, {"@type": "City", "name": "Girona"}, {"@type": "City", "name": "Tarragona"}, {"@type": "City", "name": "Lleida"}, {"@type": "City", "name": "Granollers"}, {"@type": "City", "name": "Sitges"}, {"@type": "City", "name": "Vilanova i la Geltrú"}, {"@type": "State", "name": "Cataluña"}, {"@type": "Country", "name": "España"}], "knowsAbout": ["Ciberseguridad", "Ransomware", "Phishing", "Copias de seguridad", "ENS"]}</script>
+
 
 <!-- Hero Section -->
 <section class="landing-hero-section">
