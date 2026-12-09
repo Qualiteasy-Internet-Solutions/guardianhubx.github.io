@@ -47,7 +47,7 @@ faq_items:
 <section class="home-pillars">
   <div class="container position-relative">
     <h2 class="home-pillars-title">Tu escudo digital completo</h2>
-    <p class="home-pillars-sub">Cubrimos la prevención, la detección y la respuesta ante incidentes.</p>
+    <p class="home-pillars-sub">Cubrimos la prevención, la detección y la respuesta ante incidentes para <a href="/es/ciberseguridad-pymes/">pymes</a> y autónomos, desde <a href="/es/empresa-ciberseguridad-barcelona/">Barcelona</a> a toda España.</p>
     <div class="row g-4">
       <div class="col-12 col-md-4">
         <div class="pillar pillar-1">

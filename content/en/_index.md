@@ -47,7 +47,7 @@ faq_items:
 <section class="home-pillars">
   <div class="container position-relative">
     <h2 class="home-pillars-title">Your complete digital shield</h2>
-    <p class="home-pillars-sub">We cover prevention, detection, and incident response.</p>
+    <p class="home-pillars-sub">We cover prevention, detection, and incident response for <a href="/en/cybersecurity-for-smes/">SMEs</a> and freelancers, from <a href="/en/cybersecurity-company-barcelona/">Barcelona</a> to all of Spain.</p>
     <div class="row g-4">
       <div class="col-12 col-md-4">
         <div class="pillar pillar-1">
