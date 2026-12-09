@@ -72,7 +72,7 @@ faq_items:
       <div class="col-lg-8">
     <h2 class="landing-section-title text-start">Ciberseguridad cercana para empresas de Barcelona</h2>
         <p class="mb-3 landing-text-muted">Las pymes son hoy el objetivo preferido de los ciberdelincuentes: tienen datos valiosos y, a menudo, menos defensas que una gran empresa. Un ransomware, una estafa del CEO o una contraseña filtrada pueden parar tu negocio durante días.</p>
-        <p class="mb-3 landing-text-muted">En GuardianHubX somos un equipo de Barcelona con más de 26 años de experiencia, especializado en <a href="/es/que-es-la-ciberseguridad/">ciberseguridad</a> para empresas pequeñas y medianas. Hablamos tu idioma, entendemos cómo trabaja una pyme y adaptamos la protección a tu tamaño y presupuesto.</p>
+        <p class="mb-3 landing-text-muted">En GuardianHubX somos un equipo de Barcelona con más de 26 años de experiencia, especializado en <a href="/es/que-es-la-ciberseguridad/">ciberseguridad</a> para <a href="/es/ciberseguridad-pymes/">empresas pequeñas y medianas</a>. Hablamos tu idioma, entendemos cómo trabaja una pyme y adaptamos la protección a tu tamaño y presupuesto.</p>
         <p class="mb-3 landing-text-muted">Trabajamos con empresas de toda el área metropolitana, desde startups tecnológicas de Sant Cugat hasta empresas de desarrollo de software del 22@, y damos servicio en remoto a clientes de toda España.</p>
       </div>
       <div class="col-lg-4 text-center">

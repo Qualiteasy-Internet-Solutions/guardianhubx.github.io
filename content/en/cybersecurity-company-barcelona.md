@@ -72,7 +72,7 @@ faq_items:
       <div class="col-lg-8">
         <h2 class="landing-section-title text-start">Hands-on cybersecurity for Barcelona businesses</h2>
         <p class="mb-3 landing-text-muted">SMEs are now cybercriminals' favourite target: they hold valuable data and often have weaker defences than large corporations. A ransomware attack, a CEO fraud or a leaked password can stop your business for days.</p>
-        <p class="mb-3 landing-text-muted">GuardianHubX is a Barcelona team with more than 26 years of experience, specialised in <a href="/en/what-is-cybersecurity/">cybersecurity</a> for small and medium-sized businesses. We speak your language, understand how an SME works and adapt protection to your size and budget.</p>
+        <p class="mb-3 landing-text-muted">GuardianHubX is a Barcelona team with more than 26 years of experience, specialised in <a href="/en/what-is-cybersecurity/">cybersecurity</a> for <a href="/en/cybersecurity-for-smes/">small and medium-sized businesses</a>. We speak your language, understand how an SME works and adapt protection to your size and budget.</p>
         <p class="mb-3 landing-text-muted">We work with companies across the metropolitan area, from tech startups in Sant Cugat to software development firms in 22@, and support clients remotely throughout Spain.</p>
       </div>
       <div class="col-lg-4 text-center">

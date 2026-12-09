@@ -72,7 +72,7 @@ faq_items:
       <div class="col-lg-8">
     <h2 class="landing-section-title text-start">Ciberseguretat propera per a empreses de Barcelona</h2>
         <p class="mb-3 landing-text-muted">Les pimes són avui l'objectiu preferit dels ciberdelinqüents: tenen dades valuoses i, sovint, menys defenses que una gran empresa. Un ransomware, una estafa del CEO o una contrasenya filtrada poden aturar el teu negoci durant dies.</p>
-        <p class="mb-3 landing-text-muted">A GuardianHubX som un equip de Barcelona amb més de 26 anys d'experiència, especialitzat en <a href="/ca/que-es-la-ciberseguretat/">ciberseguretat</a> per a empreses petites i mitjanes. Parlem el teu idioma, entenem com treballa una pime i adaptem la protecció a la teva mida i al teu pressupost.</p>
+        <p class="mb-3 landing-text-muted">A GuardianHubX som un equip de Barcelona amb més de 26 anys d'experiència, especialitzat en <a href="/ca/que-es-la-ciberseguretat/">ciberseguretat</a> per a <a href="/ca/ciberseguretat-pimes/">empreses petites i mitjanes</a>. Parlem el teu idioma, entenem com treballa una pime i adaptem la protecció a la teva mida i al teu pressupost.</p>
         <p class="mb-3 landing-text-muted">Treballem amb empreses de tota l'àrea metropolitana, des de startups tecnològiques de Sant Cugat fins a empreses de desenvolupament de programari del 22@, i donem servei en remot a clients de tota Espanya.</p>
       </div>
       <div class="col-lg-4 text-center">
