@@ -37,7 +37,7 @@ La **ciberseguretat a pimes** s’ha convertit en una necessitat crítica, espec
 - [5 errors comuns de ciberseguretat que cometen les pimes (i com evitar-los)](/blog/ca/errors-comuns-ciberseguretat-pimes/)
 - [Guia ràpida: què fer en els primers 60 minuts després d’un atac de ransomware](/blog/ca/guia-60-minuts-atac-ransomware/)
 
-En aquest article t’expliquem els principals riscos que afronten les pimes i quines solucions pràctiques i assequibles poden implementar per protegir els seus actius digitals sense necessitat d’un departament IT intern.
+En aquest article t’expliquem els principals riscos que afronten les [pimes](/ca/ciberseguretat-pimes/) i quines solucions pràctiques i assequibles poden implementar per protegir els seus actius digitals sense necessitat d’un departament IT intern.
 
 ## Per què la ciberseguretat també és essencial per a les pimes?
 

@@ -58,7 +58,7 @@ Este es tu centro de aprendizaje para **ciberseguridad en pymes**. Encuentra tod
 - [5 errores comunes de ciberseguridad que cometen las pymes (y cómo evitarlos)](/blog/errores-comunes-ciberseguridad-pymes/)
 - [Infostealers: qué son, cómo operan y cómo proteger tus datos](/blog/infostealers-amenaza-robo-datos/)
 
-En este artículo te explicamos los principales riesgos que enfrentan las pymes y qué soluciones prácticas y asequibles pueden implementar para proteger sus activos digitales sin necesidad de un departamento IT interno.
+En este artículo te explicamos los principales riesgos que enfrentan las [pymes](/es/ciberseguridad-pymes/) y qué soluciones prácticas y asequibles pueden implementar para proteger sus activos digitales sin necesidad de un departamento IT interno.
 
 ## ¿Por qué la ciberseguridad también es esencial para las pymes?
 

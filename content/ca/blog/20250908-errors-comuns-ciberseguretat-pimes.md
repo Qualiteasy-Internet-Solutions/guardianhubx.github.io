@@ -45,7 +45,7 @@ Abans de parlar d'errors, és important entendre quin cost té un atac:
 
 - **Cost mitjà d'un incident**: €15.000-€50.000 (segons grandària)
 - **Temps de parada**: 72 hores de mitjana (dades de ICX)
-- **Pèrdua de dades**: 40% de les pimes no aconsegueixen recuperar dades després de ransomware
+- **Pèrdua de dades**: 40% de les [pimes](/ca/ciberseguretat-pimes/) no aconsegueixen recuperar dades després de ransomware
 - **Impacte reputacional**: 25% de clients abandonen després d'un incident greu
 
 ---

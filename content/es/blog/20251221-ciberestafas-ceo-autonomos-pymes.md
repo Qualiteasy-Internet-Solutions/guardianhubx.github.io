@@ -28,7 +28,7 @@ translationKey: "ceo-scams-smes"
 
 En los últimos años, los ataques de ciberseguridad dirigidos a CEOs, fundadores y directivos de pequeñas empresas han aumentado de forma significativa.
 
-Los delincuentes saben que, en una pime o en un negocio gestionado por un autónomo, el CEO es quien concentra el poder de decisión, las autorizaciones de pago y la información crítica. Por eso, se han convertido en el blanco favorito de fraudes diseñados específicamente para manipular o suplantar a la dirección.
+Los delincuentes saben que, en una [pyme](/es/ciberseguridad-pymes/) o en un negocio gestionado por un [autónomo](/es/ciberseguridad-autonomos/), el CEO es quien concentra el poder de decisión, las autorizaciones de pago y la información crítica. Por eso, se han convertido en el blanco favorito de fraudes diseñados específicamente para manipular o suplantar a la dirección.
 
 A continuación, analizamos las estafas más habituales y cómo blindarse ante ellas.
 

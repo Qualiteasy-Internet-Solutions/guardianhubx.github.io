@@ -28,7 +28,7 @@ translationKey: "ceo-scams-smes"
 
 En els últims anys, els atacs de ciberseguretat dirigits a CEOs, fundadors i directius de petites empreses han augmentat de manera significativa.
 
-Els delinqüents saben que, en una pime o en un negoci gestionat per un autònom, el CEO és qui concentra el poder de decisió, les autoritzacions de pagament i la informació crítica. Per això, s'han convertit en el blanc favorit de fraus dissenyats específicament per manipular o suplantar la direcció.
+Els delinqüents saben que, en una [pime](/ca/ciberseguretat-pimes/) o en un negoci gestionat per un [autònom](/ca/ciberseguretat-autonoms/), el CEO és qui concentra el poder de decisió, les autoritzacions de pagament i la informació crítica. Per això, s'han convertit en el blanc favorit de fraus dissenyats específicament per manipular o suplantar la direcció.
 
 A continuació, analitzem les estafes més habituals i com blindar-se davant d'elles.
 

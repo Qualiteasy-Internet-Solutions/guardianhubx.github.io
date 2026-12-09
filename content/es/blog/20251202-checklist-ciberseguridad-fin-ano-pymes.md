@@ -30,7 +30,7 @@ El cierre de año es uno de los momentos más críticos para cualquier empresa. 
 
 Durante estas fechas aumenta la actividad delictiva digital, especialmente tras campañas intensas como el Black Friday, por lo que garantizar un buen nivel de protección ayuda a comenzar el nuevo año sin riesgos acumulados.
 
-Para facilitar este proceso, te presentamos una **lista de comprobación completa** con los 10 puntos clave que toda pyme debería evaluar antes de las uvas.
+Para facilitar este proceso, te presentamos una **lista de comprobación completa** con los 10 puntos clave que toda [pyme](/es/ciberseguridad-pymes/) debería evaluar antes de las uvas.
 
 ---
 

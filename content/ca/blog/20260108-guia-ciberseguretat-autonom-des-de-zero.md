@@ -28,7 +28,7 @@ translationKey: "freelancer-cybersecurity-guide"
 
 Quan un professional comença la seva activitat per compte propi sol centrar-se a captar clients, gestionar factures, organitzar el seu temps i promocionar els seus serveis. No obstant això, hi ha un element igual de crucial que sol deixar-se per a més endavant: la **ciberseguretat**.
 
-Els autònoms són un dels objectius més fàcils per als ciberdelinqüents. Per què? Perquè treballen sols, no tenen un departament tècnic i sovint utilitzen dispositius personals per a tasques professionals.
+Els [autònoms](/ca/ciberseguretat-autonoms/) són un dels objectius més fàcils per als ciberdelinqüents. Per què? Perquè treballen sols, no tenen un departament tècnic i sovint utilitzen dispositius personals per a tasques professionals.
 
 Per això és vital començar amb una base sòlida des del primer dia. Aquesta guia reuneix els passos essencials per protegir el teu negoci digital si estàs començant des de zero.
 

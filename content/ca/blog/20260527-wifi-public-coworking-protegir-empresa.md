@@ -34,7 +34,7 @@ keywords:
 translationKey: "wifi-public-coworking-security"
 ---
 
-Treballar des d'un coworking, una cafeteria, un hotel o una WiFi pública pot ser còmode, però també obri la porta a riscos que moltes pimes, autònoms i teletreballadors subestimen. INCIBE recorda que les xarxes insegures són habituals en teletreball i que, per evitar accessos no autoritzats a la informació en trànsit, és recomanable utilitzar solucions VPN, especialment en xarxes WiFi públiques.
+Treballar des d'un coworking, una cafeteria, un hotel o una WiFi pública pot ser còmode, però també obre la porta a riscos que moltes pimes, [autònoms](/ca/ciberseguretat-autonoms/) i teletreballadors subestimen. INCIBE recorda que les xarxes insegures són habituals en teletreball i que, per evitar accessos no autoritzats a la informació en trànsit, és recomanable utilitzar solucions VPN, especialment en xarxes WiFi públiques.
 
 El problema no és només "utilitzar una xarxa aliena". El problema és confiar en una xarxa que no controles. El NCSC britànic recomana no confiar en cap xarxa entre el dispositiu i el servei al qual accedeix, inclosa la xarxa local, i adverteix de riscos com el DNS spoofing, els atacs man-in-the-middle i les connexions entrants no sol·licitades.
 

@@ -26,7 +26,7 @@ cover:
 translationKey: "cloud-security-smes"
 ---
 
-La adopción de servicios en la nube ha crecido de forma imparable entre las pymes. Su flexibilidad, coste reducido y facilidad de uso la convierten en una aliada estratégica para competir en un entorno cada vez más digital.
+La adopción de servicios en la nube ha crecido de forma imparable entre las [pymes](/es/ciberseguridad-pymes/). Su flexibilidad, coste reducido y facilidad de uso la convierten en una aliada estratégica para competir en un entorno cada vez más digital.
 
 Sin embargo, este crecimiento también ha puesto de manifiesto riesgos, confusiones y falsas creencias que pueden dejar a una empresa expuesta sin que lo sepa.
 

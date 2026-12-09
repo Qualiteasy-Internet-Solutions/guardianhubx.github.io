@@ -32,7 +32,7 @@ cover:
 
 La ciberseguretat d'una organització petita no depèn només del tècnic o del proveïdor. Moltes de les decisions importants les pren, o les deixa de prendre, qui la dirigeix.
 
-Aquesta és la llista que faríem servir si demà entréssim per primera vegada a la teva empresa. No demana saber de tecnologia: demana saber la resposta, o saber a qui preguntar-la. Serveix igual per a una pime, per a un autònom i per a un centre educatiu.
+Aquesta és la llista que faríem servir si demà entréssim per primera vegada a la teva empresa. No demana saber de tecnologia: demana saber la resposta, o saber a qui preguntar-la. Serveix igual per a una [pime](/ca/ciberseguretat-pimes/), per a un autònom i per a un centre educatiu.
 
 ## Les 10 preguntes
 

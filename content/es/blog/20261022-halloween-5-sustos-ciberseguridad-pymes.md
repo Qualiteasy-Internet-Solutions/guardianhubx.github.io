@@ -31,7 +31,7 @@ cover:
 
 Imagina llegar un lunes a la oficina y descubrir que nadie puede abrir los archivos de la empresa. O recibir la llamada de un cliente preguntando por qué le habéis enviado un correo extraño desde vuestra cuenta. O enterarte de que alguien que se fue hace seis meses todavía puede entrar en información confidencial.
 
-Lo inquietante es que estos problemas casi nunca aparecen de repente. Llevan meses escondidos en pequeños descuidos que nadie ha revisado. Y, a diferencia de las historias de Halloween, son completamente reales. Repasamos cinco sustos digitales que ninguna pyme debería llevarse y cómo evitarlos.
+Lo inquietante es que estos problemas casi nunca aparecen de repente. Llevan meses escondidos en pequeños descuidos que nadie ha revisado. Y, a diferencia de las historias de Halloween, son completamente reales. Repasamos cinco sustos digitales que ninguna [pyme](/es/ciberseguridad-pymes/) debería llevarse y cómo evitarlos.
 
 ## 1. El exempleado que todavía tiene acceso a todo
 

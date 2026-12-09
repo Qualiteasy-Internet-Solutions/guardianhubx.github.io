@@ -32,7 +32,7 @@ cover:
 
 La ciberseguridad de una organización pequeña no depende solo del técnico o del proveedor. Muchas de las decisiones importantes las toma, o las deja de tomar, quien la dirige.
 
-Esta es la lista que usaríamos si mañana entráramos por primera vez en tu empresa. No pide saber de tecnología: pide saber la respuesta, o saber a quién preguntársela. Sirve igual para una pyme, para un autónomo y para un centro educativo.
+Esta es la lista que usaríamos si mañana entráramos por primera vez en tu empresa. No pide saber de tecnología: pide saber la respuesta, o saber a quién preguntársela. Sirve igual para una [pyme](/es/ciberseguridad-pymes/), para un autónomo y para un centro educativo.
 
 ## Las 10 preguntas
 

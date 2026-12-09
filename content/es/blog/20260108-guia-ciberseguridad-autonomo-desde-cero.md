@@ -28,7 +28,7 @@ translationKey: "freelancer-cybersecurity-guide"
 
 Cuando un profesional empieza su actividad por cuenta propia suele centrarse en captar clientes, gestionar facturas, organizar su tiempo y promocionar sus servicios. Sin embargo, hay un elemento igual de crucial que suele dejarse para más adelante: la **ciberseguridad**.
 
-Los autónomos son uno de los objetivos más fáciles para los ciberdelincuentes. ¿Por qué? Porque trabajan solos, no tienen un departamento técnico y a menudo utilizan dispositivos personales para tareas profesionales.
+Los [autónomos](/es/ciberseguridad-autonomos/) son uno de los objetivos más fáciles para los ciberdelincuentes. ¿Por qué? Porque trabajan solos, no tienen un departamento técnico y a menudo utilizan dispositivos personales para tareas profesionales.
 
 Por eso es vital empezar con una base sólida desde el primer día. Esta guía reúne los pasos esenciales para proteger tu negocio digital si estás empezando desde cero.
 

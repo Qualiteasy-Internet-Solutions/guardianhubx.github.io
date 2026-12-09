@@ -30,7 +30,7 @@ El tancament d'any és un dels moments més crítics per a qualsevol empresa. A 
 
 Durant aquestes dates augmenta l'activitat delictiva digital, especialment després de campanyes intenses com el Black Friday, per la qual cosa garantir un bon nivell de protecció ajuda a començar el nou any sense riscos acumulats.
 
-Per facilitar aquest procés, et presentem una **llista de comprovació completa** amb els 10 punts clau que tota pime hauria d'avaluar abans de menjar-se el raïm.
+Per facilitar aquest procés, et presentem una **llista de comprovació completa** amb els 10 punts clau que tota [pime](/ca/ciberseguretat-pimes/) hauria d'avaluar abans de menjar-se el raïm.
 
 ---
 

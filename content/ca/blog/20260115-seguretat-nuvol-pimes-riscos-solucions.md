@@ -26,7 +26,7 @@ cover:
 translationKey: "cloud-security-smes"
 ---
 
-L'adopció de serveis al núvol ha crescut de forma imparable entre les pimes. La seva flexibilitat, cost reduït i facilitat d'ús la converteixen en una aliada estratègica per competir en un entorn cada vegada més digital.
+L'adopció de serveis al núvol ha crescut de forma imparable entre les [pimes](/ca/ciberseguretat-pimes/). La seva flexibilitat, cost reduït i facilitat d'ús la converteixen en una aliada estratègica per competir en un entorn cada vegada més digital.
 
 No obstant això, aquest creixement també ha posat de manifest riscos, confusions i falses creences que poden deixar una empresa exposada sense que ho sàpiga.
 

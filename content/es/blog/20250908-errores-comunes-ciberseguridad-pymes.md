@@ -45,7 +45,7 @@ Antes de hablar de errores, es importante entender qué cuesta un ataque:
 
 - **Coste medio de un incidente**: €15,000-€50,000 (según tamaño)
 - **Tiempo de parada**: 72 horas promedio (datos de ICX)
-- **Pérdida de datos**: 40% de las pymes no logran recuperar datos tras ransomware
+- **Pérdida de datos**: 40% de las [pymes](/es/ciberseguridad-pymes/) no logran recuperar datos tras ransomware
 - **Impacto reputacional**: 25% de clientes abandonan tras un incidente grave
 
 ---

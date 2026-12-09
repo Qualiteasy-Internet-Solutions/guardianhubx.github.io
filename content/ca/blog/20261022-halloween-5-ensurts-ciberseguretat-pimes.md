@@ -31,7 +31,7 @@ cover:
 
 Imagina arribar un dilluns a l'oficina i descobrir que ningú no pot obrir els fitxers de l'empresa. O rebre la trucada d'un client que et pregunta per què li heu enviat un correu estrany des del vostre compte. O assabentar-te que algú que va marxar fa sis mesos encara pot entrar a informació confidencial.
 
-El que inquieta és que aquests problemes gairebé mai no apareixen de cop. Fa mesos que s'amaguen en petits descuits que ningú no ha revisat. I, a diferència de les històries de Halloween, són del tot reals. Repassem cinc ensurts digitals que cap pime no s'hauria d'endur i com evitar-los.
+El que inquieta és que aquests problemes gairebé mai no apareixen de cop. Fa mesos que s'amaguen en petits descuits que ningú no ha revisat. I, a diferència de les històries de Halloween, són del tot reals. Repassem cinc ensurts digitals que cap [pime](/ca/ciberseguretat-pimes/) no s'hauria d'endur i com evitar-los.
 
 ## 1. L'extreballador que encara té accés a tot
 

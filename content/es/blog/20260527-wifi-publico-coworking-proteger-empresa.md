@@ -34,7 +34,7 @@ keywords:
 translationKey: "wifi-public-coworking-security"
 ---
 
-Trabajar desde un coworking, una cafetería, un hotel o una WiFi pública puede ser cómodo, pero también abre la puerta a riesgos que muchas pymes, autónomos y teletrabajadores subestiman. INCIBE recuerda que las redes inseguras son habituales en teletrabajo y que, para evitar accesos no autorizados a la información en tránsito, es recomendable utilizar soluciones VPN, especialmente en redes WiFi públicas.
+Trabajar desde un coworking, una cafetería, un hotel o una WiFi pública puede ser cómodo, pero también abre la puerta a riesgos que muchas pymes, [autónomos](/es/ciberseguridad-autonomos/) y teletrabajadores subestiman. INCIBE recuerda que las redes inseguras son habituales en teletrabajo y que, para evitar accesos no autorizados a la información en tránsito, es recomendable utilizar soluciones VPN, especialmente en redes WiFi públicas.
 
 El problema no es solo "usar una red ajena". El problema es confiar en una red que no controlas. El NCSC británico recomienda no confiar en ninguna red entre el dispositivo y el servicio al que accede, incluida la red local, y advierte de riesgos como el DNS spoofing, los ataques man-in-the-middle y las conexiones entrantes no solicitadas.
 
