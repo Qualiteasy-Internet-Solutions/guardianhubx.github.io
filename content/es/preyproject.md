@@ -3,6 +3,7 @@ title: "Prey Project | Protección y Recuperación de Dispositivos"
 description: "Prey Project | Protege, rastrea y recupera tus dispositivos. Control total de equipos y portátiles (incluso sin GPS) desde una consola única."
 layout: "products"
 slug: "preyproject"
+aliases: ["/../preyproject/"]
 logo: "/img/prey-project-logo.png"
 tagline: "Protege, rastrea y recupera tus dispositivos"
 intro: 

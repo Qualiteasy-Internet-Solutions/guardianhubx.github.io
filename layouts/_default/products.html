@@ -3,6 +3,10 @@
 <html lang="{{ .Lang }}">
 <head>
     {{ partial "head.html" . }}
+    {{ partial "faq-schema.html" . }}
+    {{ partial "breadcrumb-schema.html" . }}
+    {{- $svc := dict "@context" "https://schema.org" "@type" "Service" "name" .Title "description" .Description "url" .Permalink "serviceType" "Ciberseguridad" "areaServed" (dict "@type" "Country" "name" "Spain") "audience" (dict "@type" "BusinessAudience" "audienceType" "Pymes y autónomos") "provider" (dict "@type" "Organization" "name" "GuardianHubX" "url" (absURL "/")) -}}
+    <script type="application/ld+json">{{ $svc | jsonify | safeJS }}</script>
 </head>
 <body>
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-584VRJ97" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
