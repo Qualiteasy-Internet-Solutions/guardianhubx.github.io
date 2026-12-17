@@ -231,10 +231,10 @@ Your business on the Internet monitored like a hacker would... but to warn you i
       <tr><td>EDU L</td><td>Schools</td><td>Up to 5</td><td>Up to 200</td><td><strong>75 €/mo</strong></td></tr>
     </tbody>
   </table>
-  <p class="pricing-note">*Prices exclude VAT. Price locked for the first 50 clients. Corporate or EDU? <a href="https://wa.me/34934153115?text=Hi%20GuardianHubX,%20I%20would%20like%20a%20quote%20for%20GuardianRadar%20Corporate%20or%20EDU." target="_blank" rel="noopener">Ask for a quote on WhatsApp</a>.*</p>
+  <p class="pricing-note">*Prices exclude VAT and any other applicable taxes. Price locked for the first 50 clients. Corporate or EDU? <a href="https://wa.me/34934153115?text=Hi%20GuardianHubX,%20I%20would%20like%20a%20quote%20for%20GuardianRadar%20Corporate%20or%20EDU." target="_blank" rel="noopener">Ask for a quote on WhatsApp</a>.*</p>
 
   <div style="background-color: #e9ecef; padding: 15px; border-radius: 8px; margin: 20px 0; text-align: left; font-size: 0.95rem; border-left: 4px solid #0d2c56;">
-    <strong>🧪 Technical Extra (Optional):</strong> Want to know if your website is misconfigured? Request a <strong>Technical Domain Report</strong> (DNS, SSL, exposed configurations) for a one-time payment of <strong>100 €</strong>.
+    <strong>🧪 Technical Extra (Optional):</strong> Want to know if your website is misconfigured? Request a <strong>Technical Domain Report</strong> (DNS, SSL, exposed configurations) for a one-time payment of <strong>100 €</strong> (excluding VAT and any other applicable taxes).
   </div>
 
   <div class="cta-container">  

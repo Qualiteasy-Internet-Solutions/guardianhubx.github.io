@@ -229,10 +229,10 @@ El teu negoci a Internet vigilat com ho faria un hacker... però per avisar-te a
       <tr><td>EDU L</td><td>Centres educatius</td><td>Fins a 5</td><td>Fins a 200</td><td><strong>75 €/mes</strong></td></tr>
     </tbody>
   </table>
-  <p class="pricing-note">*Preus sense IVA. Preu bloquejat per als primers 50 clients. Corporate o EDU? <a href="https://wa.me/34934153115?text=Hola%20GuardianHubX,%20vull%20pressupost%20de%20GuardianRadar%20Corporate%20o%20EDU." target="_blank" rel="noopener">Demana pressupost per WhatsApp</a>.*</p>
+  <p class="pricing-note">*Preus sense IVA ni altres impostos aplicables. Preu bloquejat per als primers 50 clients. Corporate o EDU? <a href="https://wa.me/34934153115?text=Hola%20GuardianHubX,%20vull%20pressupost%20de%20GuardianRadar%20Corporate%20o%20EDU." target="_blank" rel="noopener">Demana pressupost per WhatsApp</a>.*</p>
 
   <div style="background-color: #e9ecef; padding: 15px; border-radius: 8px; margin: 20px 0; text-align: left; font-size: 0.95rem; border-left: 4px solid #0d2c56;">
-    <strong>🧪 Extra Tècnic (Opcional):</strong> Vols saber si el teu web està mal configurat? Sol·licita un <strong>Informe Tècnic del teu domini</strong> (DNS, SSL, configuracions exposades) per un pagament únic de <strong>100 €</strong>.
+    <strong>🧪 Extra Tècnic (Opcional):</strong> Vols saber si el teu web està mal configurat? Sol·licita un <strong>Informe Tècnic del teu domini</strong> (DNS, SSL, configuracions exposades) per un pagament únic de <strong>100 €</strong> (sense IVA ni altres impostos aplicables).
   </div>
 
   <div class="cta-container">  

@@ -231,10 +231,10 @@ Tu negocio en Internet vigilado como lo haría un hacker... pero para avisarte a
       <tr><td>EDU L</td><td>Centros educativos</td><td>Hasta 5</td><td>Hasta 200</td><td><strong>75 €/mes</strong></td></tr>
     </tbody>
   </table>
-  <p class="pricing-note">*Precios sin IVA. Precio bloqueado para los primeros 50 clientes. ¿Corporate o EDU? <a href="https://wa.me/34934153115?text=Hola%20GuardianHubX,%20quiero%20presupuesto%20de%20GuardianRadar%20Corporate%20o%20EDU." target="_blank" rel="noopener">Pide presupuesto por WhatsApp</a>.*</p>
+  <p class="pricing-note">*Precios sin IVA ni otros impuestos aplicables. Precio bloqueado para los primeros 50 clientes. ¿Corporate o EDU? <a href="https://wa.me/34934153115?text=Hola%20GuardianHubX,%20quiero%20presupuesto%20de%20GuardianRadar%20Corporate%20o%20EDU." target="_blank" rel="noopener">Pide presupuesto por WhatsApp</a>.*</p>
 
   <div style="background-color: #e9ecef; padding: 15px; border-radius: 8px; margin: 20px 0; text-align: left; font-size: 0.95rem; border-left: 4px solid #0d2c56;">
-    <strong>🧪 Extra Técnico (Opcional):</strong> ¿Quieres saber si tu web está mal configurada? Solicita un <strong>Informe Técnico de tu dominio</strong> (DNS, SSL, configuraciones expuestas) por un pago único de <strong>100 €</strong>.
+    <strong>🧪 Extra Técnico (Opcional):</strong> ¿Quieres saber si tu web está mal configurada? Solicita un <strong>Informe Técnico de tu dominio</strong> (DNS, SSL, configuraciones expuestas) por un pago único de <strong>100 €</strong> (sin IVA ni otros impuestos aplicables).
   </div>
 
   <div class="cta-container">  
