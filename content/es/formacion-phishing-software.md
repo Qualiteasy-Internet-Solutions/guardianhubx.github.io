@@ -14,7 +14,7 @@ translations:
 faq_items:
   - question: "¿Qué es el phishing?"
     answer: "El phishing es una técnica utilizada por ciberdelincuentes para obtener información sensible haciéndose pasar por fuentes confiables. Suele realizarse mediante correos electrónicos o mensajes falsos que parecen legítimos."
-  - question: "¿Cómo funciona la formación en phishing de GuardianHubX?"
+  - question: "¿Cómo funciona la formación anti-phishing de GuardianHubX?"
     answer: "Ofrecemos simulaciones realistas y personalizadas que ponen a prueba a tus empleados ante intentos de phishing. Tras cada simulación, proporcionamos retroalimentación inmediata y recursos educativos para mejorar la conciencia del equipo."
   - question: "¿Es necesario instalar software adicional?"
     answer: "No, nuestro sistema es completamente en la nube. Solo necesitas acceso a internet y un navegador web estándar. La integración con tu empresa es rápida y no requiere instalaciones complejas."

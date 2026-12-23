@@ -102,6 +102,9 @@ Mientras que el **RDM** se enfoca en el acceso remoto y el control directo de un
 
 ## Preguntas Frecuentes
 
+**¿Qué significa RDM en informática?**
+RDM son las siglas de *Remote Desktop Management*: herramientas para conectarse a un ordenador concreto y controlarlo a distancia, por ejemplo para dar soporte a un usuario. No hay que confundirlo con RMM, que monitoriza muchos equipos de forma continua y automática.
+
 **¿Puedo usar solo RDM en mi empresa?**
 Sí, pero solo si tienes menos de 10 dispositivos. Para cualquier operación más grande, un RMM te ahorrará tiempo y dinero en el largo plazo.
 
