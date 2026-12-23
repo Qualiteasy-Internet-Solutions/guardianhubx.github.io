@@ -15,6 +15,10 @@ translations:
 faq_title: "Preguntas frecuentes"
 faq_subtitle: "Resuelve tus dudas más comunes sobre el uso de nuestro test y protección de datos."
 faq_items:
+  - question: "¿Qué es un test de ciberseguridad?"
+    answer: "Es un cuestionario breve que revisa los puntos básicos de protección de tu empresa (contraseñas y MFA, copias de seguridad, actualizaciones, phishing y respuesta ante incidentes) y te devuelve por correo un informe con los riesgos detectados y qué hacer primero. Nuestro test de ciberseguridad es gratuito."
+  - question: "¿Cuánto se tarda en hacer el test y cuántas preguntas tiene?"
+    answer: "Menos de cinco minutos. Primero eliges tu perfil (dirección, responsable de IT o empleado) y después respondes entre cuatro y cinco preguntas adaptadas a ese perfil."
   - question: "¿Qué hacéis con mis datos?"
     answer: "Los datos recopilados se utilizan únicamente para generar tu informe de ciberseguridad. No los compartimos con terceros ni los usamos con otros fines."
   - question: "¿Compartiréis mis datos con otras empresas?"
