@@ -40,6 +40,12 @@ Pero esa comodidad también implica un riesgo considerable: los móviles se han 
 
 ---
 
+## ¿Qué es la seguridad móvil empresarial?
+
+La **seguridad móvil empresarial** es el conjunto de medidas que protegen los móviles y tablets que se usan para trabajar y los datos de la empresa que contienen: bloqueo y cifrado del dispositivo, control de las aplicaciones instaladas, separación entre datos personales y profesionales, y borrado remoto si el dispositivo se pierde o lo roban.
+
+---
+
 ## Principales amenazas a la seguridad móvil
 
 Los riesgos no son solo cosa de grandes corporaciones. Pymes y autónomos están igualmente expuestos a:

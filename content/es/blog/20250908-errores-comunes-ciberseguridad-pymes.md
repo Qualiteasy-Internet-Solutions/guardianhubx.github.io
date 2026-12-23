@@ -90,6 +90,18 @@ Antes de hablar de errores, es importante entender qué cuesta un ataque:
 
 ---
 
+## Errores de seguridad en el PC de la oficina
+
+Muchos incidentes empiezan en el ordenador del puesto de trabajo, por descuidos del día a día:
+
+- **Dejar la sesión abierta** al levantarse de la mesa. Bloquea la pantalla siempre (Windows + L en Windows, Control + Comando + Q en Mac).
+- **Trabajar con una cuenta de administrador.** Si se abre un archivo malicioso, tendrá permisos para instalarse en todo el equipo. Usa una cuenta estándar para el trabajo diario.
+- **Conectar memorias USB desconocidas** o que alguien se ha encontrado. Son una vía clásica de entrada de malware.
+- **Aplazar las actualizaciones** de Windows, del navegador y de los programas de ofimática.
+- **Guardar contraseñas en el navegador o en notas** sin protección en el mismo PC.
+
+---
+
 ## Plan de Acción: Implementación Paso a Paso
 
 Este plan se alinea con el [Marco de Ciberseguridad del NIST](https://www.nist.gov/cyberframework){: target="_blank" rel="noopener"}, que proporciona un enfoque estructurado para proteger sistemas:
